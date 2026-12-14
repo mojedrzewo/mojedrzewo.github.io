@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <script>
+  var GG_I18N = {"Hide parents": "Ukryj rodzic\u00f3w", "Show parents": "Poka\u017c rodzic\u00f3w", "Hide children": "Ukryj dzieci", "Show": "Poka\u017c", "child": "dziecko", "children": "dzieci", "Centre the tree on": "Wy\u015brodkuj drzewo na", "Toggle tabs": "Prze\u0142\u0105cz karty", "Married name": "Nazwisko po \u015blubie", "Birth name": "Nazwisko rodowe", "Married": "Ma\u0142\u017ce\u0144stwo", "Partners": "Partnerzy", "Ancestors": "Przodkowie", "Descendants": "Potomkowie", "Living": "\u017byj\u0105cy", "Has image": "Ma zdj\u0119cie", "No image": "Brak zdj\u0119cia", "of": "z"};
+  var GG_PLURAL = {forms: {"cemetery": ["cmentarz", "cmentarze", "cmentarzy"]}, index: function (n) { return n === 1 ? 0 : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) ? 1 : 2; }};
+  function tt(s) { return GG_I18N[s] || s; }
+  function ttn(singular, plural, n) { var f = GG_PLURAL.forms[singular] || [singular, plural, plural]; return f[GG_PLURAL.index(n)]; }
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Drzewo rodziny Living I0004</title>
+  <link rel="stylesheet" href="/style.css">
+  
+  <link rel="stylesheet" media="print" href="/print.css">
+  
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  
+</head>
+<body>
+  <header>
+    <nav>
+      <button class="nav-toggle" aria-label="Przełącz menu" aria-expanded="false" onclick="var l=document.getElementById('nav-links');var o=l.classList.toggle('open');this.setAttribute('aria-expanded',o)">&#9776;</button>
+      <div id="nav-links" class="nav-links">
+        <a class="secondary" href="/index.html">Start</a>
+        <a class="secondary" href="/I0004/index.html">Statystyka drzewa</a>
+        <a class="secondary" href="/I0004/people/I0004/">Ja</a>
+        <a class="secondary" href="/I0004/explore/">Drzewo</a>
+        <a class="secondary" href="/I0004/people/">Osoby</a>
+        <a class="secondary" href="/I0004/places/">Miejsca</a>
+        <a class="secondary" href="/I0004/events/">Zdarzenia</a>
+        <a class="secondary" href="/I0004/census/">Spis</a>
+        <a class="secondary" href="/I0004/cemeteries/">Cmentarze</a>
+        <a class="secondary" href="/I0004/birthdays/">Urodziny</a>
+        <a class="secondary" href="/I0004/surnames/">Nazwiska</a>
+        <details class="secondary view-as" data-current="I0004">
+          <summary>Przeglądasz jako Living &mdash; zmień</summary>
+          <ul>
+            <li>
+              <a href="/I0265/">Józef Wojciechowski</a>
+            </li>
+            <li>
+              <a href="/I0062/">Zdzisław Frątczak</a>
+            </li>
+            <li>
+              <a href="/I0061/">Władysława Frątczak</a>
+            </li>
+            <li>
+              <a href="/I0038/">Jadwiga Wieśko</a>
+            </li>
+          </ul>
+        </details>
+        
+      </div>
+    </nav>
+  </header>
+  <main>
+    
+    <h1>Drzewo rodziny Living I0004</h1>
+
+    <div class="summary-stats">
+      <div class="stat">
+        <span class="stat-value">761</span>
+        <span class="stat-label">osoby</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">218</span>
+        <span class="stat-label">przodkowie</span>
+      </div>
+      
+      <div class="stat">
+        <span class="stat-value">637</span>
+        <span class="stat-label">zdarzenia</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">87</span>
+        <span class="stat-label">miejsca</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">1718–2025</span>
+        <span class="stat-label">rekordy</span>
+      </div>
+    </div>
+
+    <div class="summary-grid">
+      <section>
+        <h2>Najpopularniejsze nazwiska</h2>
+        <table class="summary-table">
+          <tr>
+            <td>
+              <a href="surnames/Jakubcewicz/">Jakubcewicz</a>
+              
+            </td>
+            <td class="year">17</td>
+          </tr>
+          <tr>
+            <td>
+              <a href="surnames/Wieśko/">Wieśko</a>
+              
+            </td>
+            <td class="year">17</td>
+          </tr>
+          <tr>
+            <td>
+              <a href="surnames/Błoch/">Błoch</a>
+              
+            </td>
+            <td class="year">16</td>
+          </tr>
+          <tr>
+            <td>
+              <a href="surnames/Pikuła/">Pikuła</a>
+              
+            </td>
+            <td class="year">16</td>
+          </tr>
+          <tr>
+            <td>
+              <a href="surnames/Krysztofik/">Krysztofik</a>
+              
+            </td>
+            <td class="year">12</td>
+          </tr>
+          <tr>
+            <td>
+              <a href="surnames/Malinowski/">Malinowski</a>
+              
+            </td>
+            <td class="year">11</td>
+          </tr>
+          <tr>
+            <td>
+              <a href="surnames/Frątczak/">Frątczak</a>
+              
+            </td>
+            <td class="year">11</td>
+          </tr>
+          <tr>
+            <td>
+              <a href="surnames/Puchalski/">Puchalski</a>
+              
+            </td>
+            <td class="year">11</td>
+          </tr>
+          <tr>
+            <td>
+              <a href="surnames/Jurek/">Jurek</a>
+              
+            </td>
+            <td class="year">10</td>
+          </tr>
+          <tr>
+            <td>
+              <a href="surnames/Malinowska/">Malinowska</a>
+              
+            </td>
+            <td class="year">9</td>
+          </tr>
+        </table>
+      </section>
+
+      <section>
+        <h2>Najpopularniejsze imiona męskie</h2>
+        <table class="summary-table">
+          <tr>
+            <td class="male">Living</td>
+            <td class="year">274</td>
+          </tr>
+          <tr>
+            <td class="male">Jan</td>
+            <td class="year">34</td>
+          </tr>
+          <tr>
+            <td class="male">Józef</td>
+            <td class="year">21</td>
+          </tr>
+          <tr>
+            <td class="male">Franciszek</td>
+            <td class="year">14</td>
+          </tr>
+          <tr>
+            <td class="male">Tomasz</td>
+            <td class="year">12</td>
+          </tr>
+          <tr>
+            <td class="male">Wojciech</td>
+            <td class="year">11</td>
+          </tr>
+          <tr>
+            <td class="male">Antonii</td>
+            <td class="year">10</td>
+          </tr>
+          <tr>
+            <td class="male">Stanisław</td>
+            <td class="year">10</td>
+          </tr>
+          <tr>
+            <td class="male">Ignacy</td>
+            <td class="year">9</td>
+          </tr>
+          <tr>
+            <td class="male">Kazimierz</td>
+            <td class="year">7</td>
+          </tr>
+        </table>
+      </section>
+
+      <section>
+        <h2>Najpopularniejsze imiona żeńskie</h2>
+        <table class="summary-table">
+          <tr>
+            <td class="female">Marianna</td>
+            <td class="year">54</td>
+          </tr>
+          <tr>
+            <td class="female">Katarzyna</td>
+            <td class="year">22</td>
+          </tr>
+          <tr>
+            <td class="female">Anna</td>
+            <td class="year">11</td>
+          </tr>
+          <tr>
+            <td class="female">Rozalia</td>
+            <td class="year">9</td>
+          </tr>
+          <tr>
+            <td class="female">Józefa</td>
+            <td class="year">8</td>
+          </tr>
+          <tr>
+            <td class="female">Franciszka</td>
+            <td class="year">8</td>
+          </tr>
+          <tr>
+            <td class="female">Agnieszka</td>
+            <td class="year">8</td>
+          </tr>
+          <tr>
+            <td class="female">Jadwiga</td>
+            <td class="year">7</td>
+          </tr>
+          <tr>
+            <td class="female">Maria</td>
+            <td class="year">6</td>
+          </tr>
+          <tr>
+            <td class="female">Stefania</td>
+            <td class="year">6</td>
+          </tr>
+        </table>
+      </section>
+
+      <section class="full-width">
+        <h2>Przodkowie</h2>
+        <table class="summary-table">
+          
+          
+          
+          <tr>
+            <td>
+              <span>Rodzice</span>
+            </td>
+            <td class="year">
+              2 / 2
+            </td>
+            <td class="pct-col">
+              <span class="pct-text">100%</span>
+              <div class="pct-bar">
+                <div class="pct-bar-fill pct-high" style="width:100.0%"></div>
+              </div>
+            </td>
+          </tr>
+          
+          <tr>
+            <td>
+              <span>Dziadkowie</span>
+            </td>
+            <td class="year">
+              4 / 4
+            </td>
+            <td class="pct-col">
+              <span class="pct-text">100%</span>
+              <div class="pct-bar">
+                <div class="pct-bar-fill pct-high" style="width:100.0%"></div>
+              </div>
+            </td>
+          </tr>
+          
+          <tr>
+            <td>
+              <span>Pradziadkowie</span>
+            </td>
+            <td class="year">
+              8 / 8
+            </td>
+            <td class="pct-col">
+              <span class="pct-text">100%</span>
+              <div class="pct-bar">
+                <div class="pct-bar-fill pct-high" style="width:100.0%"></div>
+              </div>
+            </td>
+          </tr>
+          
+          <tr>
+            <td>
+              <span>Prapradziadkowie</span>
+            </td>
+            <td class="year">
+              16 / 16
+            </td>
+            <td class="pct-col">
+              <span class="pct-text">100%</span>
+              <div class="pct-bar">
+                <div class="pct-bar-fill pct-high" style="width:100.0%"></div>
+              </div>
+            </td>
+          </tr>
+          
+          <tr>
+            <td>
+              <span>Praprapradziadkowie</span>
+            </td>
+            <td class="year">
+              32 / 32
+            </td>
+            <td class="pct-col">
+              <span class="pct-text">100%</span>
+              <div class="pct-bar">
+                <div class="pct-bar-fill pct-high" style="width:100.0%"></div>
+              </div>
+            </td>
+          </tr>
+          
+          <tr>
+            <td>
+              <span>Prapraprapradziadkowie</span>
+            </td>
+            <td class="year">
+              38 / 64
+            </td>
+            <td class="pct-col">
+              <span class="pct-text">59%</span>
+              <div class="pct-bar">
+                <div class="pct-bar-fill pct-mid" style="width:59.4%"></div>
+              </div>
+            </td>
+          </tr>
+          
+          <tr>
+            <td>
+              <span>Praprapraprapradziadkowie</span>
+            </td>
+            <td class="year">
+              52 / 128
+            </td>
+            <td class="pct-col">
+              <span class="pct-text">40%</span>
+              <div class="pct-bar">
+                <div class="pct-bar-fill pct-low" style="width:40.6%"></div>
+              </div>
+            </td>
+          </tr>
+          
+          <tr>
+            <td>
+              <span>Prapraprapraprapradziadkowie</span>
+            </td>
+            <td class="year">
+              42 / 256
+            </td>
+            <td class="pct-col">
+              <span class="pct-text">16%</span>
+              <div class="pct-bar">
+                <div class="pct-bar-fill pct-low" style="width:16.4%"></div>
+              </div>
+            </td>
+          </tr>
+          
+          <tr>
+            <td>
+              <span>Praprapraprapraprapradziadkowie</span>
+            </td>
+            <td class="year">
+              20 / 512
+            </td>
+            <td class="pct-col">
+              <span class="pct-text">3%</span>
+              <div class="pct-bar">
+                <div class="pct-bar-fill pct-low" style="width:3.9%"></div>
+              </div>
+            </td>
+          </tr>
+          
+          <tr>
+            <td>
+              <span>Prapraprapraprapraprapradziadkowie</span>
+            </td>
+            <td class="year">
+              2 / 1 024
+            </td>
+            <td class="pct-col">
+              <span class="pct-text">0%</span>
+              <div class="pct-bar">
+                <div class="pct-bar-fill pct-low" style="width:0.2%"></div>
+              </div>
+            </td>
+          </tr>
+          
+          <tr>
+            <td>
+              <span>Praprapraprapraprapraprapradziadkowie</span>
+            </td>
+            <td class="year">
+              2 / 2 048
+            </td>
+            <td class="pct-col">
+              <span class="pct-text">0%</span>
+              <div class="pct-bar">
+                <div class="pct-bar-fill pct-low" style="width:0.1%"></div>
+              </div>
+            </td>
+          </tr>
+          
+        </table>
+      </section>
+
+      
+
+      <section class="full-width">
+        <h2>Wykresy PDF</h2>
+        <ul class="pdf-links">
+          <li>
+            <a href="ancestors.pdf">Drzewo przodków</a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="full-width">
+        <h2>Mapa</h2>
+        <div class="event-filters">
+          <button class="filter-btn active" id="map-ancestors">Przodkowie</button>
+          
+          <button class="filter-btn" id="map-births">Urodzenia</button>
+        </div>
+        <div id="index-map"></div>
+      </section>
+    </div>
+  
+  </main>
+  <footer>
+    <p><a href="https://www.gramps-project.org">Gramps</a> strona drzewa genealogicznego wygenerowana przez <a href="https://github.com/bennuttall/greatgramps">greatgramps</a></p>
+  </footer>
+  
+    <script
+            src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+    var points = [{"lat": 50.3926864, "lon": 21.1053039, "name": "Zbor\u00f3wek", "url": "/I0004/places/P0027/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Antonina Pieczonka", "url": "/I0004/people/I0631/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Jan Piku\u0142a", "url": "/I0004/people/I0200/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Rozalia \u017bmija", "url": "/I0004/people/I0201/", "types": ["Birth", "Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Wincenty \u017bmija", "url": "/I0004/people/I0630/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.86351213, "lon": 21.83712959, "name": "Ryczyska", "url": "/I0004/places/P0010/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Aleksander Puchalski", "url": "/I0004/people/I0196/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Anna Zaczek", "url": "/I0004/people/I0197/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.61322258, "lon": 21.94980413, "name": "Bogusze", "url": "/I0004/places/P0066/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Aleksander Puchalski", "url": "/I0004/people/I0196/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Anna Zaczek", "url": "/I0004/people/I0197/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zef Puchalski", "url": "/I0004/people/I0042/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.7641151, "lon": 22.7957593, "name": "Bezwola", "url": "/I0004/places/P0042/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Aleksander Puchalski", "url": "/I0004/people/I0196/", "types": ["Death"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.2254421, "lon": 22.5949726, "name": "Ko\u015bminek", "url": "/I0004/places/P0069/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Anna Zaczek", "url": "/I0004/people/I0197/", "types": ["Death"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.20796335, "lon": 20.72055817, "name": "P\u0142ochocin", "url": "/I0004/places/P0000/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Tomasz Krysztofik", "url": "/I0004/people/I0198/", "types": ["Birth", "Narodziny dziecka", "Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zefa J\u0119drzejewska", "url": "/I0004/people/I0199/", "types": ["Narodziny dziecka", "Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Kacper Krzysztofik", "url": "/I0004/people/I0208/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Marianna Jarzemczyk", "url": "/I0004/people/I0209/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Franciszek Krzysztofik", "url": "/I0004/people/I0214/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Ma\u0142gorzata Dolata", "url": "/I0004/people/I0215/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.2319581, "lon": 21.0067249, "name": "Warszawa", "url": "/I0004/places/P0053/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Tomasz Krysztofik", "url": "/I0004/people/I0198/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zefa J\u0119drzejewska", "url": "/I0004/people/I0199/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Antonina Marianna Jakubowska", "url": "/I0004/people/I0207/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}, {"name": "Jan Jakub Jakubowski", "url": "/I0004/people/I0714/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Weronika J\u00f3zefa Wlaz\u0142o", "url": "/I0004/people/I0715/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Janina Marianna Puchalska", "url": "/I0004/people/I0041/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.09357021, "lon": 20.80693242, "name": "Nadarzyn", "url": "/I0004/places/P0001/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Tomasz Krysztofik", "url": "/I0004/people/I0198/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zefa J\u0119drzejewska", "url": "/I0004/people/I0199/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.0692577, "lon": 20.799382, "name": "Rusiec", "url": "/I0004/places/P0064/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Tomasz Krysztofik", "url": "/I0004/people/I0198/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zefa J\u0119drzejewska", "url": "/I0004/people/I0199/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.22426619, "lon": 20.60249811, "name": "Bia\u0142uty", "url": "/I0004/places/P0067/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "J\u00f3zefa J\u0119drzejewska", "url": "/I0004/people/I0199/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}, {"name": "Stanis\u0142aw J\u0119drzejewski", "url": "/I0004/people/I0210/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Bogumi\u0142a Bielecka", "url": "/I0004/people/I0211/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 50.3577457, "lon": 21.1891371, "name": "S\u0142upiec", "url": "/I0004/places/P0059/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Jan Piku\u0142a", "url": "/I0004/people/I0200/", "types": ["Birth", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Rozalia \u017bmija", "url": "/I0004/people/I0201/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Wojciech Piku\u0142a", "url": "/I0004/people/I0345/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Marianna Wo\u015b", "url": "/I0004/people/I0346/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Bronis\u0142awa Piku\u0142a", "url": "/I0004/people/I0126/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 50.3667715, "lon": 21.1693614, "name": "Szczebrzusz", "url": "/I0004/places/P0017/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Jan Piku\u0142a", "url": "/I0004/people/I0200/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Rozalia \u017bmija", "url": "/I0004/people/I0201/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Wojciech Piku\u0142a", "url": "/I0004/people/I0345/", "types": ["Birth", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Marianna Wo\u015b", "url": "/I0004/people/I0346/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Wawrzyniec St\u0105p\u00f3r", "url": "/I0004/people/I0438/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Katarzyna Komasara", "url": "/I0004/people/I0439/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Jan Piku\u0142a", "url": "/I0004/people/I0455/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Petronela Zdziebko", "url": "/I0004/people/I0456/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Bronis\u0142awa Piku\u0142a", "url": "/I0004/people/I0126/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Jan St\u0105p\u00f3r", "url": "/I0004/people/I0127/", "types": ["Birth", "Marriage"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.83133957, "lon": 18.70209259, "name": "\u0141\u0119g", "url": "/I0004/places/P0060/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Teodor Fr\u0105tczak", "url": "/I0004/people/I0202/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}, {"name": "Wojciech Frontczak", "url": "/I0004/people/I0657/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Zofia Wro\u0144ska", "url": "/I0004/people/I0658/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.8219495, "lon": 18.5928494, "name": "Klon\u00f3wek", "url": "/I0004/places/P0023/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Teodor Fr\u0105tczak", "url": "/I0004/people/I0202/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Franciszka Kaszczyk", "url": "/I0004/people/I0203/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.91796698, "lon": 18.59023478, "name": "Stawki Potworowskie", "url": "/I0004/places/P0063/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Franciszka Kaszczyk", "url": "/I0004/people/I0203/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}, {"name": "Micha\u0142 Kaszczyk", "url": "/I0004/people/I0659/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Marianna Bodlak", "url": "/I0004/people/I0660/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.5870133, "lon": 19.7903958, "name": "Wykno", "url": "/I0004/places/P0082/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Ignacy B\u0142och", "url": "/I0004/people/I0204/", "types": ["Birth", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Marianna Rechet", "url": "/I0004/people/I0205/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Szczepan Stefan B\u0142achowicz", "url": "/I0004/people/I0771/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Katarzyna Dulas", "url": "/I0004/people/I0772/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zef B\u0142och", "url": "/I0004/people/I0769/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Marcin B\u0142och", "url": "/I0004/people/I0120/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}, {"name": "Maryanna Kope\u0107", "url": "/I0004/people/I0770/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.628, "lon": 19.78394, "name": "\u0141azn\u00f3w", "url": "/I0004/places/P0021/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "J\u00f3zef Malinowski", "url": "/I0004/people/I0206/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}, {"name": "Szymon Malinowski", "url": "/I0004/people/I0218/", "types": ["Birth", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zefa Brudek", "url": "/I0004/people/I0219/", "types": ["Birth", "Narodziny dziecka", "Death"], "is_ancestor": true, "is_descendant": false}, {"name": "Kacper Brudek", "url": "/I0004/people/I0232/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Jadwiga Cuper", "url": "/I0004/people/I0233/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Leon Malinowski", "url": "/I0004/people/I0749/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Rozalia Mielczarek", "url": "/I0004/people/I0750/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.6975464, "lon": 19.7907985, "name": "Nowe Chrusty", "url": "/I0004/places/P0020/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "J\u00f3zef Malinowski", "url": "/I0004/people/I0206/", "types": ["Narodziny dziecka", "Death"], "is_ancestor": true, "is_descendant": false}, {"name": "Antonina Marianna Jakubowska", "url": "/I0004/people/I0207/", "types": ["Narodziny dziecka", "Death"], "is_ancestor": true, "is_descendant": false}, {"name": "Franciszka B\u0142och", "url": "/I0004/people/I0121/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.7141211, "lon": 19.8137907, "name": "B\u0119dzelin", "url": "/I0004/places/P0056/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "J\u00f3zef Malinowski", "url": "/I0004/people/I0206/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Antonina Marianna Jakubowska", "url": "/I0004/people/I0207/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.11921308, "lon": 20.85953951, "name": "Wolica", "url": "/I0004/places/P0052/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Kacper Krzysztofik", "url": "/I0004/people/I0208/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}, {"name": "Franciszek Krzysztofik", "url": "/I0004/people/I0214/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Ma\u0142gorzata Dolata", "url": "/I0004/people/I0215/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.18984996, "lon": 20.64855634, "name": "Rokitno", "url": "/I0004/places/P0003/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Kacper Krzysztofik", "url": "/I0004/people/I0208/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Marianna Jarzemczyk", "url": "/I0004/people/I0209/", "types": ["Marriage", "Death"], "is_ancestor": true, "is_descendant": false}, {"name": "Franciszek Krzysztofik", "url": "/I0004/people/I0214/", "types": ["Narodziny dziecka", "Death"], "is_ancestor": true, "is_descendant": false}, {"name": "Ma\u0142gorzata Dolata", "url": "/I0004/people/I0215/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Jan Jarzemczyk", "url": "/I0004/people/I0222/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Katarzyna Boniecka", "url": "/I0004/people/I0223/", "types": ["Birth", "Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Kazimierz Dolata", "url": "/I0004/people/I0227/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Regina R\u0119bacz", "url": "/I0004/people/I0228/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Stanis\u0142aw Boniecki", "url": "/I0004/people/I0318/", "types": ["Birth", "Narodziny dziecka", "Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Marianna Biedrzycka", "url": "/I0004/people/I0319/", "types": ["Birth", "Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Bart\u0142omiej Biedrzycki", "url": "/I0004/people/I0614/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Franciszka Trzaska", "url": "/I0004/people/I0615/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Miko\u0142aj Boniecki", "url": "/I0004/people/I0619/", "types": ["Birth", "Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Klara Wo\u017aniak", "url": "/I0004/people/I0620/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Franciszek Boniecki", "url": "/I0004/people/I0623/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Marianna Kope\u0107", "url": "/I0004/people/I0624/", "types": ["Birth", "Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Stanis\u0142aw Kope\u0107", "url": "/I0004/people/I0628/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Marianna Kope\u0107", "url": "/I0004/people/I0629/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.1066223, "lon": 20.6313441, "name": "Grodzisk Mazowiecki", "url": "/I0004/places/P0013/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Stanis\u0142aw J\u0119drzejewski", "url": "/I0004/people/I0210/", "types": ["Birth", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Bogumi\u0142a Bielecka", "url": "/I0004/people/I0211/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "B\u0142a\u017cej J\u0119drzejewski", "url": "/I0004/people/I0243/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Weronika Ozimek", "url": "/I0004/people/I0244/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Kazimierz Ozimek", "url": "/I0004/people/I0301/", "types": ["Death"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.2579481, "lon": 20.5914349, "name": "Leszno", "url": "/I0004/places/P0036/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Stanis\u0142aw J\u0119drzejewski", "url": "/I0004/people/I0210/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Bogumi\u0142a Bielecka", "url": "/I0004/people/I0211/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Ignacy Bilicki", "url": "/I0004/people/I0245/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zefa Grotkowska", "url": "/I0004/people/I0246/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.1425551, "lon": 20.7170701, "name": "Brwin\u00f3w", "url": "/I0004/places/P0038/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Bogumi\u0142a Bielecka", "url": "/I0004/people/I0211/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}, {"name": "Ignacy Bilicki", "url": "/I0004/people/I0245/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zefa Grotkowska", "url": "/I0004/people/I0246/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.2627149, "lon": 20.67764282, "name": "Zabor\u00f3w", "url": "/I0004/places/P0004/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Franciszek Krzysztofik", "url": "/I0004/people/I0214/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Ma\u0142gorzata Dolata", "url": "/I0004/people/I0215/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.0868993, "lon": 20.3832461, "name": "Wiskitki", "url": "/I0004/places/P0014/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "B\u0142a\u017cej J\u0119drzejewski", "url": "/I0004/people/I0243/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zef J\u0119drzejowski", "url": "/I0004/people/I0299/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Marianna Zalewska", "url": "/I0004/people/I0300/", "types": ["Birth", "Marriage", "Narodziny dziecka", "Death"], "is_ancestor": true, "is_descendant": false}, {"name": "Maciej Zalewski", "url": "/I0004/people/I0765/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Katarzyna Zalewska", "url": "/I0004/people/I0766/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.19857958, "lon": 20.6155014, "name": "B\u0142onie", "url": "/I0004/places/P0002/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Ignacy Bilicki", "url": "/I0004/people/I0245/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zefa Grotkowska", "url": "/I0004/people/I0246/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Miko\u0142aj Jaremczak", "url": "/I0004/people/I0316/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Ma\u0142gorzata Le\u015bnicka", "url": "/I0004/people/I0317/", "types": ["Birth", "Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Micha\u0142 Lesnicki", "url": "/I0004/people/I0331/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Petronela Cyran", "url": "/I0004/people/I0332/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.087854, "lon": 20.6793802, "name": "Opypy", "url": "/I0004/places/P0091/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Augustyn Grotkowski", "url": "/I0004/people/I0254/", "types": ["Death"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.0452487, "lon": 20.4946746, "name": "Biegan\u00f3w", "url": "/I0004/places/P0089/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "J\u00f3zef J\u0119drzejowski", "url": "/I0004/people/I0299/", "types": ["Death"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.10735862, "lon": 20.59832608, "name": "Wola Grodziska", "url": "/I0004/places/P0090/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Agnieszka Grodkowska", "url": "/I0004/people/I0302/", "types": ["Death"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 50.3656382, "lon": 21.151061, "name": "Gace S\u0142upieckie", "url": "/I0004/places/P0048/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Wawrzyniec St\u0105p\u00f3r", "url": "/I0004/people/I0438/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}, {"name": "Katarzyna Komasara", "url": "/I0004/people/I0439/", "types": ["Death"], "is_ancestor": true, "is_descendant": false}, {"name": "Tadeusz St\u0105p\u00f3r", "url": "/I0004/people/I0632/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Marianna Skiba", "url": "/I0004/people/I0633/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Jan St\u0105p\u00f3r", "url": "/I0004/people/I0127/", "types": ["Death"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 50.35877384, "lon": 21.11683973, "name": "Komor\u00f3w", "url": "/I0004/places/P0026/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Katarzyna Komasara", "url": "/I0004/people/I0439/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}, {"name": "Jan Komasara", "url": "/I0004/people/I0444/", "types": ["Birth", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Marianna Bielaska", "url": "/I0004/people/I0634/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Sebastian Komasara", "url": "/I0004/people/I0726/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Katarzyna Peca", "url": "/I0004/people/I0727/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 54.900822, "lon": 26.05022, "name": "Hadzi\u0142uny", "url": "/I0004/places/P0031/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Wincenty Warno", "url": "/I0004/people/I0459/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Maria Jakubcewicz", "url": "/I0004/people/I0460/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Stefania Wie\u015bko", "url": "/I0004/people/I0039/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 54.84012073, "lon": 26.06268227, "name": "\u015awiranka", "url": "/I0004/places/P0077/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Wincenty Warno", "url": "/I0004/people/I0459/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Maria Jakubcewicz", "url": "/I0004/people/I0460/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Bonifacy Jakubcewicz", "url": "/I0004/people/I0462/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zef Wie\u015bko", "url": "/I0004/people/I0481/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Aurelia Stwo\u0142", "url": "/I0004/people/I0482/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 54.89689837, "lon": 26.02648743, "name": "Koreniaty", "url": "/I0004/places/P0045/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Maria Jakubcewicz", "url": "/I0004/people/I0460/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}, {"name": "Bonifacy Jakubcewicz", "url": "/I0004/people/I0462/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Michalina Makiewicz", "url": "/I0004/people/I0463/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zef Wie\u015bko", "url": "/I0004/people/I0481/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Aurelia Stwo\u0142", "url": "/I0004/people/I0482/", "types": ["Birth", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Jan Stwo\u0142", "url": "/I0004/people/I0735/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Franciszka Wo\u0142od\u017ako", "url": "/I0004/people/I0736/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 49.97818512, "lon": 21.23455524, "name": "\u0141\u0119ki Dolne", "url": "/I0004/places/P0008/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Wojciech Wojciechowski", "url": "/I0004/people/I0471/", "types": ["Birth", "Death"], "is_ancestor": true, "is_descendant": false}, {"name": "Stanis\u0142aw Jurek", "url": "/I0004/people/I0501/", "types": ["Birth", "Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Zofia Kasprzyk", "url": "/I0004/people/I0502/", "types": ["Birth", "Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zef Wojciechowski", "url": "/I0004/people/I0512/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Agnieszka Smo\u0142a", "url": "/I0004/people/I0513/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Wojciech Wojciechowski", "url": "/I0004/people/I0519/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Katarzyna Pa\u0142ka", "url": "/I0004/people/I0520/", "types": ["Birth", "Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Jan Jurek", "url": "/I0004/people/I0645/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Marianna Wojciechowska", "url": "/I0004/people/I0646/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zef Kasprzyk", "url": "/I0004/people/I0647/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Marianna Cury\u0142o", "url": "/I0004/people/I0648/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Andrzej Pa\u0142ka", "url": "/I0004/people/I0800/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Katarzyna Galus", "url": "/I0004/people/I0801/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zef Wojciechowski", "url": "/I0004/people/I0265/", "types": ["Narodziny dziecka", "Death"], "is_ancestor": true, "is_descendant": false}, {"name": "Maria Puchalska", "url": "/I0004/people/I0015/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}, {"name": "Stefania Jurek", "url": "/I0004/people/I0051/", "types": ["Birth", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 41.8755616, "lon": -87.6244212, "name": "Chicago", "url": "/I0004/places/P0029/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Wojciech Wojciechowski", "url": "/I0004/people/I0471/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Marianna Podraza", "url": "/I0004/people/I0472/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zef Wojciechowski", "url": "/I0004/people/I0265/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 49.97525965, "lon": 21.1869514, "name": "\u0141\u0119ki G\u00f3rne", "url": "/I0004/places/P0007/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Marianna Podraza", "url": "/I0004/people/I0472/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}, {"name": "Augustyn Jan Podraza", "url": "/I0004/people/I0514/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Tekla Mucha", "url": "/I0004/people/I0515/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zef Wojciechowski", "url": "/I0004/people/I0265/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Stefania Jurek", "url": "/I0004/people/I0051/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 54.91826332, "lon": 26.11276388, "name": "Baranie", "url": "/I0004/places/P0015/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "J\u00f3zef Wie\u015bko", "url": "/I0004/people/I0481/", "types": ["Narodziny dziecka", "Death"], "is_ancestor": true, "is_descendant": false}, {"name": "Aurelia Stwo\u0142", "url": "/I0004/people/I0482/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Living I0011", "url": "/I0004/people/I0011/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}, {"name": "Ignacy Wie\u015bko", "url": "/I0004/people/I0036/", "types": ["Birth", "Narodziny dziecka", "Death"], "is_ancestor": true, "is_descendant": false}, {"name": "Stefania Wie\u015bko", "url": "/I0004/people/I0039/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 49.98044267, "lon": 21.26397698, "name": "Dulcz\u00f3wka", "url": "/I0004/places/P0087/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "J\u00f3zef Wojciechowski", "url": "/I0004/people/I0512/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Agnieszka Smo\u0142a", "url": "/I0004/people/I0513/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.9363989, "lon": 18.4159727, "name": "Mi\u0142aczew", "url": "/I0004/places/P0076/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Benedykt Przygo\u0144ski", "url": "/I0004/people/I0681/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zefa Antonina Urszuka Jakubowicz\u00f3wna", "url": "/I0004/people/I0682/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.6495023, "lon": 17.8167085, "name": "Ostr\u00f3w Wielkopolski", "url": "/I0004/places/P0072/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Weronika J\u00f3zefa Wlaz\u0142o", "url": "/I0004/people/I0715/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}, {"name": "\u0141ukasz Wylaz\u0142o", "url": "/I0004/people/I0716/", "types": ["Marriage", "Narodziny dziecka", "Death"], "is_ancestor": true, "is_descendant": false}, {"name": "El\u017cbieta Pieczy\u0144ska", "url": "/I0004/people/I0717/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.582885, "lon": 19.7358832, "name": "Ka\u0142", "url": "/I0004/places/P0083/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Urban Kope\u0107", "url": "/I0004/people/I0773/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Agnieszka Rzanka", "url": "/I0004/people/I0774/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zef B\u0142och", "url": "/I0004/people/I0769/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Maryanna Kope\u0107", "url": "/I0004/people/I0770/", "types": ["Birth", "Marriage"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 50.9014631, "lon": 15.73280811, "name": "Jelenia G\u00f3ra", "url": "/I0004/places/P0016/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Living I0001", "url": "/I0004/people/I0001/", "types": ["Birth", "Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Living I0000", "url": "/I0004/people/I0000/", "types": ["Birth", "Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Living I0010", "url": "/I0004/people/I0010/", "types": ["Birth", "Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Living I0011", "url": "/I0004/people/I0011/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Sylwester Roman Puchalski", "url": "/I0004/people/I0014/", "types": ["Narodziny dziecka", "Death"], "is_ancestor": true, "is_descendant": false}, {"name": "Maria Puchalska", "url": "/I0004/people/I0015/", "types": ["Narodziny dziecka", "Death"], "is_ancestor": true, "is_descendant": false}, {"name": "Living I0028", "url": "/I0004/people/I0028/", "types": ["Birth", "Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Living I0029", "url": "/I0004/people/I0029/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Stefania Wie\u015bko", "url": "/I0004/people/I0039/", "types": ["Death"], "is_ancestor": true, "is_descendant": false}, {"name": "W\u0142adys\u0142awa Fr\u0105tczak", "url": "/I0004/people/I0061/", "types": ["Narodziny dziecka", "Death"], "is_ancestor": true, "is_descendant": false}, {"name": "Zdzis\u0142aw Fr\u0105tczak", "url": "/I0004/people/I0062/", "types": ["Narodziny dziecka", "Death"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.1089776, "lon": 17.0326689, "name": "Wroc\u0142aw", "url": "/I0004/places/P0024/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Living I0001", "url": "/I0004/people/I0001/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Living I0000", "url": "/I0004/people/I0000/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Living I0004", "url": "/I0004/people/I0004/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.7687323, "lon": 19.4569911, "name": "\u0141\u00f3d\u017a", "url": "/I0004/places/P0043/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Marcin B\u0142och", "url": "/I0004/people/I0120/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Franciszka B\u0142och", "url": "/I0004/people/I0121/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "W\u0142adys\u0142awa Fr\u0105tczak", "url": "/I0004/people/I0061/", "types": ["Birth", "Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Zdzis\u0142aw Fr\u0105tczak", "url": "/I0004/people/I0062/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 50.3999656, "lon": 21.0409852, "name": "Pacan\u00f3w", "url": "/I0004/places/P0018/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Bronis\u0142awa Piku\u0142a", "url": "/I0004/people/I0126/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Jan St\u0105p\u00f3r", "url": "/I0004/people/I0127/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Living I0029", "url": "/I0004/people/I0029/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 50.294113, "lon": 18.6657306, "name": "Gliwice", "url": "/I0004/places/P0075/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Bronis\u0142awa Piku\u0142a", "url": "/I0004/people/I0126/", "types": ["Death"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.252222, "lon": 20.8406349, "name": "Babice", "url": "/I0004/places/P0037/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Sylwester Roman Puchalski", "url": "/I0004/people/I0014/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}, {"name": "Janina Marianna Puchalska", "url": "/I0004/people/I0041/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zef Puchalski", "url": "/I0004/people/I0042/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 50.847045, "lon": 15.6414145, "name": "Sobiesz\u00f3w", "url": "/I0004/places/P0065/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Sylwester Roman Puchalski", "url": "/I0004/people/I0014/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Maria Puchalska", "url": "/I0004/people/I0015/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.17159422, "lon": 20.71787596, "name": "Krosna", "url": "/I0004/places/P0049/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Janina Marianna Puchalska", "url": "/I0004/people/I0041/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zef Puchalski", "url": "/I0004/people/I0042/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.2079766, "lon": 20.7493392, "name": "Go\u0142aszew", "url": "/I0004/places/P0051/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Janina Marianna Puchalska", "url": "/I0004/people/I0041/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zef Puchalski", "url": "/I0004/people/I0042/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.1583333, "lon": 20.9241667, "name": "Raszyn", "url": "/I0004/places/P0034/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Janina Marianna Puchalska", "url": "/I0004/people/I0041/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zef Puchalski", "url": "/I0004/people/I0042/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.19558658, "lon": 20.91476083, "name": "Solipsa", "url": "/I0004/places/P0050/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "J\u00f3zef Puchalski", "url": "/I0004/people/I0042/", "types": ["Death"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.250559, "lon": 22.5701022, "name": "Lublin", "url": "/I0004/places/P0041/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Stefania Jurek", "url": "/I0004/people/I0051/", "types": ["Death"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.7472867, "lon": 18.079532, "name": "Kalisz", "url": "/I0004/places/P0022/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Michalina Fr\u0105tczak", "url": "/I0004/people/I0063/", "types": ["Birth", "Death"], "is_ancestor": true, "is_descendant": false}, {"name": "Stanis\u0142awa Jurek", "url": "/I0004/people/I0124/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Jan Cajdler", "url": "/I0004/people/I0125/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.7248476, "lon": 18.0230609, "name": "Szczypiorno", "url": "/I0004/places/P0058/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Michalina Fr\u0105tczak", "url": "/I0004/people/I0063/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zef Fr\u0105tczak", "url": "/I0004/people/I0064/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.023339, "lon": 18.58184, "name": "Chleb\u00f3w", "url": "/I0004/places/P0074/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Stanis\u0142awa Jurek", "url": "/I0004/people/I0124/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Jan Cajdler", "url": "/I0004/people/I0125/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}]}];
+    var map = L.map('index-map');
+    var bounds = points.map(function(p) { return [parseFloat(p.lat), parseFloat(p.lon)]; });
+    map.fitBounds(bounds, {padding: [20, 20], maxZoom: 8});
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+    }).addTo(map);
+    var markers = points.map(function(p) {
+      var marker = L.circleMarker([parseFloat(p.lat), parseFloat(p.lon)], {
+        radius: Math.max(4, Math.min(14, 3 + p.people.length * 2)),
+        color: '#5a3e28',
+        fillColor: '#5a3e28',
+        fillOpacity: 0.6,
+        weight: 1,
+      }).bindPopup(function() {
+        var showAnc = ancBtn.classList.contains('active');
+        var showDesc = descBtn && descBtn.classList.contains('active');
+        var birthsOnly = birthBtn.classList.contains('active');
+        var people = p.people.filter(function(person) {
+          var personMatch = (showAnc && person.is_ancestor) || (showDesc && person.is_descendant);
+          var typeMatch = !birthsOnly || person.types.indexOf('Birth') !== -1;
+          return personMatch && typeMatch;
+        });
+        var peopleHtml = people.map(function(person) {
+          var types = birthsOnly ? ['Birth'] : person.types;
+          return '<a href="' + person.url + '">' + person.name + '</a>: ' + types.map(tt).join(', ');
+        }).join('<br>');
+        return '<strong><a href="' + p.url + '">' + p.name + '</a></strong><br>' + peopleHtml;
+      });
+      marker._data = p;
+      return marker;
+    });
+    var markerLayer = L.layerGroup(markers).addTo(map);
+    var ancBtn = document.getElementById('map-ancestors');
+    var descBtn = document.getElementById('map-descendants');
+    var birthBtn = document.getElementById('map-births');
+    function applyFilter() {
+      var showAnc = ancBtn.classList.contains('active');
+      var showDesc = descBtn && descBtn.classList.contains('active');
+      var birthsOnly = birthBtn.classList.contains('active');
+      markers.forEach(function(marker) {
+        var d = marker._data;
+        var hasMatch = d.people.some(function(person) {
+          var personMatch = (showAnc && person.is_ancestor) || (showDesc && person.is_descendant);
+          var typeMatch = !birthsOnly || person.types.indexOf('Birth') !== -1;
+          return personMatch && typeMatch;
+        });
+        if (hasMatch) {
+          markerLayer.addLayer(marker);
+        } else {
+          markerLayer.removeLayer(marker);
+        }
+      });
+    }
+    ancBtn.addEventListener('click', function() { ancBtn.classList.toggle('active'); applyFilter(); });
+    if (descBtn) descBtn.addEventListener('click', function() { descBtn.classList.toggle('active'); applyFilter(); });
+    birthBtn.addEventListener('click', function() { birthBtn.classList.toggle('active'); applyFilter(); });
+    </script>
+  
+  <script>
+  var viewAs = document.querySelector('.view-as');
+  if (viewAs) {
+    var currentId = viewAs.dataset.current;
+    var path = window.location.pathname;
+    var prefix = '/' + currentId + '/';
+    var pagePath = path.startsWith(prefix) ? path.slice(prefix.length) : '';
+    viewAs.querySelectorAll('a[href]').forEach(function(a) {
+      a.href = a.getAttribute('href') + pagePath;
+    });
+  }
+
+  var tabs = document.querySelector('.person-tabs');
+  if (tabs) {
+    var activeTab = tabs.querySelector('span.active');
+    if (activeTab) {
+      var btn = document.createElement('button');
+      btn.className = 'tabs-toggle';
+      btn.textContent = '▾';
+      btn.setAttribute('aria-label', tt('Toggle tabs'));
+      activeTab.after(btn);
+      btn.addEventListener('click', function() {
+        var open = tabs.classList.toggle('open');
+        btn.textContent = open ? '▴' : '▾';
+      });
+    }
+  }
+
+  var eventsTable = document.querySelector('.events table');
+  if (eventsTable) {
+    var headRow = eventsTable.querySelector('thead tr');
+    var emptyTh = document.createElement('th');
+    emptyTh.className = 'expand-td';
+    headRow.appendChild(emptyTh);
+
+    Array.from(eventsTable.querySelectorAll('tbody tr')).forEach(function(row) {
+      var cell4 = row.cells[3];
+      var cell5 = row.cells[4];
+
+      var expandTd = document.createElement('td');
+      expandTd.className = 'expand-td';
+      row.appendChild(expandTd);
+
+      var parts = [];
+      if (cell4 && cell4.textContent.trim()) parts.push(cell4.innerHTML.trim());
+      if (cell5 && cell5.textContent.trim()) parts.push(cell5.innerHTML.trim());
+      if (!parts.length) return;
+
+      var xbtn = document.createElement('button');
+      xbtn.className = 'row-expand-btn';
+      xbtn.textContent = '▾';
+      expandTd.appendChild(xbtn);
+
+      var detailRow = document.createElement('tr');
+      detailRow.className = 'row-detail';
+      var detailTd = document.createElement('td');
+      detailTd.colSpan = row.cells.length;
+      detailTd.innerHTML = parts.join(' &middot; ');
+      detailRow.appendChild(detailTd);
+      row.after(detailRow);
+
+      xbtn.addEventListener('click', function() {
+        var open = detailRow.classList.toggle('open');
+        xbtn.textContent = open ? '▴' : '▾';
+        detailRow.style.display = open ? '' : 'none';
+      });
+    });
+  }
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <script>
+  var GG_I18N = {"Hide parents": "Ukryj rodzic\u00f3w", "Show parents": "Poka\u017c rodzic\u00f3w", "Hide children": "Ukryj dzieci", "Show": "Poka\u017c", "child": "dziecko", "children": "dzieci", "Centre the tree on": "Wy\u015brodkuj drzewo na", "Toggle tabs": "Prze\u0142\u0105cz karty", "Married name": "Nazwisko po \u015blubie", "Birth name": "Nazwisko rodowe", "Married": "Ma\u0142\u017ce\u0144stwo", "Partners": "Partnerzy", "Ancestors": "Przodkowie", "Descendants": "Potomkowie", "Living": "\u017byj\u0105cy", "Has image": "Ma zdj\u0119cie", "No image": "Brak zdj\u0119cia", "of": "z"};
+  var GG_PLURAL = {forms: {"cemetery": ["cmentarz", "cmentarze", "cmentarzy"]}, index: function (n) { return n === 1 ? 0 : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) ? 1 : 2; }};
+  function tt(s) { return GG_I18N[s] || s; }
+  function ttn(singular, plural, n) { var f = GG_PLURAL.forms[singular] || [singular, plural, plural]; return f[GG_PLURAL.index(n)]; }
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Jan Stwoł — Drzewo potomków</title>
+  <link rel="stylesheet" href="/style.css">
+  
+  <link rel="stylesheet" media="print" href="/print.css">
+  
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  
+</head>
+<body>
+  <header>
+    <nav>
+      <button class="nav-toggle" aria-label="Przełącz menu" aria-expanded="false" onclick="var l=document.getElementById('nav-links');var o=l.classList.toggle('open');this.setAttribute('aria-expanded',o)">&#9776;</button>
+      <div id="nav-links" class="nav-links">
+        <a class="secondary" href="/index.html">Start</a>
+        <a class="secondary" href="/I0038/index.html">Statystyka drzewa</a>
+        <a class="secondary" href="/I0038/people/I0038/">Ja</a>
+        <a class="secondary" href="/I0038/explore/">Drzewo</a>
+        <a class="secondary" href="/I0038/people/">Osoby</a>
+        <a class="secondary" href="/I0038/places/">Miejsca</a>
+        <a class="secondary" href="/I0038/events/">Zdarzenia</a>
+        <a class="secondary" href="/I0038/census/">Spis</a>
+        <a class="secondary" href="/I0038/cemeteries/">Cmentarze</a>
+        <a class="secondary" href="/I0038/birthdays/">Urodziny</a>
+        <a class="secondary" href="/I0038/surnames/">Nazwiska</a>
+        <details class="secondary view-as" data-current="I0038">
+          <summary>Przeglądasz jako Jadwiga &mdash; zmień</summary>
+          <ul>
+            <li>
+              <a href="/I0004/">Living I0004</a>
+            </li>
+            <li>
+              <a href="/I0265/">Józef Wojciechowski</a>
+            </li>
+            <li>
+              <a href="/I0062/">Zdzisław Frątczak</a>
+            </li>
+            <li>
+              <a href="/I0061/">Władysława Frątczak</a>
+            </li>
+          </ul>
+        </details>
+        
+      </div>
+    </nav>
+  </header>
+  <main>
+    
+    <div class="person-header">
+  <div class="person-header-info">
+    <h1>
+      
+      
+        <span>Jan </span><a href="/I0038/surnames/Stwoł/">Stwoł</a>
+      
+      
+      
+      
+    </h1>
+    
+    <table class="person-meta-table">
+      <tr>
+        <td>
+          <span class="ancestor-badge">przodek</span>
+          
+          
+          
+          
+        </td>
+        <td>Pradziadek</td>
+        
+        
+      </tr>
+      
+      
+      
+    </table>
+  </div>
+  <div class="person-header-photo">
+    
+  </div>
+</div>
+    <nav class="person-tabs">
+      <a href="/I0038/people/I0735/">Profil</a>
+      <a href="/I0038/people/I0735/ancestors/">Przodkowie <span class="tab-count">(0)</span></a>
+      <span class="active">Potomkowie <span class="tab-count">(57)</span></span>
+      
+      
+      <a href="/I0038/explore/#focus=I0735" class="tab-explore">Drzewo</a>
+    </nav>
+    <div class="pedigree-wrap">
+      <div class="pedigree-chart" style="grid-template-columns:repeat(30,minmax(140px,1fr));grid-template-rows:repeat(5,minmax(2.5rem,auto))">
+        <a href="/I0038/people/I0735/" class="pedigree-cell gen-0 male" style="grid-row:1;grid-column:1/31">
+          <span class="pedigree-name">Jan Stwoł</span>
+          
+          <span class="pedigree-children">
+            5 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0737/descendants/" class="pedigree-cell gen-1 male" style="grid-row:2;grid-column:1/2">
+          <span class="pedigree-name">Hipolit Stwoł</span>
+          <span class="pedigree-years">
+            1875–
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0482/descendants/" class="pedigree-cell gen-1 female" style="grid-row:2;grid-column:2/28">
+          <span class="pedigree-name">Aurelia Stwoł</span>
+          <span class="pedigree-years">
+            1877–
+          </span>
+          <span class="pedigree-children">
+            11 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0760/descendants/" class="pedigree-cell gen-2 female" style="grid-row:3;grid-column:2/3">
+          <span class="pedigree-name">Wincentyna Wieśko</span>
+          <span class="pedigree-years">
+            1900–1905
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0761/descendants/" class="pedigree-cell gen-2 female" style="grid-row:3;grid-column:3/4">
+          <span class="pedigree-name">Marianna Wieśko</span>
+          <span class="pedigree-years">
+            1902–
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0728/descendants/" class="pedigree-cell gen-2 male" style="grid-row:3;grid-column:4/5">
+          <span class="pedigree-name">Izydor Wieśko</span>
+          <span class="pedigree-years">
+            1904–
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0729/descendants/" class="pedigree-cell gen-2 male" style="grid-row:3;grid-column:5/6">
+          <span class="pedigree-name">Józef Wieśko</span>
+          <span class="pedigree-years">
+            1905–1905
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0506/descendants/" class="pedigree-cell gen-2 female" style="grid-row:3;grid-column:6/12">
+          <span class="pedigree-name">Jadwiga Wieśko</span>
+          <span class="pedigree-years">
+            1906–
+          </span>
+          <span class="pedigree-children">
+            4 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0508/descendants/" class="pedigree-cell gen-3 male" style="grid-row:4;grid-column:6/9">
+          <span class="pedigree-name">Julian Czerniawski</span>
+          <span class="pedigree-years">
+            1932–2000
+          </span>
+          <span class="pedigree-children">
+            3 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0601/descendants/" class="pedigree-cell gen-4 female" style="grid-row:5;grid-column:6/7">
+          <span class="pedigree-name">Living I0601</span>
+          
+          
+        </a>
+        <a href="/I0038/people/I0602/descendants/" class="pedigree-cell gen-4 female" style="grid-row:5;grid-column:7/8">
+          <span class="pedigree-name">Living I0602</span>
+          
+          
+        </a>
+        <a href="/I0038/people/I0603/descendants/" class="pedigree-cell gen-4 female" style="grid-row:5;grid-column:8/9">
+          <span class="pedigree-name">Living I0603</span>
+          
+          
+        </a>
+        <a href="/I0038/people/I0509/descendants/" class="pedigree-cell gen-3 male" style="grid-row:4;grid-column:9/10">
+          <span class="pedigree-name">Jarosław Czerniawski</span>
+          <span class="pedigree-years">
+            1927–2002
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0510/descendants/" class="pedigree-cell gen-3 female" style="grid-row:4;grid-column:10/11">
+          <span class="pedigree-name">Ludmiła Czerniawska</span>
+          <span class="pedigree-years">
+            1938–1998
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0511/descendants/" class="pedigree-cell gen-3 male" style="grid-row:4;grid-column:11/12">
+          <span class="pedigree-name">Józef Czerniawski</span>
+          <span class="pedigree-years">
+            1940–2015
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0672/descendants/" class="pedigree-cell gen-2 female" style="grid-row:3;grid-column:12/13">
+          <span class="pedigree-name">Genowefa Wieśko</span>
+          <span class="pedigree-years">
+            1909–
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0671/descendants/" class="pedigree-cell gen-2 female" style="grid-row:3;grid-column:13/14">
+          <span class="pedigree-name">Bronisława Wieśko</span>
+          <span class="pedigree-years">
+            1910–1910
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0762/descendants/" class="pedigree-cell gen-2 male" style="grid-row:3;grid-column:14/15">
+          <span class="pedigree-name">Bonifacy Wieśko</span>
+          <span class="pedigree-years">
+            1911–1911
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0483/descendants/" class="pedigree-cell gen-2 male" style="grid-row:3;grid-column:15/16">
+          <span class="pedigree-name">Jan Wieśko</span>
+          <span class="pedigree-years">
+            1912–1978
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0036/descendants/" class="pedigree-cell gen-2 male" style="grid-row:3;grid-column:16/25">
+          <span class="pedigree-name">Ignacy Wieśko</span>
+          <span class="pedigree-years">
+            1919–1955
+          </span>
+          <span class="pedigree-children">
+            4 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0011/descendants/" class="pedigree-cell gen-3 female" style="grid-row:4;grid-column:16/19">
+          <span class="pedigree-name">Living I0011</span>
+          <span class="pedigree-years">
+            1954–
+          </span>
+          <span class="pedigree-children">
+            3 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0006/descendants/" class="pedigree-cell gen-4 has-further-down male" style="grid-row:5;grid-column:16/17">
+          <span class="pedigree-name">Living I0006</span>
+          <span class="pedigree-years">
+            1981–
+          </span>
+          <span class="pedigree-children">
+            2 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0005/descendants/" class="pedigree-cell gen-4 has-further-down male" style="grid-row:5;grid-column:17/18">
+          <span class="pedigree-name">Living I0005</span>
+          <span class="pedigree-years">
+            1988–
+          </span>
+          <span class="pedigree-children">
+            1 child
+          </span>
+        </a>
+        <a href="/I0038/people/I0000/descendants/" class="pedigree-cell gen-4 has-further-down male" style="grid-row:5;grid-column:18/19">
+          <span class="pedigree-name">Living I0000</span>
+          <span class="pedigree-years">
+            1986–
+          </span>
+          <span class="pedigree-children">
+            3 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0038/descendants/" class="pedigree-cell gen-3 female" style="grid-row:4;grid-column:19/22">
+          <span class="pedigree-name">Jadwiga Wieśko</span>
+          <span class="pedigree-years">
+            1943–1982
+          </span>
+          <span class="pedigree-children">
+            3 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0054/descendants/" class="pedigree-cell gen-4 has-further-down female" style="grid-row:5;grid-column:19/20">
+          <span class="pedigree-name">Living I0054</span>
+          
+          <span class="pedigree-children">
+            2 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0053/descendants/" class="pedigree-cell gen-4 has-further-down female" style="grid-row:5;grid-column:20/21">
+          <span class="pedigree-name">Living I0053</span>
+          
+          <span class="pedigree-children">
+            2 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0052/descendants/" class="pedigree-cell gen-4 female" style="grid-row:5;grid-column:21/22">
+          <span class="pedigree-name">Living I0052</span>
+          
+          
+        </a>
+        <a href="/I0038/people/I0034/descendants/" class="pedigree-cell gen-3 male" style="grid-row:4;grid-column:22/24">
+          <span class="pedigree-name">Zbigniew Wieśko</span>
+          <span class="pedigree-years">
+            1946–2015
+          </span>
+          <span class="pedigree-children">
+            2 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0057/descendants/" class="pedigree-cell gen-4 has-further-down female" style="grid-row:5;grid-column:22/23">
+          <span class="pedigree-name">Living I0057</span>
+          <span class="pedigree-years">
+            1972–
+          </span>
+          <span class="pedigree-children">
+            2 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0058/descendants/" class="pedigree-cell gen-4 has-further-down female" style="grid-row:5;grid-column:23/24">
+          <span class="pedigree-name">Living I0058</span>
+          <span class="pedigree-years">
+            1970–
+          </span>
+          <span class="pedigree-children">
+            2 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0035/descendants/" class="pedigree-cell gen-3 male" style="grid-row:4;grid-column:24/25">
+          <span class="pedigree-name">Józef Wieśko</span>
+          <span class="pedigree-years">
+            1944–2007
+          </span>
+          <span class="pedigree-children">
+            1 child
+          </span>
+        </a>
+        <a href="/I0038/people/I0275/descendants/" class="pedigree-cell gen-4 has-further-down male" style="grid-row:5;grid-column:24/25">
+          <span class="pedigree-name">Living I0275</span>
+          <span class="pedigree-years">
+            1968–
+          </span>
+          <span class="pedigree-children">
+            1 child
+          </span>
+        </a>
+        <a href="/I0038/people/I0484/descendants/" class="pedigree-cell gen-2 female" style="grid-row:3;grid-column:25/28">
+          <span class="pedigree-name">Aleksandra Wieśko</span>
+          
+          <span class="pedigree-children">
+            3 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0491/descendants/" class="pedigree-cell gen-3 female" style="grid-row:4;grid-column:25/26">
+          <span class="pedigree-name">Living I0491</span>
+          
+          
+        </a>
+        <a href="/I0038/people/I0492/descendants/" class="pedigree-cell gen-3 female" style="grid-row:4;grid-column:26/27">
+          <span class="pedigree-name">Living I0492</span>
+          
+          
+        </a>
+        <a href="/I0038/people/I0493/descendants/" class="pedigree-cell gen-3 female" style="grid-row:4;grid-column:27/28">
+          <span class="pedigree-name">Living I0493</span>
+          
+          
+        </a>
+        <a href="/I0038/people/I0793/descendants/" class="pedigree-cell gen-1 female" style="grid-row:2;grid-column:28/29">
+          <span class="pedigree-name">Adela Stwoł</span>
+          <span class="pedigree-years">
+            1887–
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0738/descendants/" class="pedigree-cell gen-1 female" style="grid-row:2;grid-column:29/30">
+          <span class="pedigree-name">Placyda Stwoł</span>
+          <span class="pedigree-years">
+            1887–
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0792/descendants/" class="pedigree-cell gen-1 male" style="grid-row:2;grid-column:30/31">
+          <span class="pedigree-name">Bolesław Stwoł</span>
+          <span class="pedigree-years">
+            1890–
+          </span>
+          
+        </a>
+      </div>
+    </div>
+    <div id="map"></div>
+  
+  </main>
+  <footer>
+    <p><a href="https://www.gramps-project.org">Gramps</a> strona drzewa genealogicznego wygenerowana przez <a href="https://github.com/bennuttall/greatgramps">greatgramps</a></p>
+  </footer>
+  
+    <script
+            src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+    var points = [{"lat": 54.84012073, "lon": 26.06268227, "name": "\u015awiranka", "url": "/I0038/places/P0077/", "people": [{"name": "Hipolit Stwo\u0142", "url": "/I0038/people/I0737/", "types": ["Marriage"]}, {"name": "Aurelia Stwo\u0142", "url": "/I0038/people/I0482/", "types": ["Marriage"]}, {"name": "Placyda Stwo\u0142", "url": "/I0038/people/I0738/", "types": ["Marriage"]}]}, {"lat": 54.89689837, "lon": 26.02648743, "name": "Koreniaty", "url": "/I0038/places/P0045/", "people": [{"name": "Aurelia Stwo\u0142", "url": "/I0038/people/I0482/", "types": ["Birth", "Narodziny dziecka"]}, {"name": "Adela Stwo\u0142", "url": "/I0038/people/I0793/", "types": ["Birth"]}, {"name": "Boles\u0142aw Stwo\u0142", "url": "/I0038/people/I0792/", "types": ["Birth"]}, {"name": "Izydor Wie\u015bko", "url": "/I0038/people/I0728/", "types": ["Birth"]}, {"name": "J\u00f3zef Wie\u015bko", "url": "/I0038/people/I0729/", "types": ["Birth"]}]}, {"lat": 54.91826332, "lon": 26.11276388, "name": "Baranie", "url": "/I0038/places/P0015/", "people": [{"name": "Aurelia Stwo\u0142", "url": "/I0038/people/I0482/", "types": ["Narodziny dziecka"]}, {"name": "Wincentyna Wie\u015bko", "url": "/I0038/people/I0760/", "types": ["Birth", "Death"]}, {"name": "Marianna Wie\u015bko", "url": "/I0038/people/I0761/", "types": ["Birth"]}, {"name": "J\u00f3zef Wie\u015bko", "url": "/I0038/people/I0729/", "types": ["Death"]}, {"name": "Jadwiga Wie\u015bko", "url": "/I0038/people/I0506/", "types": ["Birth", "Narodziny dziecka"]}, {"name": "Genowefa Wie\u015bko", "url": "/I0038/people/I0672/", "types": ["Birth"]}, {"name": "Bronis\u0142awa Wie\u015bko", "url": "/I0038/people/I0671/", "types": ["Birth", "Death"]}, {"name": "Bonifacy Wie\u015bko", "url": "/I0038/people/I0762/", "types": ["Birth", "Death"]}, {"name": "Jan Wie\u015bko", "url": "/I0038/people/I0483/", "types": ["Birth"]}, {"name": "Ignacy Wie\u015bko", "url": "/I0038/people/I0036/", "types": ["Birth", "Narodziny dziecka", "Death"]}, {"name": "Julian Czerniawski", "url": "/I0038/people/I0508/", "types": ["Birth"]}, {"name": "Jaros\u0142aw Czerniawski", "url": "/I0038/people/I0509/", "types": ["Birth"]}, {"name": "Living I0011", "url": "/I0038/people/I0011/", "types": ["Birth"]}, {"name": "Jadwiga Wie\u015bko", "url": "/I0038/people/I0038/", "types": ["Birth"]}, {"name": "Zbigniew Wie\u015bko", "url": "/I0038/people/I0034/", "types": ["Birth"]}, {"name": "J\u00f3zef Wie\u015bko", "url": "/I0038/people/I0035/", "types": ["Birth"]}]}, {"lat": 50.9014631, "lon": 15.73280811, "name": "Jelenia G\u00f3ra", "url": "/I0038/places/P0016/", "people": [{"name": "Jan Wie\u015bko", "url": "/I0038/people/I0483/", "types": ["Death"]}, {"name": "Living I0011", "url": "/I0038/people/I0011/", "types": ["Marriage", "Narodziny dziecka"]}, {"name": "Jadwiga Wie\u015bko", "url": "/I0038/people/I0038/", "types": ["Death"]}, {"name": "Zbigniew Wie\u015bko", "url": "/I0038/people/I0034/", "types": ["Narodziny dziecka", "Death"]}, {"name": "J\u00f3zef Wie\u015bko", "url": "/I0038/people/I0035/", "types": ["Narodziny dziecka"]}, {"name": "Living I0006", "url": "/I0038/people/I0006/", "types": ["Birth"]}, {"name": "Living I0005", "url": "/I0038/people/I0005/", "types": ["Birth"]}, {"name": "Living I0000", "url": "/I0038/people/I0000/", "types": ["Birth", "Marriage"]}, {"name": "Living I0057", "url": "/I0038/people/I0057/", "types": ["Birth", "Narodziny dziecka"]}, {"name": "Living I0058", "url": "/I0038/people/I0058/", "types": ["Birth"]}, {"name": "Living I0275", "url": "/I0038/people/I0275/", "types": ["Birth"]}, {"name": "Living I0060", "url": "/I0038/people/I0060/", "types": ["Birth"]}]}, {"lat": 51.2081617, "lon": 16.1603187, "name": "Legnica", "url": "/I0038/places/P0088/", "people": [{"name": "Julian Czerniawski", "url": "/I0038/people/I0508/", "types": ["Death"]}, {"name": "Jaros\u0142aw Czerniawski", "url": "/I0038/people/I0509/", "types": ["Death"]}]}, {"lat": 51.1089776, "lon": 17.0326689, "name": "Wroc\u0142aw", "url": "/I0038/places/P0024/", "people": [{"name": "Ludmi\u0142a Czerniawska", "url": "/I0038/people/I0510/", "types": ["Death"]}, {"name": "J\u00f3zef Czerniawski", "url": "/I0038/people/I0511/", "types": ["Death"]}, {"name": "Living I0006", "url": "/I0038/people/I0006/", "types": ["Marriage"]}, {"name": "Living I0000", "url": "/I0038/people/I0000/", "types": ["Narodziny dziecka"]}, {"name": "Living I0002", "url": "/I0038/people/I0002/", "types": ["Birth"]}, {"name": "Living I0003", "url": "/I0038/people/I0003/", "types": ["Birth"]}, {"name": "Living I0004", "url": "/I0038/people/I0004/", "types": ["Birth"]}]}, {"lat": 54.9746928, "lon": 25.85123, "name": "Pavovere", "url": "/I0038/places/P0032/", "people": [{"name": "J\u00f3zef Wie\u015bko", "url": "/I0038/people/I0035/", "types": ["Death"]}]}, {"lat": 51.2254018, "lon": 6.7763137, "name": "D\u00fcsseldorf", "url": "/I0038/places/P0025/", "people": [{"name": "Living I0005", "url": "/I0038/people/I0005/", "types": ["Narodziny dziecka"]}, {"name": "Living I0012", "url": "/I0038/people/I0012/", "types": ["Birth"]}]}];
+    var map = L.map('map');
+    var bounds = points.map(p => [parseFloat(p.lat), parseFloat(p.lon)]);
+    map.fitBounds(bounds, {padding: [20, 20], maxZoom: 10});
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+    }).addTo(map);
+    points.forEach(function(p) {
+      var peopleHtml = p.people.map(function(person) {
+        return '<a href="' + person.url + '">' + person.name + '</a>: ' + person.types.map(tt).join(', ');
+      }).join('<br>');
+      L.circleMarker([parseFloat(p.lat), parseFloat(p.lon)], {
+        radius: Math.max(4, Math.min(14, 3 + p.people.length * 2)),
+        color: '#5a3e28',
+        fillColor: '#5a3e28',
+        fillOpacity: 0.6,
+        weight: 1,
+      }).addTo(map)
+        .bindPopup('<strong><a href="' + p.url + '">' + p.name + '</a></strong><br>' + peopleHtml);
+    });
+    </script>
+  
+  <script>
+  var viewAs = document.querySelector('.view-as');
+  if (viewAs) {
+    var currentId = viewAs.dataset.current;
+    var path = window.location.pathname;
+    var prefix = '/' + currentId + '/';
+    var pagePath = path.startsWith(prefix) ? path.slice(prefix.length) : '';
+    viewAs.querySelectorAll('a[href]').forEach(function(a) {
+      a.href = a.getAttribute('href') + pagePath;
+    });
+  }
+
+  var tabs = document.querySelector('.person-tabs');
+  if (tabs) {
+    var activeTab = tabs.querySelector('span.active');
+    if (activeTab) {
+      var btn = document.createElement('button');
+      btn.className = 'tabs-toggle';
+      btn.textContent = '▾';
+      btn.setAttribute('aria-label', tt('Toggle tabs'));
+      activeTab.after(btn);
+      btn.addEventListener('click', function() {
+        var open = tabs.classList.toggle('open');
+        btn.textContent = open ? '▴' : '▾';
+      });
+    }
+  }
+
+  var eventsTable = document.querySelector('.events table');
+  if (eventsTable) {
+    var headRow = eventsTable.querySelector('thead tr');
+    var emptyTh = document.createElement('th');
+    emptyTh.className = 'expand-td';
+    headRow.appendChild(emptyTh);
+
+    Array.from(eventsTable.querySelectorAll('tbody tr')).forEach(function(row) {
+      var cell4 = row.cells[3];
+      var cell5 = row.cells[4];
+
+      var expandTd = document.createElement('td');
+      expandTd.className = 'expand-td';
+      row.appendChild(expandTd);
+
+      var parts = [];
+      if (cell4 && cell4.textContent.trim()) parts.push(cell4.innerHTML.trim());
+      if (cell5 && cell5.textContent.trim()) parts.push(cell5.innerHTML.trim());
+      if (!parts.length) return;
+
+      var xbtn = document.createElement('button');
+      xbtn.className = 'row-expand-btn';
+      xbtn.textContent = '▾';
+      expandTd.appendChild(xbtn);
+
+      var detailRow = document.createElement('tr');
+      detailRow.className = 'row-detail';
+      var detailTd = document.createElement('td');
+      detailTd.colSpan = row.cells.length;
+      detailTd.innerHTML = parts.join(' &middot; ');
+      detailRow.appendChild(detailTd);
+      row.after(detailRow);
+
+      xbtn.addEventListener('click', function() {
+        var open = detailRow.classList.toggle('open');
+        xbtn.textContent = open ? '▴' : '▾';
+        detailRow.style.display = open ? '' : 'none';
+      });
+    });
+  }
+  </script>
+</body>
+</html>
+

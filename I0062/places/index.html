@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <script>
+  var GG_I18N = {"Hide parents": "Ukryj rodzic\u00f3w", "Show parents": "Poka\u017c rodzic\u00f3w", "Hide children": "Ukryj dzieci", "Show": "Poka\u017c", "child": "dziecko", "children": "dzieci", "Centre the tree on": "Wy\u015brodkuj drzewo na", "Toggle tabs": "Prze\u0142\u0105cz karty", "Married name": "Nazwisko po \u015blubie", "Birth name": "Nazwisko rodowe", "Married": "Ma\u0142\u017ce\u0144stwo", "Partners": "Partnerzy", "Ancestors": "Przodkowie", "Descendants": "Potomkowie", "Living": "\u017byj\u0105cy", "Has image": "Ma zdj\u0119cie", "No image": "Brak zdj\u0119cia", "of": "z"};
+  var GG_PLURAL = {forms: {"cemetery": ["cmentarz", "cmentarze", "cmentarzy"]}, index: function (n) { return n === 1 ? 0 : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) ? 1 : 2; }};
+  function tt(s) { return GG_I18N[s] || s; }
+  function ttn(singular, plural, n) { var f = GG_PLURAL.forms[singular] || [singular, plural, plural]; return f[GG_PLURAL.index(n)]; }
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Miejsca — Wybierz przodka</title>
+  <link rel="stylesheet" href="/style.css">
+  
+  <link rel="stylesheet" media="print" href="/print.css">
+  
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  
+</head>
+<body>
+  <header>
+    <nav>
+      <button class="nav-toggle" aria-label="Przełącz menu" aria-expanded="false" onclick="var l=document.getElementById('nav-links');var o=l.classList.toggle('open');this.setAttribute('aria-expanded',o)">&#9776;</button>
+      <div id="nav-links" class="nav-links">
+        <a class="secondary" href="/index.html">Start</a>
+        <a class="secondary" href="/I0062/index.html">Statystyka drzewa</a>
+        <a class="secondary" href="/I0062/people/I0062/">Ja</a>
+        <a class="secondary" href="/I0062/explore/">Drzewo</a>
+        <a class="secondary" href="/I0062/people/">Osoby</a>
+        <a class="secondary" href="/I0062/places/">Miejsca</a>
+        <a class="secondary" href="/I0062/events/">Zdarzenia</a>
+        <a class="secondary" href="/I0062/census/">Spis</a>
+        <a class="secondary" href="/I0062/cemeteries/">Cmentarze</a>
+        <a class="secondary" href="/I0062/birthdays/">Urodziny</a>
+        <a class="secondary" href="/I0062/surnames/">Nazwiska</a>
+        <details class="secondary view-as" data-current="I0062">
+          <summary>Przeglądasz jako Zdzisław &mdash; zmień</summary>
+          <ul>
+            <li>
+              <a href="/I0004/">Living I0004</a>
+            </li>
+            <li>
+              <a href="/I0265/">Józef Wojciechowski</a>
+            </li>
+            <li>
+              <a href="/I0061/">Władysława Frątczak</a>
+            </li>
+            <li>
+              <a href="/I0038/">Jadwiga Wieśko</a>
+            </li>
+          </ul>
+        </details>
+        
+      </div>
+    </nav>
+  </header>
+  <main>
+    
+    <h1>Miejsca</h1>
+
+    <div id="map"></div>
+
+    <input type="search" id="search" placeholder="Szukaj miejsc…">
+    <p id="count"></p>
+    <table id="places-table" class="events-table">
+      <thead>
+        <tr>
+          <th data-col="0" class="sortable sort-asc">Miejsce</th>
+          <th data-col="1" class="sortable">Typ</th>
+          <th data-col="2" class="sortable">Położony w</th>
+          <th data-col="3" class="sortable">Zdarzenia</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="P0003/">Rokitno</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="52">52</td>
+        </tr>
+        <tr>
+          <td><a href="P0016/">Jelenia Góra</a></td>
+          <td class="year">Miasto</td>
+          
+          <td></td>
+          <td class="year" data-val="38">38</td>
+        </tr>
+        <tr>
+          <td><a href="P0077/">Świranka</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="32">32</td>
+        </tr>
+        <tr>
+          <td><a href="P0021/">Łaznów</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="31">31</td>
+        </tr>
+        <tr>
+          <td><a href="P0015/">Baranie</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0079/">Kluszczany</a>
+          </td>
+          
+          <td class="year" data-val="22">22</td>
+        </tr>
+        <tr>
+          <td><a href="P0079/">Kluszczany</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="22">22</td>
+        </tr>
+        <tr>
+          <td><a href="P0017/">Szczebrzusz</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="21">21</td>
+        </tr>
+        <tr>
+          <td><a href="P0008/">Łęki Dolne</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="20">20</td>
+        </tr>
+        <tr>
+          <td><a href="P0045/">Koreniaty</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0077/">Świranka</a>
+          </td>
+          
+          <td class="year" data-val="19">19</td>
+        </tr>
+        <tr>
+          <td><a href="P0082/">Wykno</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0054/">Będków</a>
+          </td>
+          
+          <td class="year" data-val="18">18</td>
+        </tr>
+        <tr>
+          <td><a href="P0054/">Będków</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="18">18</td>
+        </tr>
+        <tr>
+          <td><a href="P0013/">Grodzisk Mazowiecki</a></td>
+          <td class="year">Miasto</td>
+          
+          <td></td>
+          <td class="year" data-val="16">16</td>
+        </tr>
+        <tr>
+          <td><a href="P0020/">Nowe Chrusty</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0021/">Łaznów</a>
+          </td>
+          
+          <td class="year" data-val="10">10</td>
+        </tr>
+        <tr>
+          <td><a href="P0014/">Wiskitki</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="10">10</td>
+        </tr>
+        <tr>
+          <td><a href="P0002/">Błonie</a></td>
+          <td class="year">Miasto</td>
+          
+          <td></td>
+          <td class="year" data-val="9">9</td>
+        </tr>
+        <tr>
+          <td><a href="P0001/">Nadarzyn</a></td>
+          <td class="year">Miasto</td>
+          
+          <td></td>
+          <td class="year" data-val="8">8</td>
+        </tr>
+        <tr>
+          <td><a href="P0024/">Wrocław</a></td>
+          <td class="year">Miasto</td>
+          
+          <td></td>
+          <td class="year" data-val="8">8</td>
+        </tr>
+        <tr>
+          <td><a href="P0027/">Zborówek</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="7">7</td>
+        </tr>
+        <tr>
+          <td><a href="P0023/">Klonówek</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="6">6</td>
+        </tr>
+        <tr>
+          <td><a href="P0022/">Kalisz</a></td>
+          <td class="year">Miasto</td>
+          
+          <td></td>
+          <td class="year" data-val="6">6</td>
+        </tr>
+        <tr>
+          <td><a href="P0029/">Chicago</a></td>
+          <td class="year">Miasto</td>
+          
+          <td></td>
+          <td class="year" data-val="6">6</td>
+        </tr>
+        <tr>
+          <td><a href="P0031/">Hadziłuny</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0077/">Świranka</a>
+          </td>
+          
+          <td class="year" data-val="5">5</td>
+        </tr>
+        <tr>
+          <td><a href="P0000/">Płochocin</a></td>
+          <td class="year">Miasto</td>
+          <td>
+            <a href="/I0062/places/P0003/">Rokitno</a>
+          </td>
+          
+          <td class="year" data-val="5">5</td>
+        </tr>
+        <tr>
+          <td><a href="P0010/">Ryczyska</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0070/">Zwola Poduchowna</a>
+          </td>
+          
+          <td class="year" data-val="5">5</td>
+        </tr>
+        <tr>
+          <td><a href="P0043/">Łódź</a></td>
+          <td class="year">Miasto</td>
+          
+          <td></td>
+          <td class="year" data-val="5">5</td>
+        </tr>
+        <tr>
+          <td><a href="P0070/">Zwola Poduchowna</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="5">5</td>
+        </tr>
+        <tr>
+          <td><a href="P0007/">Łęki Górne</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="4">4</td>
+        </tr>
+        <tr>
+          <td><a href="P0036/">Leszno</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="4">4</td>
+        </tr>
+        <tr>
+          <td><a href="P0053/">Warszawa</a></td>
+          <td class="year">Miasto</td>
+          
+          <td></td>
+          <td class="year" data-val="4">4</td>
+        </tr>
+        <tr>
+          <td><a href="P0083/">Kał</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0084/">Czarnocin</a>
+          </td>
+          
+          <td class="year" data-val="4">4</td>
+        </tr>
+        <tr>
+          <td><a href="P0072/">Ostrów Wielkopolski</a></td>
+          <td class="year">Miasto</td>
+          
+          <td></td>
+          <td class="year" data-val="4">4</td>
+        </tr>
+        <tr>
+          <td><a href="P0084/">Czarnocin</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="4">4</td>
+        </tr>
+        <tr>
+          <td><a href="P0049/">Krosna</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0003/">Rokitno</a>
+          </td>
+          
+          <td class="year" data-val="3">3</td>
+        </tr>
+        <tr>
+          <td><a href="P0041/">Lublin</a></td>
+          <td class="year">Miasto</td>
+          
+          <td></td>
+          <td class="year" data-val="3">3</td>
+        </tr>
+        <tr>
+          <td><a href="P0048/">Gace Słupieckie</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0027/">Zborówek</a>
+          </td>
+          
+          <td class="year" data-val="3">3</td>
+        </tr>
+        <tr>
+          <td><a href="P0006/">Pilzno</a></td>
+          <td class="year">Miasto</td>
+          
+          <td></td>
+          <td class="year" data-val="3">3</td>
+        </tr>
+        <tr>
+          <td><a href="P0051/">Gołaszew</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0003/">Rokitno</a>
+          </td>
+          
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="P0088/">Legnica</a></td>
+          <td class="year">Miasto</td>
+          
+          <td></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="P0038/">Brwinów</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="P0059/">Słupiec</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="P0089/">Bieganów</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0014/">Wiskitki</a>
+          </td>
+          
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="P0042/">Bezwola</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0068/">Wohyń</a>
+          </td>
+          
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="P0026/">Komorów</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0027/">Zborówek</a>
+          </td>
+          
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="P0011/">Ryki</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="P0068/">Wohyń</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="P0030/">Olsztyn</a></td>
+          <td class="year">Miasto</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0067/">Białuty</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0036/">Leszno</a>
+          </td>
+          
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0052/">Wolica</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0003/">Rokitno</a>
+          </td>
+          
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0028/">Węgliniec</a></td>
+          <td class="year">Miasto</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0056/">Będzelin</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0021/">Łaznów</a>
+          </td>
+          
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0063/">Stawki Potworowskie</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0062/">Dobra</a>
+          </td>
+          
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0035/">Kock</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0057/">Niekraszuny</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0090/">Wola Grodziska</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0013/">Grodzisk Mazowiecki</a>
+          </td>
+          
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0004/">Zaborów</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0025/">Düsseldorf</a></td>
+          <td class="year">Miasto</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0040/">Słotowa</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0066/">Bogusze</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0011/">Ryki</a>
+          </td>
+          
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0037/">Babice</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0075/">Gliwice</a></td>
+          <td class="year">Miasto</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0047/">Numazu</a></td>
+          <td class="year">Miasto</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0078/">Bystrzyca Kłodzka</a></td>
+          <td class="year">Miasto</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0069/">Kośminek</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0041/">Lublin</a>
+          </td>
+          
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0064/">Rusiec</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0001/">Nadarzyn</a>
+          </td>
+          
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0050/">Solipsa</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0053/">Warszawa</a>
+          </td>
+          
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0018/">Pacanów</a></td>
+          <td class="year">Miasto</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0034/">Raszyn</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0060/">Łęg</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0061/">Skęczniew</a>
+          </td>
+          
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0009/">Karolin</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0091/">Opypy</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0038/">Brwinów</a>
+          </td>
+          
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0080/">Annówka</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0081/">Kock</a>
+          </td>
+          
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0076/">Miłaczew</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0058/">Szczypiorno</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0012/">Żbików</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0074/">Chlebów</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0073/">Turek</a>
+          </td>
+          
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0087/">Dulczówka</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0006/">Pilzno</a>
+          </td>
+          
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0032/">Pavovere</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0046/">Płock</a></td>
+          <td class="year">Miasto</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0065/">Sobieszów</a></td>
+          <td class="year">Wieś</td>
+          <td>
+            <a href="/I0062/places/P0016/">Jelenia Góra</a>
+          </td>
+          
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0061/">Skęczniew</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0062/">Dobra</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0073/">Turek</a></td>
+          <td class="year">Miasto</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="P0081/">Kock</a></td>
+          <td class="year">Wieś</td>
+          
+          <td></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </main>
+  <footer>
+    <p><a href="https://www.gramps-project.org">Gramps</a> strona drzewa genealogicznego wygenerowana przez <a href="https://github.com/bennuttall/greatgramps">greatgramps</a></p>
+  </footer>
+  
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+    var map = L.map('map');
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+    }).addTo(map);
+
+    var places = [{"lat": 52.18984996, "lon": 20.64855634, "name": "Rokitno", "url": "P0003/", "count": 52}, {"lat": 50.9014631, "lon": 15.73280811, "name": "Jelenia G\u00f3ra", "url": "P0016/", "count": 38}, {"lat": 54.84012073, "lon": 26.06268227, "name": "\u015awiranka", "url": "P0077/", "count": 32}, {"lat": 51.628, "lon": 19.78394, "name": "\u0141azn\u00f3w", "url": "P0021/", "count": 31}, {"lat": 54.91826332, "lon": 26.11276388, "name": "Baranie", "url": "P0015/", "count": 22}, {"lat": 54.964663, "lon": 26.1589782, "name": "Kluszczany", "url": "P0079/", "count": 22}, {"lat": 50.3667715, "lon": 21.1693614, "name": "Szczebrzusz", "url": "P0017/", "count": 21}, {"lat": 49.97818512, "lon": 21.23455524, "name": "\u0141\u0119ki Dolne", "url": "P0008/", "count": 20}, {"lat": 54.89689837, "lon": 26.02648743, "name": "Koreniaty", "url": "P0045/", "count": 19}, {"lat": 51.5870133, "lon": 19.7903958, "name": "Wykno", "url": "P0082/", "count": 18}, {"lat": 51.5882028, "lon": 19.7447311, "name": "B\u0119dk\u00f3w", "url": "P0054/", "count": 18}, {"lat": 52.1066223, "lon": 20.6313441, "name": "Grodzisk Mazowiecki", "url": "P0013/", "count": 16}, {"lat": 51.6975464, "lon": 19.7907985, "name": "Nowe Chrusty", "url": "P0020/", "count": 10}, {"lat": 52.0868993, "lon": 20.3832461, "name": "Wiskitki", "url": "P0014/", "count": 10}, {"lat": 52.19857958, "lon": 20.6155014, "name": "B\u0142onie", "url": "P0002/", "count": 9}, {"lat": 52.09357021, "lon": 20.80693242, "name": "Nadarzyn", "url": "P0001/", "count": 8}, {"lat": 51.1089776, "lon": 17.0326689, "name": "Wroc\u0142aw", "url": "P0024/", "count": 8}, {"lat": 50.3926864, "lon": 21.1053039, "name": "Zbor\u00f3wek", "url": "P0027/", "count": 7}, {"lat": 51.8219495, "lon": 18.5928494, "name": "Klon\u00f3wek", "url": "P0023/", "count": 6}, {"lat": 51.7472867, "lon": 18.079532, "name": "Kalisz", "url": "P0022/", "count": 6}, {"lat": 41.8755616, "lon": -87.6244212, "name": "Chicago", "url": "P0029/", "count": 6}, {"lat": 54.900822, "lon": 26.05022, "name": "Hadzi\u0142uny", "url": "P0031/", "count": 5}, {"lat": 52.20796335, "lon": 20.72055817, "name": "P\u0142ochocin", "url": "P0000/", "count": 5}, {"lat": 51.86351213, "lon": 21.83712959, "name": "Ryczyska", "url": "P0010/", "count": 5}, {"lat": 51.7687323, "lon": 19.4569911, "name": "\u0141\u00f3d\u017a", "url": "P0043/", "count": 5}, {"lat": 51.8700515, "lon": 21.8763962, "name": "Zwola Poduchowna", "url": "P0070/", "count": 5}, {"lat": 49.97525965, "lon": 21.1869514, "name": "\u0141\u0119ki G\u00f3rne", "url": "P0007/", "count": 4}, {"lat": 52.2579481, "lon": 20.5914349, "name": "Leszno", "url": "P0036/", "count": 4}, {"lat": 52.2319581, "lon": 21.0067249, "name": "Warszawa", "url": "P0053/", "count": 4}, {"lat": 51.582885, "lon": 19.7358832, "name": "Ka\u0142", "url": "P0083/", "count": 4}, {"lat": 51.6495023, "lon": 17.8167085, "name": "Ostr\u00f3w Wielkopolski", "url": "P0072/", "count": 4}, {"lat": 51.5888677, "lon": 19.6829303, "name": "Czarnocin", "url": "P0084/", "count": 4}, {"lat": 52.17159422, "lon": 20.71787596, "name": "Krosna", "url": "P0049/", "count": 3}, {"lat": 51.250559, "lon": 22.5701022, "name": "Lublin", "url": "P0041/", "count": 3}, {"lat": 50.3656382, "lon": 21.151061, "name": "Gace S\u0142upieckie", "url": "P0048/", "count": 3}, {"lat": 49.97911218, "lon": 21.29030228, "name": "Pilzno", "url": "P0006/", "count": 3}, {"lat": 52.2079766, "lon": 20.7493392, "name": "Go\u0142aszew", "url": "P0051/", "count": 2}, {"lat": 51.2081617, "lon": 16.1603187, "name": "Legnica", "url": "P0088/", "count": 2}, {"lat": 52.1425551, "lon": 20.7170701, "name": "Brwin\u00f3w", "url": "P0038/", "count": 2}, {"lat": 50.3577457, "lon": 21.1891371, "name": "S\u0142upiec", "url": "P0059/", "count": 2}, {"lat": 52.0452487, "lon": 20.4946746, "name": "Biegan\u00f3w", "url": "P0089/", "count": 2}, {"lat": 51.7641151, "lon": 22.7957593, "name": "Bezwola", "url": "P0042/", "count": 2}, {"lat": 50.35877384, "lon": 21.11683973, "name": "Komor\u00f3w", "url": "P0026/", "count": 2}, {"lat": 51.62735216, "lon": 21.93411827, "name": "Ryki", "url": "P0011/", "count": 2}, {"lat": 51.7562261, "lon": 22.7863152, "name": "Wohy\u0144", "url": "P0068/", "count": 2}, {"lat": 53.77714328, "lon": 20.47491074, "name": "Olsztyn", "url": "P0030/", "count": 1}, {"lat": 52.22426619, "lon": 20.60249811, "name": "Bia\u0142uty", "url": "P0067/", "count": 1}, {"lat": 52.11921308, "lon": 20.85953951, "name": "Wolica", "url": "P0052/", "count": 1}, {"lat": 51.2871203, "lon": 15.2241355, "name": "W\u0119gliniec", "url": "P0028/", "count": 1}, {"lat": 51.7141211, "lon": 19.8137907, "name": "B\u0119dzelin", "url": "P0056/", "count": 1}, {"lat": 51.91796698, "lon": 18.59023478, "name": "Stawki Potworowskie", "url": "P0063/", "count": 1}, {"lat": 51.6383917, "lon": 22.4478158, "name": "Kock", "url": "P0035/", "count": 1}, {"lat": 54.86542013, "lon": 25.98550916, "name": "Niekraszuny", "url": "P0057/", "count": 1}, {"lat": 52.10735862, "lon": 20.59832608, "name": "Wola Grodziska", "url": "P0090/", "count": 1}, {"lat": 52.2627149, "lon": 20.67764282, "name": "Zabor\u00f3w", "url": "P0004/", "count": 1}, {"lat": 51.2254018, "lon": 6.7763137, "name": "D\u00fcsseldorf", "url": "P0025/", "count": 1}, {"lat": 49.9439019, "lon": 21.2871979, "name": "S\u0142otowa", "url": "P0040/", "count": 1}, {"lat": 51.61322258, "lon": 21.94980413, "name": "Bogusze", "url": "P0066/", "count": 1}, {"lat": 52.252222, "lon": 20.8406349, "name": "Babice", "url": "P0037/", "count": 1}, {"lat": 50.294113, "lon": 18.6657306, "name": "Gliwice", "url": "P0075/", "count": 1}, {"lat": 35.0957963, "lon": 138.8633946, "name": "Numazu", "url": "P0047/", "count": 1}, {"lat": 50.2969166, "lon": 16.65183891, "name": "Bystrzyca K\u0142odzka", "url": "P0078/", "count": 1}, {"lat": 51.2254421, "lon": 22.5949726, "name": "Ko\u015bminek", "url": "P0069/", "count": 1}, {"lat": 52.0692577, "lon": 20.799382, "name": "Rusiec", "url": "P0064/", "count": 1}, {"lat": 52.19558658, "lon": 20.91476083, "name": "Solipsa", "url": "P0050/", "count": 1}, {"lat": 50.3999656, "lon": 21.0409852, "name": "Pacan\u00f3w", "url": "P0018/", "count": 1}, {"lat": 52.1583333, "lon": 20.9241667, "name": "Raszyn", "url": "P0034/", "count": 1}, {"lat": 51.83133957, "lon": 18.70209259, "name": "\u0141\u0119g", "url": "P0060/", "count": 1}, {"lat": 52.11874411, "lon": 20.75317383, "name": "Karolin", "url": "P0009/", "count": 1}, {"lat": 52.087854, "lon": 20.6793802, "name": "Opypy", "url": "P0091/", "count": 1}, {"lat": 51.6666667, "lon": 22.4666667, "name": "Ann\u00f3wka", "url": "P0080/", "count": 1}, {"lat": 51.9363989, "lon": 18.4159727, "name": "Mi\u0142aczew", "url": "P0076/", "count": 1}, {"lat": 51.7248476, "lon": 18.0230609, "name": "Szczypiorno", "url": "P0058/", "count": 1}, {"lat": 52.18056604, "lon": 20.7856822, "name": "\u017bbik\u00f3w", "url": "P0012/", "count": 1}, {"lat": 52.023339, "lon": 18.58184, "name": "Chleb\u00f3w", "url": "P0074/", "count": 1}, {"lat": 49.98044267, "lon": 21.26397698, "name": "Dulcz\u00f3wka", "url": "P0087/", "count": 1}, {"lat": 54.9746928, "lon": 25.85123, "name": "Pavovere", "url": "P0032/", "count": 1}, {"lat": 52.5464521, "lon": 19.7008606, "name": "P\u0142ock", "url": "P0046/", "count": 1}, {"lat": 50.847045, "lon": 15.6414145, "name": "Sobiesz\u00f3w", "url": "P0065/", "count": 1}, {"lat": 51.8735, "lon": 18.68988, "name": "Sk\u0119czniew", "url": "P0061/", "count": 1}, {"lat": 51.9161774, "lon": 18.6159693, "name": "Dobra", "url": "P0062/", "count": 1}, {"lat": 52.01595, "lon": 18.50191, "name": "Turek", "url": "P0073/", "count": 1}, {"lat": 51.6383917, "lon": 22.4478158, "name": "Kock", "url": "P0081/", "count": 1}];
+    if (places.length) {
+      map.fitBounds(places.map(p => [p.lat, p.lon]), {padding: [20, 20], maxZoom: 10});
+    } else {
+      map.setView([53.5, -1.5], 6);
+    }
+
+    places.forEach(function(p) {
+      var marker = L.circleMarker([p.lat, p.lon], {
+        radius: Math.max(4, Math.min(14, 3 + p.count / 10)),
+        color: '#5a3e28',
+        fillColor: '#5a3e28',
+        fillOpacity: 0.6,
+        weight: 1,
+      }).addTo(map);
+      marker.bindPopup('<a href="' + p.url + '">' + p.name + '</a> (' + p.count + ' events)');
+    });
+    </script>
+    <script>
+    const tbody = document.querySelector('#places-table tbody');
+    const rows = Array.from(tbody.querySelectorAll('tr'));
+    const countEl = document.getElementById('count');
+    const total = rows.length;
+
+    function updateCount(visible) {
+      countEl.textContent = visible === total ? `${total.toLocaleString()} places` : `${visible.toLocaleString()} of ${total.toLocaleString()} places`;
+    }
+    updateCount(total);
+
+    document.getElementById('search').addEventListener('input', function() {
+      const q = this.value.toLowerCase();
+      let visible = 0;
+      rows.forEach(row => {
+        const show = [0, 2].some(i => row.cells[i].textContent.toLowerCase().includes(q));
+        row.hidden = !show;
+        if (show) visible++;
+      });
+      updateCount(visible);
+    });
+
+    let sortCol = null, sortAsc = true;
+    document.querySelectorAll('#places-table th').forEach(th => {
+      th.style.cursor = 'pointer';
+      th.addEventListener('click', () => {
+        const col = parseInt(th.dataset.col);
+        sortAsc = sortCol === col ? !sortAsc : true;
+        sortCol = col;
+        document.querySelectorAll('#places-table th').forEach(h => h.classList.remove('sort-asc', 'sort-desc'));
+        th.classList.add(sortAsc ? 'sort-asc' : 'sort-desc');
+        rows.sort((a, b) => {
+          const aCell = a.cells[col], bCell = b.cells[col];
+          const aVal = aCell.dataset.val ?? aCell.textContent;
+          const bVal = bCell.dataset.val ?? bCell.textContent;
+          const aNum = parseFloat(aVal), bNum = parseFloat(bVal);
+          const cmp = (!isNaN(aNum) && !isNaN(bNum)) ? aNum - bNum : aVal.localeCompare(bVal);
+          return sortAsc ? cmp : -cmp;
+        });
+        rows.forEach(r => tbody.appendChild(r));
+      });
+    });
+    </script>
+  
+  <script>
+  var viewAs = document.querySelector('.view-as');
+  if (viewAs) {
+    var currentId = viewAs.dataset.current;
+    var path = window.location.pathname;
+    var prefix = '/' + currentId + '/';
+    var pagePath = path.startsWith(prefix) ? path.slice(prefix.length) : '';
+    viewAs.querySelectorAll('a[href]').forEach(function(a) {
+      a.href = a.getAttribute('href') + pagePath;
+    });
+  }
+
+  var tabs = document.querySelector('.person-tabs');
+  if (tabs) {
+    var activeTab = tabs.querySelector('span.active');
+    if (activeTab) {
+      var btn = document.createElement('button');
+      btn.className = 'tabs-toggle';
+      btn.textContent = '▾';
+      btn.setAttribute('aria-label', tt('Toggle tabs'));
+      activeTab.after(btn);
+      btn.addEventListener('click', function() {
+        var open = tabs.classList.toggle('open');
+        btn.textContent = open ? '▴' : '▾';
+      });
+    }
+  }
+
+  var eventsTable = document.querySelector('.events table');
+  if (eventsTable) {
+    var headRow = eventsTable.querySelector('thead tr');
+    var emptyTh = document.createElement('th');
+    emptyTh.className = 'expand-td';
+    headRow.appendChild(emptyTh);
+
+    Array.from(eventsTable.querySelectorAll('tbody tr')).forEach(function(row) {
+      var cell4 = row.cells[3];
+      var cell5 = row.cells[4];
+
+      var expandTd = document.createElement('td');
+      expandTd.className = 'expand-td';
+      row.appendChild(expandTd);
+
+      var parts = [];
+      if (cell4 && cell4.textContent.trim()) parts.push(cell4.innerHTML.trim());
+      if (cell5 && cell5.textContent.trim()) parts.push(cell5.innerHTML.trim());
+      if (!parts.length) return;
+
+      var xbtn = document.createElement('button');
+      xbtn.className = 'row-expand-btn';
+      xbtn.textContent = '▾';
+      expandTd.appendChild(xbtn);
+
+      var detailRow = document.createElement('tr');
+      detailRow.className = 'row-detail';
+      var detailTd = document.createElement('td');
+      detailTd.colSpan = row.cells.length;
+      detailTd.innerHTML = parts.join(' &middot; ');
+      detailRow.appendChild(detailTd);
+      row.after(detailRow);
+
+      xbtn.addEventListener('click', function() {
+        var open = detailRow.classList.toggle('open');
+        xbtn.textContent = open ? '▴' : '▾';
+        detailRow.style.display = open ? '' : 'none';
+      });
+    });
+  }
+  </script>
+</body>
+</html>
+

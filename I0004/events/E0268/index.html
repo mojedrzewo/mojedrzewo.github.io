@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <script>
+  var GG_I18N = {"Hide parents": "Ukryj rodzic\u00f3w", "Show parents": "Poka\u017c rodzic\u00f3w", "Hide children": "Ukryj dzieci", "Show": "Poka\u017c", "child": "dziecko", "children": "dzieci", "Centre the tree on": "Wy\u015brodkuj drzewo na", "Toggle tabs": "Prze\u0142\u0105cz karty", "Married name": "Nazwisko po \u015blubie", "Birth name": "Nazwisko rodowe", "Married": "Ma\u0142\u017ce\u0144stwo", "Partners": "Partnerzy", "Ancestors": "Przodkowie", "Descendants": "Potomkowie", "Living": "\u017byj\u0105cy", "Has image": "Ma zdj\u0119cie", "No image": "Brak zdj\u0119cia", "of": "z"};
+  var GG_PLURAL = {forms: {"cemetery": ["cmentarz", "cmentarze", "cmentarzy"]}, index: function (n) { return n === 1 ? 0 : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) ? 1 : 2; }};
+  function tt(s) { return GG_I18N[s] || s; }
+  function ttn(singular, plural, n) { var f = GG_PLURAL.forms[singular] || [singular, plural, plural]; return f[GG_PLURAL.index(n)]; }
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Narodziny: Marianna Malinowska — Wybierz przodka</title>
+  <link rel="stylesheet" href="/style.css">
+  
+  <link rel="stylesheet" media="print" href="/print.css">
+  
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  
+</head>
+<body>
+  <header>
+    <nav>
+      <button class="nav-toggle" aria-label="Przełącz menu" aria-expanded="false" onclick="var l=document.getElementById('nav-links');var o=l.classList.toggle('open');this.setAttribute('aria-expanded',o)">&#9776;</button>
+      <div id="nav-links" class="nav-links">
+        <a class="secondary" href="/index.html">Start</a>
+        <a class="secondary" href="/I0004/index.html">Statystyka drzewa</a>
+        <a class="secondary" href="/I0004/people/I0004/">Ja</a>
+        <a class="secondary" href="/I0004/explore/">Drzewo</a>
+        <a class="secondary" href="/I0004/people/">Osoby</a>
+        <a class="secondary" href="/I0004/places/">Miejsca</a>
+        <a class="secondary" href="/I0004/events/">Zdarzenia</a>
+        <a class="secondary" href="/I0004/census/">Spis</a>
+        <a class="secondary" href="/I0004/cemeteries/">Cmentarze</a>
+        <a class="secondary" href="/I0004/birthdays/">Urodziny</a>
+        <a class="secondary" href="/I0004/surnames/">Nazwiska</a>
+        <details class="secondary view-as" data-current="I0004">
+          <summary>Przeglądasz jako Living &mdash; zmień</summary>
+          <ul>
+            <li>
+              <a href="/I0265/">Józef Wojciechowski</a>
+            </li>
+            <li>
+              <a href="/I0062/">Zdzisław Frątczak</a>
+            </li>
+            <li>
+              <a href="/I0061/">Władysława Frątczak</a>
+            </li>
+            <li>
+              <a href="/I0038/">Jadwiga Wieśko</a>
+            </li>
+          </ul>
+        </details>
+        
+      </div>
+    </nav>
+  </header>
+  <main>
+    
+
+
+    <h1>
+      Birth
+      
+       of
+        <a href="/I0004/people/I0221/" class="female">Marianna Malinowska</a>
+      
+      
+      
+      
+      
+    </h1>
+
+    
+
+    
+
+    <table class="events">
+      <tr>
+        <th>Data</th>
+        <td>1899</td>
+      </tr>
+      <tr>
+        <th>Miejsce</th>
+        <td>
+          <a href="/I0004/places/P0020/">Nowe Chrusty</a>
+          
+        </td>
+      </tr>
+      
+      <tr>
+        <th>Pokrewieństwo</th>
+        <td>Praprapraciotka</td>
+      </tr>
+      
+    </table>
+
+    <div id="map"></div>
+
+    
+
+    
+
+    
+
+    
+  
+  </main>
+  <footer>
+    <p><a href="https://www.gramps-project.org">Gramps</a> strona drzewa genealogicznego wygenerowana przez <a href="https://github.com/bennuttall/greatgramps">greatgramps</a></p>
+  </footer>
+  
+    <script
+            src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+    var points = [{"lat": 51.6975464, "lon": 19.7907985, "name": "Nowe Chrusty", "url": "/I0004/places/P0020/"}];
+    var map = L.map('map');
+    var bounds = points.map(p => [p.lat, p.lon]);
+    map.fitBounds(bounds, {padding: [20, 20], maxZoom: 10});
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+    }).addTo(map);
+    points.forEach(function(p) {
+      L.marker([p.lat, p.lon]).addTo(map)
+        .bindPopup('<a href="' + p.url + '">' + p.name + '</a>');
+    });
+    </script>
+  
+  <script>
+  var viewAs = document.querySelector('.view-as');
+  if (viewAs) {
+    var currentId = viewAs.dataset.current;
+    var path = window.location.pathname;
+    var prefix = '/' + currentId + '/';
+    var pagePath = path.startsWith(prefix) ? path.slice(prefix.length) : '';
+    viewAs.querySelectorAll('a[href]').forEach(function(a) {
+      a.href = a.getAttribute('href') + pagePath;
+    });
+  }
+
+  var tabs = document.querySelector('.person-tabs');
+  if (tabs) {
+    var activeTab = tabs.querySelector('span.active');
+    if (activeTab) {
+      var btn = document.createElement('button');
+      btn.className = 'tabs-toggle';
+      btn.textContent = '▾';
+      btn.setAttribute('aria-label', tt('Toggle tabs'));
+      activeTab.after(btn);
+      btn.addEventListener('click', function() {
+        var open = tabs.classList.toggle('open');
+        btn.textContent = open ? '▴' : '▾';
+      });
+    }
+  }
+
+  var eventsTable = document.querySelector('.events table');
+  if (eventsTable) {
+    var headRow = eventsTable.querySelector('thead tr');
+    var emptyTh = document.createElement('th');
+    emptyTh.className = 'expand-td';
+    headRow.appendChild(emptyTh);
+
+    Array.from(eventsTable.querySelectorAll('tbody tr')).forEach(function(row) {
+      var cell4 = row.cells[3];
+      var cell5 = row.cells[4];
+
+      var expandTd = document.createElement('td');
+      expandTd.className = 'expand-td';
+      row.appendChild(expandTd);
+
+      var parts = [];
+      if (cell4 && cell4.textContent.trim()) parts.push(cell4.innerHTML.trim());
+      if (cell5 && cell5.textContent.trim()) parts.push(cell5.innerHTML.trim());
+      if (!parts.length) return;
+
+      var xbtn = document.createElement('button');
+      xbtn.className = 'row-expand-btn';
+      xbtn.textContent = '▾';
+      expandTd.appendChild(xbtn);
+
+      var detailRow = document.createElement('tr');
+      detailRow.className = 'row-detail';
+      var detailTd = document.createElement('td');
+      detailTd.colSpan = row.cells.length;
+      detailTd.innerHTML = parts.join(' &middot; ');
+      detailRow.appendChild(detailTd);
+      row.after(detailRow);
+
+      xbtn.addEventListener('click', function() {
+        var open = detailRow.classList.toggle('open');
+        xbtn.textContent = open ? '▴' : '▾';
+        detailRow.style.display = open ? '' : 'none';
+      });
+    });
+  }
+  </script>
+</body>
+</html>
+

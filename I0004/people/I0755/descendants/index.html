@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <script>
+  var GG_I18N = {"Hide parents": "Ukryj rodzic\u00f3w", "Show parents": "Poka\u017c rodzic\u00f3w", "Hide children": "Ukryj dzieci", "Show": "Poka\u017c", "child": "dziecko", "children": "dzieci", "Centre the tree on": "Wy\u015brodkuj drzewo na", "Toggle tabs": "Prze\u0142\u0105cz karty", "Married name": "Nazwisko po \u015blubie", "Birth name": "Nazwisko rodowe", "Married": "Ma\u0142\u017ce\u0144stwo", "Partners": "Partnerzy", "Ancestors": "Przodkowie", "Descendants": "Potomkowie", "Living": "\u017byj\u0105cy", "Has image": "Ma zdj\u0119cie", "No image": "Brak zdj\u0119cia", "of": "z"};
+  var GG_PLURAL = {forms: {"cemetery": ["cmentarz", "cmentarze", "cmentarzy"]}, index: function (n) { return n === 1 ? 0 : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) ? 1 : 2; }};
+  function tt(s) { return GG_I18N[s] || s; }
+  function ttn(singular, plural, n) { var f = GG_PLURAL.forms[singular] || [singular, plural, plural]; return f[GG_PLURAL.index(n)]; }
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Katarzyna Lydel — Drzewo potomków</title>
+  <link rel="stylesheet" href="/style.css">
+  
+  <link rel="stylesheet" media="print" href="/print.css">
+  
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  
+</head>
+<body>
+  <header>
+    <nav>
+      <button class="nav-toggle" aria-label="Przełącz menu" aria-expanded="false" onclick="var l=document.getElementById('nav-links');var o=l.classList.toggle('open');this.setAttribute('aria-expanded',o)">&#9776;</button>
+      <div id="nav-links" class="nav-links">
+        <a class="secondary" href="/index.html">Start</a>
+        <a class="secondary" href="/I0004/index.html">Statystyka drzewa</a>
+        <a class="secondary" href="/I0004/people/I0004/">Ja</a>
+        <a class="secondary" href="/I0004/explore/">Drzewo</a>
+        <a class="secondary" href="/I0004/people/">Osoby</a>
+        <a class="secondary" href="/I0004/places/">Miejsca</a>
+        <a class="secondary" href="/I0004/events/">Zdarzenia</a>
+        <a class="secondary" href="/I0004/census/">Spis</a>
+        <a class="secondary" href="/I0004/cemeteries/">Cmentarze</a>
+        <a class="secondary" href="/I0004/birthdays/">Urodziny</a>
+        <a class="secondary" href="/I0004/surnames/">Nazwiska</a>
+        <details class="secondary view-as" data-current="I0004">
+          <summary>Przeglądasz jako Living &mdash; zmień</summary>
+          <ul>
+            <li>
+              <a href="/I0265/">Józef Wojciechowski</a>
+            </li>
+            <li>
+              <a href="/I0062/">Zdzisław Frątczak</a>
+            </li>
+            <li>
+              <a href="/I0061/">Władysława Frątczak</a>
+            </li>
+            <li>
+              <a href="/I0038/">Jadwiga Wieśko</a>
+            </li>
+          </ul>
+        </details>
+        
+      </div>
+    </nav>
+  </header>
+  <main>
+    
+    <div class="person-header">
+  <div class="person-header-info">
+    <h1>
+      
+      
+        <span>Katarzyna </span><a href="/I0004/surnames/Lydel/">Lydel</a>
+      
+      
+      
+      
+    </h1>
+    
+    <table class="person-meta-table">
+      <tr>
+        <td>
+          <span class="ancestor-badge">przodek</span>
+          
+          
+          
+          
+        </td>
+        <td>Praprapraprapraprababcia</td>
+        
+        
+      </tr>
+      
+      
+      
+    </table>
+  </div>
+  <div class="person-header-photo">
+    
+  </div>
+</div>
+    <nav class="person-tabs">
+      <a href="/I0004/people/I0755/">Profil</a>
+      <a href="/I0004/people/I0755/ancestors/">Przodkowie <span class="tab-count">(0)</span></a>
+      <span class="active">Potomkowie <span class="tab-count">(68)</span></span>
+      
+      
+      <a href="/I0004/explore/#focus=I0755" class="tab-explore">Drzewo</a>
+    </nav>
+    <div class="pedigree-wrap">
+      <div class="pedigree-chart" style="grid-template-columns:repeat(17,minmax(140px,1fr));grid-template-rows:repeat(5,minmax(2.5rem,auto))">
+        <a href="/I0004/people/I0755/" class="pedigree-cell gen-0 female" style="grid-row:1;grid-column:1/18">
+          <span class="pedigree-name">Katarzyna Lydel</span>
+          
+          <span class="pedigree-children">
+            1 child
+          </span>
+        </a>
+        <a href="/I0004/people/I0750/descendants/" class="pedigree-cell gen-1 female" style="grid-row:2;grid-column:1/18">
+          <span class="pedigree-name">Rozalia Mielczarek</span>
+          
+          <span class="pedigree-children">
+            1 child
+          </span>
+        </a>
+        <a href="/I0004/people/I0218/descendants/" class="pedigree-cell gen-2 male" style="grid-row:3;grid-column:1/18">
+          <span class="pedigree-name">Szymon Malinowski</span>
+          <span class="pedigree-years">
+            1827–
+          </span>
+          <span class="pedigree-children">
+            11 children
+          </span>
+        </a>
+        <a href="/I0004/people/I0374/descendants/" class="pedigree-cell gen-3 male" style="grid-row:4;grid-column:1/2">
+          <span class="pedigree-name">Jan Malinowski</span>
+          <span class="pedigree-years">
+            1850–
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0206/descendants/" class="pedigree-cell gen-3 male" style="grid-row:4;grid-column:2/9">
+          <span class="pedigree-name">Józef Malinowski</span>
+          <span class="pedigree-years">
+            1852–1918
+          </span>
+          <span class="pedigree-children">
+            7 children
+          </span>
+        </a>
+        <a href="/I0004/people/I0220/descendants/" class="pedigree-cell gen-4 male" style="grid-row:5;grid-column:2/3">
+          <span class="pedigree-name">Marcin Malinowski</span>
+          <span class="pedigree-years">
+            1893–
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0121/descendants/" class="pedigree-cell gen-4 has-further-down female" style="grid-row:5;grid-column:3/4">
+          <span class="pedigree-name">Franciszka Błoch</span>
+          <span class="pedigree-years">
+            1895–1979
+          </span>
+          <span class="pedigree-children">
+            4 children
+          </span>
+        </a>
+        <a href="/I0004/people/I0370/descendants/" class="pedigree-cell gen-4 female" style="grid-row:5;grid-column:4/5">
+          <span class="pedigree-name">Weronika Malinowska</span>
+          <span class="pedigree-years">
+            1898–
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0221/descendants/" class="pedigree-cell gen-4 female" style="grid-row:5;grid-column:5/6">
+          <span class="pedigree-name">Marianna Malinowska</span>
+          <span class="pedigree-years">
+            1899–
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0371/descendants/" class="pedigree-cell gen-4 female" style="grid-row:5;grid-column:6/7">
+          <span class="pedigree-name">Anna Malinowska</span>
+          <span class="pedigree-years">
+            1901–
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0372/descendants/" class="pedigree-cell gen-4 female" style="grid-row:5;grid-column:7/8">
+          <span class="pedigree-name">Anastazja Malinowska</span>
+          <span class="pedigree-years">
+            1904–1907
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0373/descendants/" class="pedigree-cell gen-4 male" style="grid-row:5;grid-column:8/9">
+          <span class="pedigree-name">Franciszek Malinowski</span>
+          <span class="pedigree-years">
+            1907–
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0375/descendants/" class="pedigree-cell gen-3 female" style="grid-row:4;grid-column:9/10">
+          <span class="pedigree-name">Helena Malinowska</span>
+          <span class="pedigree-years">
+            1854–
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0376/descendants/" class="pedigree-cell gen-3 male" style="grid-row:4;grid-column:10/11">
+          <span class="pedigree-name">Adam Malinowski</span>
+          <span class="pedigree-years">
+            1855–
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0377/descendants/" class="pedigree-cell gen-3 female" style="grid-row:4;grid-column:11/12">
+          <span class="pedigree-name">Katarzyna Malinowska</span>
+          <span class="pedigree-years">
+            1858–
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0378/descendants/" class="pedigree-cell gen-3 male" style="grid-row:4;grid-column:12/13">
+          <span class="pedigree-name">Wojciech Malinowski</span>
+          <span class="pedigree-years">
+            1861–
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0379/descendants/" class="pedigree-cell gen-3 female" style="grid-row:4;grid-column:13/14">
+          <span class="pedigree-name">Magdalena Malinowska</span>
+          <span class="pedigree-years">
+            1863–
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0380/descendants/" class="pedigree-cell gen-3 male" style="grid-row:4;grid-column:14/15">
+          <span class="pedigree-name">Antonii Malinowski</span>
+          <span class="pedigree-years">
+            1865–
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0381/descendants/" class="pedigree-cell gen-3 female" style="grid-row:4;grid-column:15/16">
+          <span class="pedigree-name">Jadwiga Malinowska</span>
+          <span class="pedigree-years">
+            1867–
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0382/descendants/" class="pedigree-cell gen-3 male" style="grid-row:4;grid-column:16/17">
+          <span class="pedigree-name">Piotr Malinowski</span>
+          <span class="pedigree-years">
+            1870–
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0383/descendants/" class="pedigree-cell gen-3 female" style="grid-row:4;grid-column:17/18">
+          <span class="pedigree-name">Julinanna Malinowska</span>
+          <span class="pedigree-years">
+            1872–
+          </span>
+          
+        </a>
+      </div>
+    </div>
+    <div id="map"></div>
+  
+  </main>
+  <footer>
+    <p><a href="https://www.gramps-project.org">Gramps</a> strona drzewa genealogicznego wygenerowana przez <a href="https://github.com/bennuttall/greatgramps">greatgramps</a></p>
+  </footer>
+  
+    <script
+            src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+    var points = [{"lat": 51.628, "lon": 19.78394, "name": "\u0141azn\u00f3w", "url": "/I0004/places/P0021/", "people": [{"name": "Rozalia Mielczarek", "url": "/I0004/people/I0750/", "types": ["Marriage", "Narodziny dziecka"]}, {"name": "Szymon Malinowski", "url": "/I0004/people/I0218/", "types": ["Birth", "Narodziny dziecka"]}, {"name": "Jan Malinowski", "url": "/I0004/people/I0374/", "types": ["Birth"]}, {"name": "J\u00f3zef Malinowski", "url": "/I0004/people/I0206/", "types": ["Birth"]}, {"name": "Helena Malinowska", "url": "/I0004/people/I0375/", "types": ["Birth"]}, {"name": "Adam Malinowski", "url": "/I0004/people/I0376/", "types": ["Birth"]}, {"name": "Katarzyna Malinowska", "url": "/I0004/people/I0377/", "types": ["Birth"]}, {"name": "Wojciech Malinowski", "url": "/I0004/people/I0378/", "types": ["Birth"]}, {"name": "Magdalena Malinowska", "url": "/I0004/people/I0379/", "types": ["Birth"]}, {"name": "Antonii Malinowski", "url": "/I0004/people/I0380/", "types": ["Birth"]}, {"name": "Jadwiga Malinowska", "url": "/I0004/people/I0381/", "types": ["Birth"]}, {"name": "Piotr Malinowski", "url": "/I0004/people/I0382/", "types": ["Birth"]}, {"name": "Julinanna Malinowska", "url": "/I0004/people/I0383/", "types": ["Birth"]}]}, {"lat": 51.6975464, "lon": 19.7907985, "name": "Nowe Chrusty", "url": "/I0004/places/P0020/", "people": [{"name": "J\u00f3zef Malinowski", "url": "/I0004/people/I0206/", "types": ["Narodziny dziecka", "Death"]}, {"name": "Marcin Malinowski", "url": "/I0004/people/I0220/", "types": ["Birth"]}, {"name": "Franciszka B\u0142och", "url": "/I0004/people/I0121/", "types": ["Birth"]}, {"name": "Weronika Malinowska", "url": "/I0004/people/I0370/", "types": ["Birth"]}, {"name": "Marianna Malinowska", "url": "/I0004/people/I0221/", "types": ["Birth"]}, {"name": "Anna Malinowska", "url": "/I0004/people/I0371/", "types": ["Birth"]}, {"name": "Anastazja Malinowska", "url": "/I0004/people/I0372/", "types": ["Birth", "Death"]}, {"name": "Franciszek Malinowski", "url": "/I0004/people/I0373/", "types": ["Birth"]}]}, {"lat": 51.7141211, "lon": 19.8137907, "name": "B\u0119dzelin", "url": "/I0004/places/P0056/", "people": [{"name": "J\u00f3zef Malinowski", "url": "/I0004/people/I0206/", "types": ["Marriage"]}]}, {"lat": 51.7687323, "lon": 19.4569911, "name": "\u0141\u00f3d\u017a", "url": "/I0004/places/P0043/", "people": [{"name": "Franciszka B\u0142och", "url": "/I0004/people/I0121/", "types": ["Marriage", "Narodziny dziecka"]}, {"name": "W\u0142adys\u0142awa Fr\u0105tczak", "url": "/I0004/people/I0061/", "types": ["Birth", "Marriage"]}, {"name": "Stanis\u0142awa B\u0142och", "url": "/I0004/people/I0192/", "types": ["Birth"]}]}, {"lat": 50.9014631, "lon": 15.73280811, "name": "Jelenia G\u00f3ra", "url": "/I0004/places/P0016/", "people": [{"name": "W\u0142adys\u0142awa Fr\u0105tczak", "url": "/I0004/people/I0061/", "types": ["Narodziny dziecka", "Death"]}, {"name": "Living I0028", "url": "/I0004/people/I0028/", "types": ["Birth", "Marriage", "Narodziny dziecka"]}, {"name": "Living I0025", "url": "/I0004/people/I0025/", "types": ["Birth", "Narodziny dziecka"]}, {"name": "Living I0001", "url": "/I0004/people/I0001/", "types": ["Birth", "Marriage"]}, {"name": "Living I0024", "url": "/I0004/people/I0024/", "types": ["Birth"]}, {"name": "Living I0166", "url": "/I0004/people/I0166/", "types": ["Narodziny dziecka"]}, {"name": "Agata Pietraszek", "url": "/I0004/people/I0167/", "types": ["Narodziny dziecka"]}, {"name": "Living I0030", "url": "/I0004/people/I0030/", "types": ["Birth"]}, {"name": "Living I0031", "url": "/I0004/people/I0031/", "types": ["Birth"]}, {"name": "Living I0172", "url": "/I0004/people/I0172/", "types": ["Birth"]}, {"name": "Living I0174", "url": "/I0004/people/I0174/", "types": ["Birth"]}]}, {"lat": 51.1089776, "lon": 17.0326689, "name": "Wroc\u0142aw", "url": "/I0004/places/P0024/", "people": [{"name": "Living I0001", "url": "/I0004/people/I0001/", "types": ["Narodziny dziecka"]}, {"name": "Living I0002", "url": "/I0004/people/I0002/", "types": ["Birth"]}, {"name": "Living I0003", "url": "/I0004/people/I0003/", "types": ["Birth"]}, {"name": "Living I0004", "url": "/I0004/people/I0004/", "types": ["Birth"]}]}];
+    var map = L.map('map');
+    var bounds = points.map(p => [parseFloat(p.lat), parseFloat(p.lon)]);
+    map.fitBounds(bounds, {padding: [20, 20], maxZoom: 10});
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+    }).addTo(map);
+    points.forEach(function(p) {
+      var peopleHtml = p.people.map(function(person) {
+        return '<a href="' + person.url + '">' + person.name + '</a>: ' + person.types.map(tt).join(', ');
+      }).join('<br>');
+      L.circleMarker([parseFloat(p.lat), parseFloat(p.lon)], {
+        radius: Math.max(4, Math.min(14, 3 + p.people.length * 2)),
+        color: '#5a3e28',
+        fillColor: '#5a3e28',
+        fillOpacity: 0.6,
+        weight: 1,
+      }).addTo(map)
+        .bindPopup('<strong><a href="' + p.url + '">' + p.name + '</a></strong><br>' + peopleHtml);
+    });
+    </script>
+  
+  <script>
+  var viewAs = document.querySelector('.view-as');
+  if (viewAs) {
+    var currentId = viewAs.dataset.current;
+    var path = window.location.pathname;
+    var prefix = '/' + currentId + '/';
+    var pagePath = path.startsWith(prefix) ? path.slice(prefix.length) : '';
+    viewAs.querySelectorAll('a[href]').forEach(function(a) {
+      a.href = a.getAttribute('href') + pagePath;
+    });
+  }
+
+  var tabs = document.querySelector('.person-tabs');
+  if (tabs) {
+    var activeTab = tabs.querySelector('span.active');
+    if (activeTab) {
+      var btn = document.createElement('button');
+      btn.className = 'tabs-toggle';
+      btn.textContent = '▾';
+      btn.setAttribute('aria-label', tt('Toggle tabs'));
+      activeTab.after(btn);
+      btn.addEventListener('click', function() {
+        var open = tabs.classList.toggle('open');
+        btn.textContent = open ? '▴' : '▾';
+      });
+    }
+  }
+
+  var eventsTable = document.querySelector('.events table');
+  if (eventsTable) {
+    var headRow = eventsTable.querySelector('thead tr');
+    var emptyTh = document.createElement('th');
+    emptyTh.className = 'expand-td';
+    headRow.appendChild(emptyTh);
+
+    Array.from(eventsTable.querySelectorAll('tbody tr')).forEach(function(row) {
+      var cell4 = row.cells[3];
+      var cell5 = row.cells[4];
+
+      var expandTd = document.createElement('td');
+      expandTd.className = 'expand-td';
+      row.appendChild(expandTd);
+
+      var parts = [];
+      if (cell4 && cell4.textContent.trim()) parts.push(cell4.innerHTML.trim());
+      if (cell5 && cell5.textContent.trim()) parts.push(cell5.innerHTML.trim());
+      if (!parts.length) return;
+
+      var xbtn = document.createElement('button');
+      xbtn.className = 'row-expand-btn';
+      xbtn.textContent = '▾';
+      expandTd.appendChild(xbtn);
+
+      var detailRow = document.createElement('tr');
+      detailRow.className = 'row-detail';
+      var detailTd = document.createElement('td');
+      detailTd.colSpan = row.cells.length;
+      detailTd.innerHTML = parts.join(' &middot; ');
+      detailRow.appendChild(detailTd);
+      row.after(detailRow);
+
+      xbtn.addEventListener('click', function() {
+        var open = detailRow.classList.toggle('open');
+        xbtn.textContent = open ? '▴' : '▾';
+        detailRow.style.display = open ? '' : 'none';
+      });
+    });
+  }
+  </script>
+</body>
+</html>
+

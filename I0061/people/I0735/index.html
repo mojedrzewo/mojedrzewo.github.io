@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <script>
+  var GG_I18N = {"Hide parents": "Ukryj rodzic\u00f3w", "Show parents": "Poka\u017c rodzic\u00f3w", "Hide children": "Ukryj dzieci", "Show": "Poka\u017c", "child": "dziecko", "children": "dzieci", "Centre the tree on": "Wy\u015brodkuj drzewo na", "Toggle tabs": "Prze\u0142\u0105cz karty", "Married name": "Nazwisko po \u015blubie", "Birth name": "Nazwisko rodowe", "Married": "Ma\u0142\u017ce\u0144stwo", "Partners": "Partnerzy", "Ancestors": "Przodkowie", "Descendants": "Potomkowie", "Living": "\u017byj\u0105cy", "Has image": "Ma zdj\u0119cie", "No image": "Brak zdj\u0119cia", "of": "z"};
+  var GG_PLURAL = {forms: {"cemetery": ["cmentarz", "cmentarze", "cmentarzy"]}, index: function (n) { return n === 1 ? 0 : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) ? 1 : 2; }};
+  function tt(s) { return GG_I18N[s] || s; }
+  function ttn(singular, plural, n) { var f = GG_PLURAL.forms[singular] || [singular, plural, plural]; return f[GG_PLURAL.index(n)]; }
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Jan Stwoł — Wybierz przodka</title>
+  <link rel="stylesheet" href="/style.css">
+  
+  <link rel="stylesheet" media="print" href="/print.css">
+  
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  
+</head>
+<body>
+  <header>
+    <nav>
+      <button class="nav-toggle" aria-label="Przełącz menu" aria-expanded="false" onclick="var l=document.getElementById('nav-links');var o=l.classList.toggle('open');this.setAttribute('aria-expanded',o)">&#9776;</button>
+      <div id="nav-links" class="nav-links">
+        <a class="secondary" href="/index.html">Start</a>
+        <a class="secondary" href="/I0061/index.html">Statystyka drzewa</a>
+        <a class="secondary" href="/I0061/people/I0061/">Ja</a>
+        <a class="secondary" href="/I0061/explore/">Drzewo</a>
+        <a class="secondary" href="/I0061/people/">Osoby</a>
+        <a class="secondary" href="/I0061/places/">Miejsca</a>
+        <a class="secondary" href="/I0061/events/">Zdarzenia</a>
+        <a class="secondary" href="/I0061/census/">Spis</a>
+        <a class="secondary" href="/I0061/cemeteries/">Cmentarze</a>
+        <a class="secondary" href="/I0061/birthdays/">Urodziny</a>
+        <a class="secondary" href="/I0061/surnames/">Nazwiska</a>
+        <details class="secondary view-as" data-current="I0061">
+          <summary>Przeglądasz jako Władysława &mdash; zmień</summary>
+          <ul>
+            <li>
+              <a href="/I0004/">Living I0004</a>
+            </li>
+            <li>
+              <a href="/I0265/">Józef Wojciechowski</a>
+            </li>
+            <li>
+              <a href="/I0062/">Zdzisław Frątczak</a>
+            </li>
+            <li>
+              <a href="/I0038/">Jadwiga Wieśko</a>
+            </li>
+          </ul>
+        </details>
+        
+      </div>
+    </nav>
+  </header>
+  <main>
+    
+    <article class="person-detail">
+      <div class="person-header">
+  <div class="person-header-info">
+    <h1>
+      
+      
+        <span>Jan </span><a href="/I0061/surnames/Stwoł/">Stwoł</a>
+      
+      
+      
+      
+    </h1>
+    
+    <table class="person-meta-table">
+      <tr>
+        <td>
+          
+          
+          
+          
+          <span class="ancestor-badge unrelated">niespokrewniony</span>
+        </td>
+        
+        
+        <td></td>
+      </tr>
+      
+      
+      
+    </table>
+  </div>
+  <div class="person-header-photo">
+    
+  </div>
+</div>
+      <nav class="person-tabs">
+        <span class="active">Profil</span>
+        <a href="/I0061/people/I0735/ancestors/">Przodkowie <span class="tab-count">(0)</span></a>
+        <a href="/I0061/people/I0735/descendants/">Potomkowie <span class="tab-count">(57)</span></a>
+        
+        
+        <a href="/I0061/explore/#focus=I0735" class="tab-explore">Drzewo</a>
+      </nav>
+
+      <div class="profile-overview">
+        <div>
+          
+
+          
+
+          <section class="spouses">
+            <h3>Pokrewieństwa</h3>
+            <ul>
+              
+                <li>
+                  <a href="/I0061/people/I0736/" class="female">Franciszka Wołodźko</a>
+                  
+                  
+                  
+                  
+                  
+                </li>
+              
+            </ul>
+          </section>
+
+          <section class="children">
+            <h3>Dzieci (5)</h3>
+            <ul>
+              <li>
+                <a href="/I0061/people/I0737/" class="male">Hipolit Stwoł</a>
+                <span class="years">(1875–)</span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0482/" class="female">Aurelia Stwoł</a>
+                <span class="years">(1877–)</span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0793/" class="female">Adela Stwoł</a>
+                <span class="years">(1887–)</span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0738/" class="female">Placyda Stwoł</a>
+                <span class="years">(1887–)</span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0792/" class="male">Bolesław Stwoł</a>
+                <span class="years">(1890–)</span>
+                
+                
+                
+              </li>
+            </ul>
+          </section>
+        </div>
+
+        <div>
+          
+
+          
+        </div>
+      </div>
+
+      
+
+      <section class="events">
+        <h2>Zdarzenia życiowe</h2>
+        
+          
+        
+        <table>
+          <thead>
+            <tr><th>Data</th><th>Wiek</th><th>Zdarzenie</th><th>Szczegóły</th><th>Lokalizacja</th></tr>
+          </thead>
+          <tbody>
+            <tr data-type="Narodziny dziecka">
+              
+                <td>1875</td>
+                <td class="event-age">
+                  
+                </td>
+                <td>
+                  <a href="/I0061/events/E0549/">Narodziny dziecka</a>
+                  
+                  
+                  
+                </td>
+                <td>
+                  
+                  
+                    <a
+                       href="/I0061/people/I0737/" class="male">Hipolit Stwoł</a>
+                    
+                  
+                </td>
+                <td>
+                  
+                  <span></span>
+                </td>
+              
+            </tr>
+            <tr data-type="Narodziny dziecka">
+              
+                <td>12 gru 1877</td>
+                <td class="event-age">
+                  
+                </td>
+                <td>
+                  <a href="/I0061/events/E0547/">Narodziny dziecka</a>
+                  <a href="/I0061/events/E0547/" class="photo-icon" title="Ma zdjęcie">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="14" height="14" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 0 1 3.182 0l5.159 5.159m-1.5-1.5 1.409-1.409a2.25 2.25 0 0 1 3.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 0 0 1.5-1.5V6a1.5 1.5 0 0 0-1.5-1.5H3.75A1.5 1.5 0 0 0 2.25 6v12a1.5 1.5 0 0 0 1.5 1.5Zm10.5-11.25h.008v.008h-.008V8.25Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z"/>
+                    </svg>
+                  </a>
+                  
+                  
+                </td>
+                <td>
+                  
+                  
+                    <a
+                       href="/I0061/people/I0482/" class="female">Aurelia Stwoł</a>
+                    
+                  
+                </td>
+                <td>
+                  <a
+                     href="/I0061/places/P0045/">Koreniaty</a>
+                  
+                </td>
+              
+            </tr>
+            <tr data-type="Narodziny dziecka">
+              
+                <td>1887</td>
+                <td class="event-age">
+                  
+                </td>
+                <td>
+                  <a href="/I0061/events/E0550/">Narodziny dziecka</a>
+                  
+                  
+                  
+                </td>
+                <td>
+                  
+                  
+                    <a
+                       href="/I0061/people/I0738/" class="female">Placyda Stwoł</a>
+                    
+                  
+                </td>
+                <td>
+                  
+                  <span></span>
+                </td>
+              
+            </tr>
+            <tr data-type="Narodziny dziecka">
+              
+                <td>19 sty 1887</td>
+                <td class="event-age">
+                  
+                </td>
+                <td>
+                  <a href="/I0061/events/E0608/">Narodziny dziecka</a>
+                  
+                  
+                  
+                </td>
+                <td>
+                  
+                  
+                    <a
+                       href="/I0061/people/I0793/" class="female">Adela Stwoł</a>
+                    
+                  
+                </td>
+                <td>
+                  <a
+                     href="/I0061/places/P0045/">Koreniaty</a>
+                  
+                </td>
+              
+            </tr>
+            <tr data-type="Narodziny dziecka">
+              
+                <td>6 mar 1890</td>
+                <td class="event-age">
+                  
+                </td>
+                <td>
+                  <a href="/I0061/events/E0606/">Narodziny dziecka</a>
+                  
+                  
+                  
+                </td>
+                <td>
+                  
+                  
+                    <a
+                       href="/I0061/people/I0792/" class="male">Bolesław Stwoł</a>
+                    
+                  
+                </td>
+                <td>
+                  <a
+                     href="/I0061/places/P0045/">Koreniaty</a>
+                  
+                </td>
+              
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <div id="map"></div>
+
+      
+
+      <section class="descendants">
+        <h2>Potomkowie (57)</h2>
+        <div class="tree">
+          <div class="generation">
+            <h3>
+              <span>Dzieci</span>
+              <span class="years">(5)</span>
+            </h3>
+            <ul>
+              <li>
+                <a href="/I0061/people/I0737/" class="male">Hipolit Stwoł</a>
+                <span class="years">
+                  (1875–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0482/" class="female">Aurelia Stwoł</a>
+                <span class="years">
+                  (1877–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0793/" class="female">Adela Stwoł</a>
+                <span class="years">
+                  (1887–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0738/" class="female">Placyda Stwoł</a>
+                <span class="years">
+                  (1887–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0792/" class="male">Bolesław Stwoł</a>
+                <span class="years">
+                  (1890–)
+                </span>
+                
+                
+                
+              </li>
+            </ul>
+          </div>
+          <div class="generation">
+            <h3>
+              <span>Wnuki</span>
+              <span class="years">(11)</span>
+            </h3>
+            <ul>
+              <li>
+                <a href="/I0061/people/I0760/" class="female">Wincentyna Wieśko</a>
+                <span class="years">
+                  (1900–1905)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0761/" class="female">Marianna Wieśko</a>
+                <span class="years">
+                  (1902–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0728/" class="male">Izydor Wieśko</a>
+                <span class="years">
+                  (1904–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0729/" class="male">Józef Wieśko</a>
+                <span class="years">
+                  (1905–1905)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0506/" class="female">Jadwiga Wieśko</a>
+                <span class="years">
+                  (1906–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0672/" class="female">Genowefa Wieśko</a>
+                <span class="years">
+                  (1909–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0671/" class="female">Bronisława Wieśko</a>
+                <span class="years">
+                  (1910–1910)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0762/" class="male">Bonifacy Wieśko</a>
+                <span class="years">
+                  (1911–1911)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0483/" class="male">Jan Wieśko</a>
+                <span class="years">
+                  (1912–1978)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0036/" class="male">Ignacy Wieśko</a>
+                <span class="years">
+                  (1919–1955)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0484/" class="female">Aleksandra Wieśko</a>
+                
+                
+                
+                
+              </li>
+            </ul>
+          </div>
+          <div class="generation">
+            <h3>
+              <span>Prawnuki</span>
+              <span class="years">(11)</span>
+            </h3>
+            <ul>
+              <li>
+                <a href="/I0061/people/I0509/" class="male">Jarosław Czerniawski</a>
+                <span class="years">
+                  (1927–2002)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0508/" class="male">Julian Czerniawski</a>
+                <span class="years">
+                  (1932–2000)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0510/" class="female">Ludmiła Czerniawska</a>
+                <span class="years">
+                  (1938–1998)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0511/" class="male">Józef Czerniawski</a>
+                <span class="years">
+                  (1940–2015)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0038/" class="female">Jadwiga Wieśko</a>
+                <span class="years">
+                  (1943–1982)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0035/" class="male">Józef Wieśko</a>
+                <span class="years">
+                  (1944–2007)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0034/" class="male">Zbigniew Wieśko</a>
+                <span class="years">
+                  (1946–2015)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0011/" class="female">Living I0011</a>
+                <span class="years">
+                  (1954–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0491/" class="female">Living I0491</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0492/" class="female">Living I0492</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0493/" class="female">Living I0493</a>
+                
+                
+                
+                
+              </li>
+            </ul>
+          </div>
+          <div class="generation">
+            <h3>
+              <span>Praprawnuki</span>
+              <span class="years">(12)</span>
+            </h3>
+            <ul>
+              <li>
+                <a href="/I0061/people/I0275/" class="male">Living I0275</a>
+                <span class="years">
+                  (1968–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0058/" class="female">Living I0058</a>
+                <span class="years">
+                  (1970–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0057/" class="female">Living I0057</a>
+                <span class="years">
+                  (1972–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0006/" class="male">Living I0006</a>
+                <span class="years">
+                  (1981–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0000/" class="male">Living I0000</a>
+                <span class="years">
+                  (1986–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0005/" class="male">Living I0005</a>
+                <span class="years">
+                  (1988–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0601/" class="female">Living I0601</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0602/" class="female">Living I0602</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0603/" class="female">Living I0603</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0054/" class="female">Living I0054</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0053/" class="female">Living I0053</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0052/" class="female">Living I0052</a>
+                
+                
+                
+                
+              </li>
+            </ul>
+          </div>
+          <div class="generation">
+            <h3>
+              <span>Prapraprawnuki</span>
+              <span class="years">(15)</span>
+            </h3>
+            <ul>
+              <li>
+                <a href="/I0061/people/I0105/" class="male">Living I0105</a>
+                <span class="years">
+                  (1982–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0060/" class="female">Living I0060</a>
+                <span class="years">
+                  (1993–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0002/" class="male">Living I0002</a>
+                <span class="years">
+                  (2013–)
+                </span>
+                
+                
+                <span class="ancestor-badge descendant">potomek</span>
+              </li>
+              <li>
+                <a href="/I0061/people/I0003/" class="male">Living I0003</a>
+                <span class="years">
+                  (2016–)
+                </span>
+                
+                
+                <span class="ancestor-badge descendant">potomek</span>
+              </li>
+              <li>
+                <a href="/I0061/people/I0004/" class="male">Living I0004</a>
+                <span class="years">
+                  (2020–)
+                </span>
+                
+                
+                <span class="ancestor-badge descendant">potomek</span>
+              </li>
+              <li>
+                <a href="/I0061/people/I0012/" class="male">Living I0012</a>
+                <span class="years">
+                  (2023–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0008/" class="male">Living I0008</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0009/" class="male">Living I0009</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0433/" class="male">Living I0433</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0432/" class="male">Living I0432</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0396/" class="female">Living I0396</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0059/" class="male">Living I0059</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0435/" class="male">Living I0435</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0488/" class="female">Living I0488</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0397/" class="male">Living I0397</a>
+                
+                
+                
+                
+              </li>
+            </ul>
+          </div>
+          <div class="generation">
+            <h3>
+              <span>Praprapraprawnuki</span>
+              <span class="years">(3)</span>
+            </h3>
+            <ul>
+              <li>
+                <a href="/I0061/people/I0107/" class="male">Living I0107</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0437/" class="female">Living I0437</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0061/people/I0490/" class="female">Living I0490</a>
+                
+                
+                
+                
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </article>
+  
+  </main>
+  <footer>
+    <p><a href="https://www.gramps-project.org">Gramps</a> strona drzewa genealogicznego wygenerowana przez <a href="https://github.com/bennuttall/greatgramps">greatgramps</a></p>
+  </footer>
+  
+    <script>
+    function filterEvents(btn) {
+      document.querySelectorAll('.event-filters .filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      var filter = btn.dataset.filter;
+      document.querySelectorAll('.events tbody tr').forEach(function(row) {
+        if (row.classList.contains('row-detail')) return;
+        var show = filter === 'all' || row.dataset.type === filter;
+        row.style.display = show ? '' : 'none';
+        var next = row.nextElementSibling;
+        if (next && next.classList.contains('row-detail')) {
+          next.style.display = (show && next.classList.contains('open')) ? '' : 'none';
+        }
+      });
+      if (typeof updateMap === 'function') updateMap(filter);
+    }
+    var eventsSection = document.querySelector('section.events');
+    if (eventsSection) eventsSection.style.minHeight = eventsSection.offsetHeight + 'px';
+    </script>
+    <script
+            src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+    var points = [{"lat": 54.89689837, "lon": 26.02648743, "name": "Koreniaty", "url": "/I0061/places/P0045/", "types": ["Narodziny dziecka", "Narodziny dziecka", "Narodziny dziecka"]}];
+    var map = L.map('map');
+    var bounds = points.map(p => [p.lat, p.lon]);
+    map.fitBounds(bounds, {padding: [20, 20], maxZoom: 10});
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+    }).addTo(map);
+    var markers = points.map(function(p) {
+      var marker = L.marker([p.lat, p.lon])
+        .bindPopup('<a href="' + p.url + '">' + p.name + '</a><br>' + p.types.map(tt).join(', '));
+      marker._data = p;
+      return marker;
+    });
+    var markerLayer = L.layerGroup(markers).addTo(map);
+    function updateMap(filter) {
+      markers.forEach(function(marker) {
+        var p = marker._data;
+        var types = filter === 'all' ? p.types : p.types.filter(function(t) { return t === filter; });
+        if (types.length > 0) {
+          marker.setPopupContent('<a href="' + p.url + '">' + p.name + '</a><br>' + types.map(tt).join(', '));
+          markerLayer.addLayer(marker);
+        } else {
+          markerLayer.removeLayer(marker);
+        }
+      });
+    }
+    </script>
+  
+  <script>
+  var viewAs = document.querySelector('.view-as');
+  if (viewAs) {
+    var currentId = viewAs.dataset.current;
+    var path = window.location.pathname;
+    var prefix = '/' + currentId + '/';
+    var pagePath = path.startsWith(prefix) ? path.slice(prefix.length) : '';
+    viewAs.querySelectorAll('a[href]').forEach(function(a) {
+      a.href = a.getAttribute('href') + pagePath;
+    });
+  }
+
+  var tabs = document.querySelector('.person-tabs');
+  if (tabs) {
+    var activeTab = tabs.querySelector('span.active');
+    if (activeTab) {
+      var btn = document.createElement('button');
+      btn.className = 'tabs-toggle';
+      btn.textContent = '▾';
+      btn.setAttribute('aria-label', tt('Toggle tabs'));
+      activeTab.after(btn);
+      btn.addEventListener('click', function() {
+        var open = tabs.classList.toggle('open');
+        btn.textContent = open ? '▴' : '▾';
+      });
+    }
+  }
+
+  var eventsTable = document.querySelector('.events table');
+  if (eventsTable) {
+    var headRow = eventsTable.querySelector('thead tr');
+    var emptyTh = document.createElement('th');
+    emptyTh.className = 'expand-td';
+    headRow.appendChild(emptyTh);
+
+    Array.from(eventsTable.querySelectorAll('tbody tr')).forEach(function(row) {
+      var cell4 = row.cells[3];
+      var cell5 = row.cells[4];
+
+      var expandTd = document.createElement('td');
+      expandTd.className = 'expand-td';
+      row.appendChild(expandTd);
+
+      var parts = [];
+      if (cell4 && cell4.textContent.trim()) parts.push(cell4.innerHTML.trim());
+      if (cell5 && cell5.textContent.trim()) parts.push(cell5.innerHTML.trim());
+      if (!parts.length) return;
+
+      var xbtn = document.createElement('button');
+      xbtn.className = 'row-expand-btn';
+      xbtn.textContent = '▾';
+      expandTd.appendChild(xbtn);
+
+      var detailRow = document.createElement('tr');
+      detailRow.className = 'row-detail';
+      var detailTd = document.createElement('td');
+      detailTd.colSpan = row.cells.length;
+      detailTd.innerHTML = parts.join(' &middot; ');
+      detailRow.appendChild(detailTd);
+      row.after(detailRow);
+
+      xbtn.addEventListener('click', function() {
+        var open = detailRow.classList.toggle('open');
+        xbtn.textContent = open ? '▴' : '▾';
+        detailRow.style.display = open ? '' : 'none';
+      });
+    });
+  }
+  </script>
+</body>
+</html>
+

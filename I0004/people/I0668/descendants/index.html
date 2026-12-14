@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <script>
+  var GG_I18N = {"Hide parents": "Ukryj rodzic\u00f3w", "Show parents": "Poka\u017c rodzic\u00f3w", "Hide children": "Ukryj dzieci", "Show": "Poka\u017c", "child": "dziecko", "children": "dzieci", "Centre the tree on": "Wy\u015brodkuj drzewo na", "Toggle tabs": "Prze\u0142\u0105cz karty", "Married name": "Nazwisko po \u015blubie", "Birth name": "Nazwisko rodowe", "Married": "Ma\u0142\u017ce\u0144stwo", "Partners": "Partnerzy", "Ancestors": "Przodkowie", "Descendants": "Potomkowie", "Living": "\u017byj\u0105cy", "Has image": "Ma zdj\u0119cie", "No image": "Brak zdj\u0119cia", "of": "z"};
+  var GG_PLURAL = {forms: {"cemetery": ["cmentarz", "cmentarze", "cmentarzy"]}, index: function (n) { return n === 1 ? 0 : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) ? 1 : 2; }};
+  function tt(s) { return GG_I18N[s] || s; }
+  function ttn(singular, plural, n) { var f = GG_PLURAL.forms[singular] || [singular, plural, plural]; return f[GG_PLURAL.index(n)]; }
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Elżbieta Ciejko — Drzewo potomków</title>
+  <link rel="stylesheet" href="/style.css">
+  
+  <link rel="stylesheet" media="print" href="/print.css">
+  
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  
+</head>
+<body>
+  <header>
+    <nav>
+      <button class="nav-toggle" aria-label="Przełącz menu" aria-expanded="false" onclick="var l=document.getElementById('nav-links');var o=l.classList.toggle('open');this.setAttribute('aria-expanded',o)">&#9776;</button>
+      <div id="nav-links" class="nav-links">
+        <a class="secondary" href="/index.html">Start</a>
+        <a class="secondary" href="/I0004/index.html">Statystyka drzewa</a>
+        <a class="secondary" href="/I0004/people/I0004/">Ja</a>
+        <a class="secondary" href="/I0004/explore/">Drzewo</a>
+        <a class="secondary" href="/I0004/people/">Osoby</a>
+        <a class="secondary" href="/I0004/places/">Miejsca</a>
+        <a class="secondary" href="/I0004/events/">Zdarzenia</a>
+        <a class="secondary" href="/I0004/census/">Spis</a>
+        <a class="secondary" href="/I0004/cemeteries/">Cmentarze</a>
+        <a class="secondary" href="/I0004/birthdays/">Urodziny</a>
+        <a class="secondary" href="/I0004/surnames/">Nazwiska</a>
+        <details class="secondary view-as" data-current="I0004">
+          <summary>Przeglądasz jako Living &mdash; zmień</summary>
+          <ul>
+            <li>
+              <a href="/I0265/">Józef Wojciechowski</a>
+            </li>
+            <li>
+              <a href="/I0062/">Zdzisław Frątczak</a>
+            </li>
+            <li>
+              <a href="/I0061/">Władysława Frątczak</a>
+            </li>
+            <li>
+              <a href="/I0038/">Jadwiga Wieśko</a>
+            </li>
+          </ul>
+        </details>
+        
+      </div>
+    </nav>
+  </header>
+  <main>
+    
+    <div class="person-header">
+  <div class="person-header-info">
+    <h1>
+      
+      
+        <span>Elżbieta </span><a href="/I0004/surnames/Ciejko/">Ciejko</a>
+      
+      
+      
+      
+    </h1>
+    
+    <table class="person-meta-table">
+      <tr>
+        <td>
+          <span class="ancestor-badge">przodek</span>
+          
+          
+          
+          
+        </td>
+        <td>Praprapraprababcia</td>
+        
+        
+      </tr>
+      
+      
+      
+    </table>
+  </div>
+  <div class="person-header-photo">
+    
+  </div>
+</div>
+    <nav class="person-tabs">
+      <a href="/I0004/people/I0668/">Profil</a>
+      <a href="/I0004/people/I0668/ancestors/">Przodkowie <span class="tab-count">(0)</span></a>
+      <span class="active">Potomkowie <span class="tab-count">(53)</span></span>
+      
+      
+      <a href="/I0004/explore/#focus=I0668" class="tab-explore">Drzewo</a>
+    </nav>
+    <div class="pedigree-wrap">
+      <div class="pedigree-chart" style="grid-template-columns:repeat(14,minmax(140px,1fr));grid-template-rows:repeat(5,minmax(2.5rem,auto))">
+        <a href="/I0004/people/I0668/" class="pedigree-cell gen-0 female" style="grid-row:1;grid-column:1/15">
+          <span class="pedigree-name">Elżbieta Ciejko</span>
+          
+          <span class="pedigree-children">
+            4 children
+          </span>
+        </a>
+        <a href="/I0004/people/I0734/descendants/" class="pedigree-cell gen-1 male" style="grid-row:2;grid-column:1/2">
+          <span class="pedigree-name">Franciszek Jakubcewicz</span>
+          <span class="pedigree-years">
+            1858–1911
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0732/descendants/" class="pedigree-cell gen-1 female" style="grid-row:2;grid-column:2/3">
+          <span class="pedigree-name">Marianna Jakubcewicz</span>
+          <span class="pedigree-years">
+            1861–
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0733/descendants/" class="pedigree-cell gen-1 female" style="grid-row:2;grid-column:3/4">
+          <span class="pedigree-name">Ewa Jakubcewicz</span>
+          <span class="pedigree-years">
+            1864–
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0462/descendants/" class="pedigree-cell gen-1 male" style="grid-row:2;grid-column:4/15">
+          <span class="pedigree-name">Bonifacy Jakubcewicz</span>
+          <span class="pedigree-years">
+            1867–
+          </span>
+          <span class="pedigree-children">
+            6 children
+          </span>
+        </a>
+        <a href="/I0004/people/I0461/descendants/" class="pedigree-cell gen-2 female" style="grid-row:3;grid-column:4/6">
+          <span class="pedigree-name">Dominika Łuczyńska</span>
+          <span class="pedigree-years">
+            1897–1987
+          </span>
+          <span class="pedigree-children">
+            1 child
+          </span>
+        </a>
+        <a href="/I0004/people/I0464/descendants/" class="pedigree-cell gen-3 male" style="grid-row:4;grid-column:4/6">
+          <span class="pedigree-name">Henryk Łuczyński</span>
+          <span class="pedigree-years">
+            1928–2010
+          </span>
+          <span class="pedigree-children">
+            2 children
+          </span>
+        </a>
+        <a href="/I0004/people/I0466/descendants/" class="pedigree-cell gen-4 male" style="grid-row:5;grid-column:4/5">
+          <span class="pedigree-name">Mirosław Łuczyński</span>
+          <span class="pedigree-years">
+            1949–2018
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0467/descendants/" class="pedigree-cell gen-4 male" style="grid-row:5;grid-column:5/6">
+          <span class="pedigree-name">Marek Jan Łuczyński</span>
+          <span class="pedigree-years">
+            1965–2025
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0460/descendants/" class="pedigree-cell gen-2 female" style="grid-row:3;grid-column:6/11">
+          <span class="pedigree-name">Maria Jakubcewicz</span>
+          <span class="pedigree-years">
+            1894–
+          </span>
+          <span class="pedigree-children">
+            2 children
+          </span>
+        </a>
+        <a href="/I0004/people/I0040/descendants/" class="pedigree-cell gen-3 female" style="grid-row:4;grid-column:6/7">
+          <span class="pedigree-name">Jadwiga Stwoł</span>
+          <span class="pedigree-years">
+            1921–1983
+          </span>
+          <span class="pedigree-children">
+            1 child
+          </span>
+        </a>
+        <a href="/I0004/people/I0475/descendants/" class="pedigree-cell gen-4 has-further-down male" style="grid-row:5;grid-column:6/7">
+          <span class="pedigree-name">Living I0475</span>
+          
+          <span class="pedigree-children">
+            3 children
+          </span>
+        </a>
+        <a href="/I0004/people/I0039/descendants/" class="pedigree-cell gen-3 female" style="grid-row:4;grid-column:7/11">
+          <span class="pedigree-name">Stefania Wieśko</span>
+          <span class="pedigree-years">
+            1924–1981
+          </span>
+          <span class="pedigree-children">
+            4 children
+          </span>
+        </a>
+        <a href="/I0004/people/I0011/descendants/" class="pedigree-cell gen-4 has-further-down female" style="grid-row:5;grid-column:7/8">
+          <span class="pedigree-name">Living I0011</span>
+          <span class="pedigree-years">
+            1954–
+          </span>
+          <span class="pedigree-children">
+            3 children
+          </span>
+        </a>
+        <a href="/I0004/people/I0038/descendants/" class="pedigree-cell gen-4 has-further-down female" style="grid-row:5;grid-column:8/9">
+          <span class="pedigree-name">Jadwiga Wieśko</span>
+          <span class="pedigree-years">
+            1943–1982
+          </span>
+          <span class="pedigree-children">
+            3 children
+          </span>
+        </a>
+        <a href="/I0004/people/I0034/descendants/" class="pedigree-cell gen-4 has-further-down male" style="grid-row:5;grid-column:9/10">
+          <span class="pedigree-name">Zbigniew Wieśko</span>
+          <span class="pedigree-years">
+            1946–2015
+          </span>
+          <span class="pedigree-children">
+            2 children
+          </span>
+        </a>
+        <a href="/I0004/people/I0035/descendants/" class="pedigree-cell gen-4 has-further-down male" style="grid-row:5;grid-column:10/11">
+          <span class="pedigree-name">Józef Wieśko</span>
+          <span class="pedigree-years">
+            1944–2007
+          </span>
+          <span class="pedigree-children">
+            1 child
+          </span>
+        </a>
+        <a href="/I0004/people/I0788/descendants/" class="pedigree-cell gen-2 female" style="grid-row:3;grid-column:11/12">
+          <span class="pedigree-name">Adela Jakubcewicz</span>
+          <span class="pedigree-years">
+            1904–1904
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0787/descendants/" class="pedigree-cell gen-2 female" style="grid-row:3;grid-column:12/13">
+          <span class="pedigree-name">Wincenta Jakubcewicz</span>
+          <span class="pedigree-years">
+            1902–
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0789/descendants/" class="pedigree-cell gen-2 female" style="grid-row:3;grid-column:13/14">
+          <span class="pedigree-name">Stefania Jakubcewicz</span>
+          <span class="pedigree-years">
+            1906–1919
+          </span>
+          
+        </a>
+        <a href="/I0004/people/I0790/descendants/" class="pedigree-cell gen-2 female" style="grid-row:3;grid-column:14/15">
+          <span class="pedigree-name">Anna Jakubcewicz</span>
+          <span class="pedigree-years">
+            1910–1911
+          </span>
+          
+        </a>
+      </div>
+    </div>
+    <div id="map"></div>
+  
+  </main>
+  <footer>
+    <p><a href="https://www.gramps-project.org">Gramps</a> strona drzewa genealogicznego wygenerowana przez <a href="https://github.com/bennuttall/greatgramps">greatgramps</a></p>
+  </footer>
+  
+    <script
+            src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+    var points = [{"lat": 54.84012073, "lon": 26.06268227, "name": "\u015awiranka", "url": "/I0004/places/P0077/", "people": [{"name": "Franciszek Jakubcewicz", "url": "/I0004/people/I0734/", "types": ["Marriage"]}, {"name": "Marianna Jakubcewicz", "url": "/I0004/people/I0732/", "types": ["Marriage"]}, {"name": "Bonifacy Jakubcewicz", "url": "/I0004/people/I0462/", "types": ["Marriage"]}, {"name": "Dominika \u0141uczy\u0144ska", "url": "/I0004/people/I0461/", "types": ["Marriage"]}, {"name": "Maria Jakubcewicz", "url": "/I0004/people/I0460/", "types": ["Marriage"]}]}, {"lat": 54.89689837, "lon": 26.02648743, "name": "Koreniaty", "url": "/I0004/places/P0045/", "people": [{"name": "Franciszek Jakubcewicz", "url": "/I0004/people/I0734/", "types": ["Death"]}, {"name": "Bonifacy Jakubcewicz", "url": "/I0004/people/I0462/", "types": ["Marriage", "Narodziny dziecka"]}, {"name": "Dominika \u0141uczy\u0144ska", "url": "/I0004/people/I0461/", "types": ["Birth"]}, {"name": "Maria Jakubcewicz", "url": "/I0004/people/I0460/", "types": ["Birth"]}, {"name": "Adela Jakubcewicz", "url": "/I0004/people/I0788/", "types": ["Birth", "Death"]}, {"name": "Wincenta Jakubcewicz", "url": "/I0004/people/I0787/", "types": ["Birth"]}, {"name": "Stefania Jakubcewicz", "url": "/I0004/people/I0789/", "types": ["Birth", "Death"]}, {"name": "Anna Jakubcewicz", "url": "/I0004/people/I0790/", "types": ["Birth", "Death"]}, {"name": "Jadwiga Stwo\u0142", "url": "/I0004/people/I0040/", "types": ["Death"]}]}, {"lat": 54.86542013, "lon": 25.98550916, "name": "Niekraszuny", "url": "/I0004/places/P0057/", "people": [{"name": "Dominika \u0141uczy\u0144ska", "url": "/I0004/people/I0461/", "types": ["Narodziny dziecka"]}, {"name": "Henryk \u0141uczy\u0144ski", "url": "/I0004/people/I0464/", "types": ["Birth"]}]}, {"lat": 50.9014631, "lon": 15.73280811, "name": "Jelenia G\u00f3ra", "url": "/I0004/places/P0016/", "people": [{"name": "Dominika \u0141uczy\u0144ska", "url": "/I0004/people/I0461/", "types": ["Death"]}, {"name": "Stefania Wie\u015bko", "url": "/I0004/people/I0039/", "types": ["Death"]}, {"name": "Living I0011", "url": "/I0004/people/I0011/", "types": ["Marriage", "Narodziny dziecka"]}, {"name": "Jadwiga Wie\u015bko", "url": "/I0004/people/I0038/", "types": ["Death"]}, {"name": "Zbigniew Wie\u015bko", "url": "/I0004/people/I0034/", "types": ["Narodziny dziecka", "Death"]}, {"name": "J\u00f3zef Wie\u015bko", "url": "/I0004/people/I0035/", "types": ["Narodziny dziecka"]}, {"name": "Living I0006", "url": "/I0004/people/I0006/", "types": ["Birth"]}, {"name": "Living I0005", "url": "/I0004/people/I0005/", "types": ["Birth"]}, {"name": "Living I0000", "url": "/I0004/people/I0000/", "types": ["Birth", "Marriage"]}, {"name": "Living I0057", "url": "/I0004/people/I0057/", "types": ["Birth", "Narodziny dziecka"]}, {"name": "Living I0058", "url": "/I0004/people/I0058/", "types": ["Birth"]}, {"name": "Living I0275", "url": "/I0004/people/I0275/", "types": ["Birth"]}, {"name": "Living I0060", "url": "/I0004/people/I0060/", "types": ["Birth"]}]}, {"lat": 54.900822, "lon": 26.05022, "name": "Hadzi\u0142uny", "url": "/I0004/places/P0031/", "people": [{"name": "Maria Jakubcewicz", "url": "/I0004/people/I0460/", "types": ["Narodziny dziecka"]}, {"name": "Jadwiga Stwo\u0142", "url": "/I0004/people/I0040/", "types": ["Birth"]}, {"name": "Stefania Wie\u015bko", "url": "/I0004/people/I0039/", "types": ["Birth"]}]}, {"lat": 53.77714328, "lon": 20.47491074, "name": "Olsztyn", "url": "/I0004/places/P0030/", "people": [{"name": "Henryk \u0141uczy\u0144ski", "url": "/I0004/people/I0464/", "types": ["Death"]}]}, {"lat": 54.91826332, "lon": 26.11276388, "name": "Baranie", "url": "/I0004/places/P0015/", "people": [{"name": "Stefania Wie\u015bko", "url": "/I0004/people/I0039/", "types": ["Narodziny dziecka"]}, {"name": "Living I0011", "url": "/I0004/people/I0011/", "types": ["Birth"]}, {"name": "Jadwiga Wie\u015bko", "url": "/I0004/people/I0038/", "types": ["Birth"]}, {"name": "Zbigniew Wie\u015bko", "url": "/I0004/people/I0034/", "types": ["Birth"]}, {"name": "J\u00f3zef Wie\u015bko", "url": "/I0004/people/I0035/", "types": ["Birth"]}]}, {"lat": 54.9746928, "lon": 25.85123, "name": "Pavovere", "url": "/I0004/places/P0032/", "people": [{"name": "J\u00f3zef Wie\u015bko", "url": "/I0004/people/I0035/", "types": ["Death"]}]}, {"lat": 51.1089776, "lon": 17.0326689, "name": "Wroc\u0142aw", "url": "/I0004/places/P0024/", "people": [{"name": "Living I0006", "url": "/I0004/people/I0006/", "types": ["Marriage"]}, {"name": "Living I0000", "url": "/I0004/people/I0000/", "types": ["Narodziny dziecka"]}, {"name": "Living I0002", "url": "/I0004/people/I0002/", "types": ["Birth"]}, {"name": "Living I0003", "url": "/I0004/people/I0003/", "types": ["Birth"]}, {"name": "Living I0004", "url": "/I0004/people/I0004/", "types": ["Birth"]}]}, {"lat": 51.2254018, "lon": 6.7763137, "name": "D\u00fcsseldorf", "url": "/I0004/places/P0025/", "people": [{"name": "Living I0005", "url": "/I0004/people/I0005/", "types": ["Narodziny dziecka"]}, {"name": "Living I0012", "url": "/I0004/people/I0012/", "types": ["Birth"]}]}];
+    var map = L.map('map');
+    var bounds = points.map(p => [parseFloat(p.lat), parseFloat(p.lon)]);
+    map.fitBounds(bounds, {padding: [20, 20], maxZoom: 10});
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+    }).addTo(map);
+    points.forEach(function(p) {
+      var peopleHtml = p.people.map(function(person) {
+        return '<a href="' + person.url + '">' + person.name + '</a>: ' + person.types.map(tt).join(', ');
+      }).join('<br>');
+      L.circleMarker([parseFloat(p.lat), parseFloat(p.lon)], {
+        radius: Math.max(4, Math.min(14, 3 + p.people.length * 2)),
+        color: '#5a3e28',
+        fillColor: '#5a3e28',
+        fillOpacity: 0.6,
+        weight: 1,
+      }).addTo(map)
+        .bindPopup('<strong><a href="' + p.url + '">' + p.name + '</a></strong><br>' + peopleHtml);
+    });
+    </script>
+  
+  <script>
+  var viewAs = document.querySelector('.view-as');
+  if (viewAs) {
+    var currentId = viewAs.dataset.current;
+    var path = window.location.pathname;
+    var prefix = '/' + currentId + '/';
+    var pagePath = path.startsWith(prefix) ? path.slice(prefix.length) : '';
+    viewAs.querySelectorAll('a[href]').forEach(function(a) {
+      a.href = a.getAttribute('href') + pagePath;
+    });
+  }
+
+  var tabs = document.querySelector('.person-tabs');
+  if (tabs) {
+    var activeTab = tabs.querySelector('span.active');
+    if (activeTab) {
+      var btn = document.createElement('button');
+      btn.className = 'tabs-toggle';
+      btn.textContent = '▾';
+      btn.setAttribute('aria-label', tt('Toggle tabs'));
+      activeTab.after(btn);
+      btn.addEventListener('click', function() {
+        var open = tabs.classList.toggle('open');
+        btn.textContent = open ? '▴' : '▾';
+      });
+    }
+  }
+
+  var eventsTable = document.querySelector('.events table');
+  if (eventsTable) {
+    var headRow = eventsTable.querySelector('thead tr');
+    var emptyTh = document.createElement('th');
+    emptyTh.className = 'expand-td';
+    headRow.appendChild(emptyTh);
+
+    Array.from(eventsTable.querySelectorAll('tbody tr')).forEach(function(row) {
+      var cell4 = row.cells[3];
+      var cell5 = row.cells[4];
+
+      var expandTd = document.createElement('td');
+      expandTd.className = 'expand-td';
+      row.appendChild(expandTd);
+
+      var parts = [];
+      if (cell4 && cell4.textContent.trim()) parts.push(cell4.innerHTML.trim());
+      if (cell5 && cell5.textContent.trim()) parts.push(cell5.innerHTML.trim());
+      if (!parts.length) return;
+
+      var xbtn = document.createElement('button');
+      xbtn.className = 'row-expand-btn';
+      xbtn.textContent = '▾';
+      expandTd.appendChild(xbtn);
+
+      var detailRow = document.createElement('tr');
+      detailRow.className = 'row-detail';
+      var detailTd = document.createElement('td');
+      detailTd.colSpan = row.cells.length;
+      detailTd.innerHTML = parts.join(' &middot; ');
+      detailRow.appendChild(detailTd);
+      row.after(detailRow);
+
+      xbtn.addEventListener('click', function() {
+        var open = detailRow.classList.toggle('open');
+        xbtn.textContent = open ? '▴' : '▾';
+        detailRow.style.display = open ? '' : 'none';
+      });
+    });
+  }
+  </script>
+</body>
+</html>
+

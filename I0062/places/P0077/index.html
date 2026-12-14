@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <script>
+  var GG_I18N = {"Hide parents": "Ukryj rodzic\u00f3w", "Show parents": "Poka\u017c rodzic\u00f3w", "Hide children": "Ukryj dzieci", "Show": "Poka\u017c", "child": "dziecko", "children": "dzieci", "Centre the tree on": "Wy\u015brodkuj drzewo na", "Toggle tabs": "Prze\u0142\u0105cz karty", "Married name": "Nazwisko po \u015blubie", "Birth name": "Nazwisko rodowe", "Married": "Ma\u0142\u017ce\u0144stwo", "Partners": "Partnerzy", "Ancestors": "Przodkowie", "Descendants": "Potomkowie", "Living": "\u017byj\u0105cy", "Has image": "Ma zdj\u0119cie", "No image": "Brak zdj\u0119cia", "of": "z"};
+  var GG_PLURAL = {forms: {"cemetery": ["cmentarz", "cmentarze", "cmentarzy"]}, index: function (n) { return n === 1 ? 0 : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) ? 1 : 2; }};
+  function tt(s) { return GG_I18N[s] || s; }
+  function ttn(singular, plural, n) { var f = GG_PLURAL.forms[singular] || [singular, plural, plural]; return f[GG_PLURAL.index(n)]; }
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Świranka — Wybierz przodka</title>
+  <link rel="stylesheet" href="/style.css">
+  
+  <link rel="stylesheet" media="print" href="/print.css">
+  
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  
+</head>
+<body>
+  <header>
+    <nav>
+      <button class="nav-toggle" aria-label="Przełącz menu" aria-expanded="false" onclick="var l=document.getElementById('nav-links');var o=l.classList.toggle('open');this.setAttribute('aria-expanded',o)">&#9776;</button>
+      <div id="nav-links" class="nav-links">
+        <a class="secondary" href="/index.html">Start</a>
+        <a class="secondary" href="/I0062/index.html">Statystyka drzewa</a>
+        <a class="secondary" href="/I0062/people/I0062/">Ja</a>
+        <a class="secondary" href="/I0062/explore/">Drzewo</a>
+        <a class="secondary" href="/I0062/people/">Osoby</a>
+        <a class="secondary" href="/I0062/places/">Miejsca</a>
+        <a class="secondary" href="/I0062/events/">Zdarzenia</a>
+        <a class="secondary" href="/I0062/census/">Spis</a>
+        <a class="secondary" href="/I0062/cemeteries/">Cmentarze</a>
+        <a class="secondary" href="/I0062/birthdays/">Urodziny</a>
+        <a class="secondary" href="/I0062/surnames/">Nazwiska</a>
+        <details class="secondary view-as" data-current="I0062">
+          <summary>Przeglądasz jako Zdzisław &mdash; zmień</summary>
+          <ul>
+            <li>
+              <a href="/I0004/">Living I0004</a>
+            </li>
+            <li>
+              <a href="/I0265/">Józef Wojciechowski</a>
+            </li>
+            <li>
+              <a href="/I0061/">Władysława Frątczak</a>
+            </li>
+            <li>
+              <a href="/I0038/">Jadwiga Wieśko</a>
+            </li>
+          </ul>
+        </details>
+        
+      </div>
+    </nav>
+  </header>
+  <main>
+    
+    <h1>Świranka <span class="place-type">Wieś</span></h1>
+    
+
+    
+
+    
+
+    <div id="map"></div>
+
+    <section>
+      <h2>Zdarzenia (32)</h2>
+      <input type="search" id="people-search" placeholder="Szukaj osób…">
+      <div id="filters" class="event-filters"></div>
+      <table class="events-table" id="places-events-table">
+        <thead>
+          <tr>
+            <th>Rok</th>
+            <th>Zdarzenie</th>
+            <th>Osoby</th>
+            <th>Miejsce</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-type="Birth">
+            <td class="year">1877</td>
+            <td>
+              <a href="/I0062/events/E0547/">Narodziny</a>
+              <a href="/I0062/events/E0547/" class="photo-icon" title="Ma zdjęcie">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="14" height="14" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 0 1 3.182 0l5.159 5.159m-1.5-1.5 1.409-1.409a2.25 2.25 0 0 1 3.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 0 0 1.5-1.5V6a1.5 1.5 0 0 0-1.5-1.5H3.75A1.5 1.5 0 0 0 2.25 6v12a1.5 1.5 0 0 0 1.5 1.5Zm10.5-11.25h.008v.008h-.008V8.25Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z"/>
+                </svg>
+              </a>
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0482/" class="female">Aurelia Stwoł</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0045/">Koreniaty</a>
+            </td>
+          </tr>
+          <tr data-type="Marriage">
+            <td class="year">1881</td>
+            <td>
+              <a href="/I0062/events/E0618/">Małżeństwo</a>
+              
+              
+              
+              
+            </td>
+            <td>
+              <span>
+                <span>
+                  <a href="/I0062/people/I0794/" class="male">Józef Szamszura</a>
+                  
+                  
+                </span>
+                <span> &amp; </span>
+                <span>
+                  <a href="/I0062/people/I0732/" class="female">Marianna Jakubcewicz</a>
+                  
+                  
+                </span>
+              </span>
+              
+            </td>
+            <td>
+              
+            </td>
+          </tr>
+          <tr data-type="Marriage">
+            <td class="year">1883</td>
+            <td>
+              <a href="/I0062/events/E0617/">Małżeństwo</a>
+              
+              
+              
+              
+            </td>
+            <td>
+              <span>
+                <span>
+                  <a href="/I0062/people/I0734/" class="male">Franciszek Jakubcewicz</a>
+                  
+                  
+                </span>
+                <span> &amp; </span>
+                <span>
+                  <a href="/I0062/people/I0795/" class="female">Marianna Łukaszewicz</a>
+                  
+                  
+                </span>
+              </span>
+              
+            </td>
+            <td>
+              
+            </td>
+          </tr>
+          <tr data-type="Birth">
+            <td class="year">1887</td>
+            <td>
+              <a href="/I0062/events/E0608/">Narodziny</a>
+              
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0793/" class="female">Adela Stwoł</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0045/">Koreniaty</a>
+            </td>
+          </tr>
+          <tr data-type="Birth">
+            <td class="year">1890</td>
+            <td>
+              <a href="/I0062/events/E0606/">Narodziny</a>
+              
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0792/" class="male">Bolesław Stwoł</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0045/">Koreniaty</a>
+            </td>
+          </tr>
+          <tr data-type="Marriage">
+            <td class="year">1893</td>
+            <td>
+              <a href="/I0062/events/E0504/">Małżeństwo</a>
+              <a href="/I0062/events/E0504/" class="photo-icon" title="Ma zdjęcie">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="14" height="14" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 0 1 3.182 0l5.159 5.159m-1.5-1.5 1.409-1.409a2.25 2.25 0 0 1 3.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 0 0 1.5-1.5V6a1.5 1.5 0 0 0-1.5-1.5H3.75A1.5 1.5 0 0 0 2.25 6v12a1.5 1.5 0 0 0 1.5 1.5Zm10.5-11.25h.008v.008h-.008V8.25Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z"/>
+                </svg>
+              </a>
+              
+              
+              
+            </td>
+            <td>
+              <span>
+                <span>
+                  <a href="/I0062/people/I0462/" class="male">Bonifacy Jakubcewicz</a>
+                  
+                  
+                </span>
+                <span> &amp; </span>
+                <span>
+                  <a href="/I0062/people/I0463/" class="female">Michalina Makiewicz</a>
+                  
+                  
+                </span>
+              </span>
+              
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0045/">Koreniaty</a>
+            </td>
+          </tr>
+          <tr data-type="Birth">
+            <td class="year">1894</td>
+            <td>
+              <a href="/I0062/events/E0508/">Narodziny</a>
+              <a href="/I0062/events/E0508/" class="photo-icon" title="Ma zdjęcie">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="14" height="14" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 0 1 3.182 0l5.159 5.159m-1.5-1.5 1.409-1.409a2.25 2.25 0 0 1 3.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 0 0 1.5-1.5V6a1.5 1.5 0 0 0-1.5-1.5H3.75A1.5 1.5 0 0 0 2.25 6v12a1.5 1.5 0 0 0 1.5 1.5Zm10.5-11.25h.008v.008h-.008V8.25Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z"/>
+                </svg>
+              </a>
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0460/" class="female">Maria Jakubcewicz</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0045/">Koreniaty</a>
+            </td>
+          </tr>
+          <tr data-type="Birth">
+            <td class="year">1897</td>
+            <td>
+              <a href="/I0062/events/E0353/">Narodziny</a>
+              
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0461/" class="female">Dominika Łuczyńska</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0045/">Koreniaty</a>
+            </td>
+          </tr>
+          <tr data-type="Marriage">
+            <td class="year">1900</td>
+            <td>
+              <a href="/I0062/events/E0548/">Małżeństwo</a>
+              <a href="/I0062/events/E0548/" class="photo-icon" title="Ma zdjęcie">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="14" height="14" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 0 1 3.182 0l5.159 5.159m-1.5-1.5 1.409-1.409a2.25 2.25 0 0 1 3.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 0 0 1.5-1.5V6a1.5 1.5 0 0 0-1.5-1.5H3.75A1.5 1.5 0 0 0 2.25 6v12a1.5 1.5 0 0 0 1.5 1.5Zm10.5-11.25h.008v.008h-.008V8.25Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z"/>
+                </svg>
+              </a>
+              
+              
+              
+            </td>
+            <td>
+              <span>
+                <span>
+                  <a href="/I0062/people/I0481/" class="male">Józef Wieśko</a>
+                  
+                  
+                </span>
+                <span> &amp; </span>
+                <span>
+                  <a href="/I0062/people/I0482/" class="female">Aurelia Stwoł</a>
+                  
+                  
+                </span>
+              </span>
+              
+            </td>
+            <td>
+              
+            </td>
+          </tr>
+          <tr data-type="Marriage">
+            <td class="year">1901</td>
+            <td>
+              <a href="/I0062/events/E0616/">Małżeństwo</a>
+              
+              
+              
+              
+            </td>
+            <td>
+              <span>
+                <span>
+                  <a href="/I0062/people/I0737/" class="male">Hipolit Stwoł</a>
+                  
+                  
+                </span>
+                <span> &amp; </span>
+                <span>
+                  <a href="/I0062/people/I0797/" class="female">Jadwiga Jakubcewicz</a>
+                  
+                  
+                </span>
+              </span>
+              
+            </td>
+            <td>
+              
+            </td>
+          </tr>
+          <tr data-type="Birth">
+            <td class="year">1902</td>
+            <td>
+              <a href="/I0062/events/E0596/">Narodziny</a>
+              
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0787/" class="female">Wincenta Jakubcewicz</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0045/">Koreniaty</a>
+            </td>
+          </tr>
+          <tr data-type="Marriage">
+            <td class="year">1904</td>
+            <td>
+              <a href="/I0062/events/E0615/">Małżeństwo</a>
+              
+              
+              
+              
+            </td>
+            <td>
+              <span>
+                <span>
+                  <a href="/I0062/people/I0462/" class="male">Bonifacy Jakubcewicz</a>
+                  
+                  
+                </span>
+                <span> &amp; </span>
+                <span>
+                  <a href="/I0062/people/I0786/" class="female">Helena Narkiewicz</a>
+                  
+                  
+                </span>
+              </span>
+              
+            </td>
+            <td>
+              
+            </td>
+          </tr>
+          <tr data-type="Birth">
+            <td class="year">1904</td>
+            <td>
+              <a href="/I0062/events/E0527/">Narodziny</a>
+              
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0728/" class="male">Izydor Wieśko</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0045/">Koreniaty</a>
+            </td>
+          </tr>
+          <tr data-type="Birth">
+            <td class="year">1904</td>
+            <td>
+              <a href="/I0062/events/E0597/">Narodziny</a>
+              
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0788/" class="female">Adela Jakubcewicz</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0045/">Koreniaty</a>
+            </td>
+          </tr>
+          <tr data-type="Death">
+            <td class="year">1904</td>
+            <td>
+              <a href="/I0062/events/E0603/">Śmierć</a>
+              <a href="/I0062/events/E0603/" class="photo-icon" title="Ma zdjęcie">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="14" height="14" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 0 1 3.182 0l5.159 5.159m-1.5-1.5 1.409-1.409a2.25 2.25 0 0 1 3.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 0 0 1.5-1.5V6a1.5 1.5 0 0 0-1.5-1.5H3.75A1.5 1.5 0 0 0 2.25 6v12a1.5 1.5 0 0 0 1.5 1.5Zm10.5-11.25h.008v.008h-.008V8.25Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z"/>
+                </svg>
+              </a>
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0785/" class="female">Urszula Plawga</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0045/">Koreniaty</a>
+            </td>
+          </tr>
+          <tr data-type="Death">
+            <td class="year">1904</td>
+            <td>
+              <a href="/I0062/events/E0605/">Śmierć</a>
+              
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0788/" class="female">Adela Jakubcewicz</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0045/">Koreniaty</a>
+            </td>
+          </tr>
+          <tr data-type="Birth">
+            <td class="year">1905</td>
+            <td>
+              <a href="/I0062/events/E0528/">Narodziny</a>
+              
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0729/" class="male">Józef Wieśko</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0045/">Koreniaty</a>
+            </td>
+          </tr>
+          <tr data-type="Birth">
+            <td class="year">1906</td>
+            <td>
+              <a href="/I0062/events/E0598/">Narodziny</a>
+              
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0789/" class="female">Stefania Jakubcewicz</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0045/">Koreniaty</a>
+            </td>
+          </tr>
+          <tr data-type="Birth">
+            <td class="year">1910</td>
+            <td>
+              <a href="/I0062/events/E0599/">Narodziny</a>
+              
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0790/" class="female">Anna Jakubcewicz</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0045/">Koreniaty</a>
+            </td>
+          </tr>
+          <tr data-type="Marriage">
+            <td class="year">1911</td>
+            <td>
+              <a href="/I0062/events/E0614/">Małżeństwo</a>
+              
+              
+              
+              
+            </td>
+            <td>
+              <span>
+                <span>
+                  <a href="/I0062/people/I0798/" class="male">Ignacy Ciejko</a>
+                  
+                  
+                </span>
+                <span> &amp; </span>
+                <span>
+                  <a href="/I0062/people/I0738/" class="female">Placyda Stwoł</a>
+                  
+                  
+                </span>
+              </span>
+              
+            </td>
+            <td>
+              
+            </td>
+          </tr>
+          <tr data-type="Birth">
+            <td class="year">1911</td>
+            <td>
+              <a href="/I0062/events/E0530/">Narodziny</a>
+              
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0470/" class="male">Adam Warno</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0031/">Hadziłuny</a>
+            </td>
+          </tr>
+          <tr data-type="Death">
+            <td class="year">1911</td>
+            <td>
+              <a href="/I0062/events/E0600/">Śmierć</a>
+              
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0790/" class="female">Anna Jakubcewicz</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0045/">Koreniaty</a>
+            </td>
+          </tr>
+          <tr data-type="Death">
+            <td class="year">1911</td>
+            <td>
+              <a href="/I0062/events/E0546/">Śmierć</a>
+              
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0734/" class="male">Franciszek Jakubcewicz</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0045/">Koreniaty</a>
+            </td>
+          </tr>
+          <tr data-type="Birth">
+            <td class="year">1915</td>
+            <td>
+              <a href="/I0062/events/E0531/">Narodziny</a>
+              <a href="/I0062/events/E0531/" class="photo-icon" title="Ma zdjęcie">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="14" height="14" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 0 1 3.182 0l5.159 5.159m-1.5-1.5 1.409-1.409a2.25 2.25 0 0 1 3.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 0 0 1.5-1.5V6a1.5 1.5 0 0 0-1.5-1.5H3.75A1.5 1.5 0 0 0 2.25 6v12a1.5 1.5 0 0 0 1.5 1.5Zm10.5-11.25h.008v.008h-.008V8.25Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z"/>
+                </svg>
+              </a>
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0730/" class="male">Wincenty Warno</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0031/">Hadziłuny</a>
+            </td>
+          </tr>
+          <tr data-type="Death">
+            <td class="year">1919</td>
+            <td>
+              <a href="/I0062/events/E0555/">Śmierć</a>
+              <a href="/I0062/events/E0555/" class="photo-icon" title="Ma zdjęcie">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="14" height="14" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 0 1 3.182 0l5.159 5.159m-1.5-1.5 1.409-1.409a2.25 2.25 0 0 1 3.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 0 0 1.5-1.5V6a1.5 1.5 0 0 0-1.5-1.5H3.75A1.5 1.5 0 0 0 2.25 6v12a1.5 1.5 0 0 0 1.5 1.5Zm10.5-11.25h.008v.008h-.008V8.25Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z"/>
+                </svg>
+              </a>
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0469/" class="female">Urszula Żygajko</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0031/">Hadziłuny</a>
+            </td>
+          </tr>
+          <tr data-type="Death">
+            <td class="year">1919</td>
+            <td>
+              <a href="/I0062/events/E0601/">Śmierć</a>
+              
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0789/" class="female">Stefania Jakubcewicz</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0045/">Koreniaty</a>
+            </td>
+          </tr>
+          <tr data-type="Marriage">
+            <td class="year">1920</td>
+            <td>
+              <a href="/I0062/events/E0552/">Małżeństwo</a>
+              <a href="/I0062/events/E0552/" class="photo-icon" title="Ma zdjęcie">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="14" height="14" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 0 1 3.182 0l5.159 5.159m-1.5-1.5 1.409-1.409a2.25 2.25 0 0 1 3.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 0 0 1.5-1.5V6a1.5 1.5 0 0 0-1.5-1.5H3.75A1.5 1.5 0 0 0 2.25 6v12a1.5 1.5 0 0 0 1.5 1.5Zm10.5-11.25h.008v.008h-.008V8.25Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z"/>
+                </svg>
+              </a>
+              
+              
+              
+            </td>
+            <td>
+              <span>
+                <span>
+                  <a href="/I0062/people/I0459/" class="male">Wincenty Warno</a>
+                  
+                  
+                </span>
+                <span> &amp; </span>
+                <span>
+                  <a href="/I0062/people/I0460/" class="female">Maria Jakubcewicz</a>
+                  
+                  
+                </span>
+              </span>
+              
+            </td>
+            <td>
+              
+            </td>
+          </tr>
+          <tr data-type="Birth">
+            <td class="year">1921</td>
+            <td>
+              <a href="/I0062/events/E0538/">Narodziny</a>
+              <a href="/I0062/events/E0538/" class="photo-icon" title="Ma zdjęcie">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="14" height="14" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 0 1 3.182 0l5.159 5.159m-1.5-1.5 1.409-1.409a2.25 2.25 0 0 1 3.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 0 0 1.5-1.5V6a1.5 1.5 0 0 0-1.5-1.5H3.75A1.5 1.5 0 0 0 2.25 6v12a1.5 1.5 0 0 0 1.5 1.5Zm10.5-11.25h.008v.008h-.008V8.25Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z"/>
+                </svg>
+              </a>
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0040/" class="female">Jadwiga Stwoł</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0031/">Hadziłuny</a>
+            </td>
+          </tr>
+          <tr data-type="Marriage">
+            <td class="year">1922</td>
+            <td>
+              <a href="/I0062/events/E0553/">Małżeństwo</a>
+              
+              
+              
+              
+            </td>
+            <td>
+              <span>
+                <span>
+                  <a href="/I0062/people/I0465/" class="male">Jan Łuczyński</a>
+                  
+                  
+                </span>
+                <span> &amp; </span>
+                <span>
+                  <a href="/I0062/people/I0461/" class="female">Dominika Łuczyńska</a>
+                  
+                  
+                </span>
+              </span>
+              
+            </td>
+            <td>
+              
+            </td>
+          </tr>
+          <tr data-type="Birth">
+            <td class="year">1924</td>
+            <td>
+              <a href="/I0062/events/E0017/">Narodziny</a>
+              <a href="/I0062/events/E0017/" class="photo-icon" title="Ma zdjęcie">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="14" height="14" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 0 1 3.182 0l5.159 5.159m-1.5-1.5 1.409-1.409a2.25 2.25 0 0 1 3.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 0 0 1.5-1.5V6a1.5 1.5 0 0 0-1.5-1.5H3.75A1.5 1.5 0 0 0 2.25 6v12a1.5 1.5 0 0 0 1.5 1.5Zm10.5-11.25h.008v.008h-.008V8.25Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z"/>
+                </svg>
+              </a>
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0039/" class="female">Stefania Wieśko</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0031/">Hadziłuny</a>
+            </td>
+          </tr>
+          <tr data-type="Death">
+            <td class="year">1948</td>
+            <td>
+              <a href="/I0062/events/E0537/">Śmierć</a>
+              
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0474/" class="male">Bernard Stwoł</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0045/">Koreniaty</a>
+            </td>
+          </tr>
+          <tr data-type="Death">
+            <td class="year">1983</td>
+            <td>
+              <a href="/I0062/events/E0539/">Śmierć</a>
+              
+              
+              
+              
+            </td>
+            <td>
+              
+              <span>
+                <span>
+                  <a href="/I0062/people/I0040/" class="female">Jadwiga Stwoł</a>
+                  
+                  
+                  
+                </span>
+              </span>
+            </td>
+            <td>
+              <a
+                 href="/I0062/places/P0045/">Koreniaty</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Miejsca w Świranka</h2>
+      <ul>
+        <li>
+          <a href="/I0062/places/P0031/">Hadziłuny</a>
+          <span class="place-type">Wieś</span>
+        </li>
+        <li>
+          <a href="/I0062/places/P0045/">Koreniaty</a>
+          <span class="place-type">Wieś</span>
+        </li>
+      </ul>
+    </section>
+  
+  </main>
+  <footer>
+    <p><a href="https://www.gramps-project.org">Gramps</a> strona drzewa genealogicznego wygenerowana przez <a href="https://github.com/bennuttall/greatgramps">greatgramps</a></p>
+  </footer>
+  
+    <script
+            src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+    var map = L.map('map');
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+    }).addTo(map);
+
+    var allMarkers = [];
+
+    var subject = {"lat": 54.84012073, "lon": 26.06268227, "name": "\u015awiranka"};
+    if (subject) {
+      var sm = L.circleMarker([subject.lat, subject.lon], {
+        radius: 9, color: '#b91c1c', fillColor: '#ef4444', fillOpacity: 0.9, weight: 2
+      }).bindTooltip(subject.name).addTo(map);
+      allMarkers.push(sm);
+    }
+
+    var subPlaces = [{"lat": 54.900822, "lon": 26.05022, "name": "Hadzi\u0142uny", "gramps_id": "P0031"}, {"lat": 54.89689837, "lon": 26.02648743, "name": "Koreniaty", "gramps_id": "P0045"}];
+    subPlaces.forEach(function(p) {
+      var m = L.circleMarker([p.lat, p.lon], {
+        radius: 7, color: '#1a6ab0', fillColor: '#3388ff', fillOpacity: 0.85, weight: 2
+      }).bindTooltip(p.name).addTo(map);
+      allMarkers.push(m);
+    });
+
+    if (allMarkers.length === 1) {
+      map.setView(allMarkers[0].getLatLng(), 11);
+    } else {
+      map.fitBounds(L.featureGroup(allMarkers).getBounds().pad(0.2));
+    }
+    </script>
+    <script>
+    const rows = Array.from(document.querySelectorAll('#places-events-table tbody tr'));
+    const filtersEl = document.getElementById('filters');
+
+    const types = [...new Set(rows.map(r => r.dataset.type))];
+    rows.forEach(r => { if (r.querySelector('.ancestor-badge')) r.dataset.ancestor = 'true'; });
+    const hasAncestors = rows.some(r => r.dataset.ancestor);
+
+    let active = null;
+    const peopleSearch = document.getElementById('people-search');
+
+    function applyFilter() {
+      const q = peopleSearch.value.toLowerCase();
+      rows.forEach(r => {
+        const typeMatch = active === null ? true
+          : active === 'ancestors' ? r.dataset.ancestor
+          : r.dataset.type === active;
+        const peopleMatch = r.cells[2].textContent.toLowerCase().includes(q);
+        r.hidden = !(typeMatch && peopleMatch);
+      });
+    }
+
+    peopleSearch.addEventListener('input', applyFilter);
+
+    function makeButton(label, value) {
+      const btn = document.createElement('button');
+      btn.textContent = label;
+      btn.className = 'filter-btn';
+      if (value === null) btn.classList.add('active');
+      btn.addEventListener('click', () => {
+        active = value;
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        applyFilter();
+      });
+      return btn;
+    }
+
+    if (types.length > 1 || hasAncestors) {
+      filtersEl.appendChild(makeButton('All', null));
+      types.forEach(t => filtersEl.appendChild(makeButton(t, t)));
+      if (hasAncestors) filtersEl.appendChild(makeButton('Ancestors', 'ancestors'));
+    }
+    </script>
+  
+  <script>
+  var viewAs = document.querySelector('.view-as');
+  if (viewAs) {
+    var currentId = viewAs.dataset.current;
+    var path = window.location.pathname;
+    var prefix = '/' + currentId + '/';
+    var pagePath = path.startsWith(prefix) ? path.slice(prefix.length) : '';
+    viewAs.querySelectorAll('a[href]').forEach(function(a) {
+      a.href = a.getAttribute('href') + pagePath;
+    });
+  }
+
+  var tabs = document.querySelector('.person-tabs');
+  if (tabs) {
+    var activeTab = tabs.querySelector('span.active');
+    if (activeTab) {
+      var btn = document.createElement('button');
+      btn.className = 'tabs-toggle';
+      btn.textContent = '▾';
+      btn.setAttribute('aria-label', tt('Toggle tabs'));
+      activeTab.after(btn);
+      btn.addEventListener('click', function() {
+        var open = tabs.classList.toggle('open');
+        btn.textContent = open ? '▴' : '▾';
+      });
+    }
+  }
+
+  var eventsTable = document.querySelector('.events table');
+  if (eventsTable) {
+    var headRow = eventsTable.querySelector('thead tr');
+    var emptyTh = document.createElement('th');
+    emptyTh.className = 'expand-td';
+    headRow.appendChild(emptyTh);
+
+    Array.from(eventsTable.querySelectorAll('tbody tr')).forEach(function(row) {
+      var cell4 = row.cells[3];
+      var cell5 = row.cells[4];
+
+      var expandTd = document.createElement('td');
+      expandTd.className = 'expand-td';
+      row.appendChild(expandTd);
+
+      var parts = [];
+      if (cell4 && cell4.textContent.trim()) parts.push(cell4.innerHTML.trim());
+      if (cell5 && cell5.textContent.trim()) parts.push(cell5.innerHTML.trim());
+      if (!parts.length) return;
+
+      var xbtn = document.createElement('button');
+      xbtn.className = 'row-expand-btn';
+      xbtn.textContent = '▾';
+      expandTd.appendChild(xbtn);
+
+      var detailRow = document.createElement('tr');
+      detailRow.className = 'row-detail';
+      var detailTd = document.createElement('td');
+      detailTd.colSpan = row.cells.length;
+      detailTd.innerHTML = parts.join(' &middot; ');
+      detailRow.appendChild(detailTd);
+      row.after(detailRow);
+
+      xbtn.addEventListener('click', function() {
+        var open = detailRow.classList.toggle('open');
+        xbtn.textContent = open ? '▴' : '▾';
+        detailRow.style.display = open ? '' : 'none';
+      });
+    });
+  }
+  </script>
+</body>
+</html>
+

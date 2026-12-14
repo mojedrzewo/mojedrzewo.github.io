@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <script>
+  var GG_I18N = {"Hide parents": "Ukryj rodzic\u00f3w", "Show parents": "Poka\u017c rodzic\u00f3w", "Hide children": "Ukryj dzieci", "Show": "Poka\u017c", "child": "dziecko", "children": "dzieci", "Centre the tree on": "Wy\u015brodkuj drzewo na", "Toggle tabs": "Prze\u0142\u0105cz karty", "Married name": "Nazwisko po \u015blubie", "Birth name": "Nazwisko rodowe", "Married": "Ma\u0142\u017ce\u0144stwo", "Partners": "Partnerzy", "Ancestors": "Przodkowie", "Descendants": "Potomkowie", "Living": "\u017byj\u0105cy", "Has image": "Ma zdj\u0119cie", "No image": "Brak zdj\u0119cia", "of": "z"};
+  var GG_PLURAL = {forms: {"cemetery": ["cmentarz", "cmentarze", "cmentarzy"]}, index: function (n) { return n === 1 ? 0 : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) ? 1 : 2; }};
+  function tt(s) { return GG_I18N[s] || s; }
+  function ttn(singular, plural, n) { var f = GG_PLURAL.forms[singular] || [singular, plural, plural]; return f[GG_PLURAL.index(n)]; }
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Aleksander Puchalski — Drzewo potomków</title>
+  <link rel="stylesheet" href="/style.css">
+  
+  <link rel="stylesheet" media="print" href="/print.css">
+  
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  
+</head>
+<body>
+  <header>
+    <nav>
+      <button class="nav-toggle" aria-label="Przełącz menu" aria-expanded="false" onclick="var l=document.getElementById('nav-links');var o=l.classList.toggle('open');this.setAttribute('aria-expanded',o)">&#9776;</button>
+      <div id="nav-links" class="nav-links">
+        <a class="secondary" href="/index.html">Start</a>
+        <a class="secondary" href="/I0038/index.html">Statystyka drzewa</a>
+        <a class="secondary" href="/I0038/people/I0038/">Ja</a>
+        <a class="secondary" href="/I0038/explore/">Drzewo</a>
+        <a class="secondary" href="/I0038/people/">Osoby</a>
+        <a class="secondary" href="/I0038/places/">Miejsca</a>
+        <a class="secondary" href="/I0038/events/">Zdarzenia</a>
+        <a class="secondary" href="/I0038/census/">Spis</a>
+        <a class="secondary" href="/I0038/cemeteries/">Cmentarze</a>
+        <a class="secondary" href="/I0038/birthdays/">Urodziny</a>
+        <a class="secondary" href="/I0038/surnames/">Nazwiska</a>
+        <details class="secondary view-as" data-current="I0038">
+          <summary>Przeglądasz jako Jadwiga &mdash; zmień</summary>
+          <ul>
+            <li>
+              <a href="/I0004/">Living I0004</a>
+            </li>
+            <li>
+              <a href="/I0265/">Józef Wojciechowski</a>
+            </li>
+            <li>
+              <a href="/I0062/">Zdzisław Frątczak</a>
+            </li>
+            <li>
+              <a href="/I0061/">Władysława Frątczak</a>
+            </li>
+          </ul>
+        </details>
+        
+      </div>
+    </nav>
+  </header>
+  <main>
+    
+    <div class="person-header">
+  <div class="person-header-info">
+    <h1>
+      
+      
+        <span>Aleksander </span><a href="/I0038/surnames/Puchalski/">Puchalski</a>
+      
+      
+      
+      <small class="years">(1850–1906)</small>
+    </h1>
+    
+    <table class="person-meta-table">
+      <tr>
+        <td>
+          
+          
+          
+          
+          <span class="ancestor-badge unrelated">niespokrewniony</span>
+        </td>
+        
+        
+        <td></td>
+      </tr>
+      
+      
+      <tr>
+        <td><span class="ancestor-badge deceased">zmarły</span></td>
+        <td>zm. 1906, w wieku 56 lat</td>
+      </tr>
+    </table>
+  </div>
+  <div class="person-header-photo">
+    
+  </div>
+</div>
+    <nav class="person-tabs">
+      <a href="/I0038/people/I0196/">Profil</a>
+      <a href="/I0038/people/I0196/ancestors/">Przodkowie <span class="tab-count">(2)</span></a>
+      <span class="active">Potomkowie <span class="tab-count">(64)</span></span>
+      
+      <a href="/I0038/people/I0196/more/">Więcej</a>
+      <a href="/I0038/explore/#focus=I0196" class="tab-explore">Drzewo</a>
+    </nav>
+    <div class="pedigree-wrap">
+      <div class="pedigree-chart" style="grid-template-columns:repeat(30,minmax(140px,1fr));grid-template-rows:repeat(5,minmax(2.5rem,auto))">
+        <a href="/I0038/people/I0196/" class="pedigree-cell gen-0 male" style="grid-row:1;grid-column:1/31">
+          <span class="pedigree-name">Aleksander Puchalski</span>
+          <span class="pedigree-years">
+            1850–1906
+          </span>
+          <span class="pedigree-children">
+            6 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0643/descendants/" class="pedigree-cell gen-1 female" style="grid-row:2;grid-column:1/2">
+          <span class="pedigree-name">Józefa Puchalska</span>
+          <span class="pedigree-years">
+            1874–1877
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0292/descendants/" class="pedigree-cell gen-1 female" style="grid-row:2;grid-column:2/7">
+          <span class="pedigree-name">Katarzyna Puchalska</span>
+          <span class="pedigree-years">
+            1877–1974
+          </span>
+          <span class="pedigree-children">
+            5 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0525/descendants/" class="pedigree-cell gen-2 male" style="grid-row:3;grid-column:2/3">
+          <span class="pedigree-name">Living I0525</span>
+          
+          
+        </a>
+        <a href="/I0038/people/I0526/descendants/" class="pedigree-cell gen-2 male" style="grid-row:3;grid-column:3/4">
+          <span class="pedigree-name">Piotr Rosa</span>
+          <span class="pedigree-years">
+            1905–
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0527/descendants/" class="pedigree-cell gen-2 male" style="grid-row:3;grid-column:4/5">
+          <span class="pedigree-name">Antonii Rosa</span>
+          <span class="pedigree-years">
+            1910–
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0528/descendants/" class="pedigree-cell gen-2 male" style="grid-row:3;grid-column:5/6">
+          <span class="pedigree-name">Tadeusz Rosa</span>
+          <span class="pedigree-years">
+            1912–
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0529/descendants/" class="pedigree-cell gen-2 female" style="grid-row:3;grid-column:6/7">
+          <span class="pedigree-name">Stefania Rosa</span>
+          <span class="pedigree-years">
+            1915–
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0293/descendants/" class="pedigree-cell gen-1 male" style="grid-row:2;grid-column:7/8">
+          <span class="pedigree-name">Piotr Puchalski</span>
+          <span class="pedigree-years">
+            1879–1939
+          </span>
+          <span class="pedigree-children">
+            1 child
+          </span>
+        </a>
+        <a href="/I0038/people/I0638/descendants/" class="pedigree-cell gen-2 female" style="grid-row:3;grid-column:7/8">
+          <span class="pedigree-name">Marianna Puchalska</span>
+          <span class="pedigree-years">
+            1905–
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0042/descendants/" class="pedigree-cell gen-1 male" style="grid-row:2;grid-column:8/29">
+          <span class="pedigree-name">Józef Puchalski</span>
+          <span class="pedigree-years">
+            1886–1937
+          </span>
+          <span class="pedigree-children">
+            6 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0190/descendants/" class="pedigree-cell gen-2 male" style="grid-row:3;grid-column:8/9">
+          <span class="pedigree-name">Władysław Puchalski</span>
+          <span class="pedigree-years">
+            1913–1914
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0043/descendants/" class="pedigree-cell gen-2 male" style="grid-row:3;grid-column:9/18">
+          <span class="pedigree-name">Jan Puchalski</span>
+          <span class="pedigree-years">
+            1916–1956
+          </span>
+          <span class="pedigree-children">
+            4 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0069/descendants/" class="pedigree-cell gen-3 male" style="grid-row:4;grid-column:9/12">
+          <span class="pedigree-name">Living I0069</span>
+          
+          <span class="pedigree-children">
+            3 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0073/descendants/" class="pedigree-cell gen-4 has-further-down male" style="grid-row:5;grid-column:9/10">
+          <span class="pedigree-name">Living I0073</span>
+          
+          <span class="pedigree-children">
+            2 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0072/descendants/" class="pedigree-cell gen-4 has-further-down female" style="grid-row:5;grid-column:10/11">
+          <span class="pedigree-name">Living I0072</span>
+          
+          <span class="pedigree-children">
+            1 child
+          </span>
+        </a>
+        <a href="/I0038/people/I0071/descendants/" class="pedigree-cell gen-4 has-further-down male" style="grid-row:5;grid-column:11/12">
+          <span class="pedigree-name">Living I0071</span>
+          
+          <span class="pedigree-children">
+            2 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0068/descendants/" class="pedigree-cell gen-3 male" style="grid-row:4;grid-column:12/14">
+          <span class="pedigree-name">Living I0068</span>
+          
+          <span class="pedigree-children">
+            2 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0083/descendants/" class="pedigree-cell gen-4 has-further-down male" style="grid-row:5;grid-column:12/13">
+          <span class="pedigree-name">Living I0083</span>
+          
+          <span class="pedigree-children">
+            3 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0084/descendants/" class="pedigree-cell gen-4 has-further-down female" style="grid-row:5;grid-column:13/14">
+          <span class="pedigree-name">Living I0084</span>
+          
+          <span class="pedigree-children">
+            1 child
+          </span>
+        </a>
+        <a href="/I0038/people/I0067/descendants/" class="pedigree-cell gen-3 male" style="grid-row:4;grid-column:14/17">
+          <span class="pedigree-name">Bogdan Puchalski</span>
+          <span class="pedigree-years">
+            1946–2010
+          </span>
+          <span class="pedigree-children">
+            3 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0092/descendants/" class="pedigree-cell gen-4 has-further-down female" style="grid-row:5;grid-column:14/15">
+          <span class="pedigree-name">Living I0092</span>
+          
+          <span class="pedigree-children">
+            2 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0093/descendants/" class="pedigree-cell gen-4 has-further-down female" style="grid-row:5;grid-column:15/16">
+          <span class="pedigree-name">Living I0093</span>
+          
+          <span class="pedigree-children">
+            3 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0094/descendants/" class="pedigree-cell gen-4 female" style="grid-row:5;grid-column:16/17">
+          <span class="pedigree-name">Living I0094</span>
+          
+          
+        </a>
+        <a href="/I0038/people/I0191/descendants/" class="pedigree-cell gen-3 female" style="grid-row:4;grid-column:17/18">
+          <span class="pedigree-name">Henryka Zofia Puchalska</span>
+          <span class="pedigree-years">
+            1950–1955
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0523/descendants/" class="pedigree-cell gen-2 male" style="grid-row:3;grid-column:18/19">
+          <span class="pedigree-name">Władysław Puchalski</span>
+          <span class="pedigree-years">
+            1920–
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0291/descendants/" class="pedigree-cell gen-2 female" style="grid-row:3;grid-column:19/20">
+          <span class="pedigree-name">Marianna Puchalska</span>
+          <span class="pedigree-years">
+            1924–1925
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0014/descendants/" class="pedigree-cell gen-2 male" style="grid-row:3;grid-column:20/28">
+          <span class="pedigree-name">Sylwester Roman Puchalski</span>
+          <span class="pedigree-years">
+            1932–1983
+          </span>
+          <span class="pedigree-children">
+            4 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0016/descendants/" class="pedigree-cell gen-3 male" style="grid-row:4;grid-column:20/21">
+          <span class="pedigree-name">Roman Puchalski</span>
+          <span class="pedigree-years">
+            1956–1956
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0010/descendants/" class="pedigree-cell gen-3 male" style="grid-row:4;grid-column:21/24">
+          <span class="pedigree-name">Living I0010</span>
+          <span class="pedigree-years">
+            1957–
+          </span>
+          <span class="pedigree-children">
+            3 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0006/descendants/" class="pedigree-cell gen-4 has-further-down male" style="grid-row:5;grid-column:21/22">
+          <span class="pedigree-name">Living I0006</span>
+          <span class="pedigree-years">
+            1981–
+          </span>
+          <span class="pedigree-children">
+            2 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0005/descendants/" class="pedigree-cell gen-4 has-further-down male" style="grid-row:5;grid-column:22/23">
+          <span class="pedigree-name">Living I0005</span>
+          <span class="pedigree-years">
+            1988–
+          </span>
+          <span class="pedigree-children">
+            1 child
+          </span>
+        </a>
+        <a href="/I0038/people/I0000/descendants/" class="pedigree-cell gen-4 has-further-down male" style="grid-row:5;grid-column:23/24">
+          <span class="pedigree-name">Living I0000</span>
+          <span class="pedigree-years">
+            1986–
+          </span>
+          <span class="pedigree-children">
+            3 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0018/descendants/" class="pedigree-cell gen-3 female" style="grid-row:4;grid-column:24/27">
+          <span class="pedigree-name">Living I0018</span>
+          <span class="pedigree-years">
+            1959–
+          </span>
+          <span class="pedigree-children">
+            3 children
+          </span>
+        </a>
+        <a href="/I0038/people/I0019/descendants/" class="pedigree-cell gen-4 has-further-down female" style="grid-row:5;grid-column:24/25">
+          <span class="pedigree-name">Living I0019</span>
+          <span class="pedigree-years">
+            1993–
+          </span>
+          <span class="pedigree-children">
+            1 child
+          </span>
+        </a>
+        <a href="/I0038/people/I0020/descendants/" class="pedigree-cell gen-4 has-further-down female" style="grid-row:5;grid-column:25/26">
+          <span class="pedigree-name">Living I0020</span>
+          <span class="pedigree-years">
+            1985–
+          </span>
+          <span class="pedigree-children">
+            1 child
+          </span>
+        </a>
+        <a href="/I0038/people/I0478/descendants/" class="pedigree-cell gen-4 male" style="grid-row:5;grid-column:26/27">
+          <span class="pedigree-name">Damian Domino</span>
+          <span class="pedigree-years">
+            1983–1983
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0022/descendants/" class="pedigree-cell gen-3 male" style="grid-row:4;grid-column:27/28">
+          <span class="pedigree-name">Living I0022</span>
+          
+          <span class="pedigree-children">
+            1 child
+          </span>
+        </a>
+        <a href="/I0038/people/I0189/descendants/" class="pedigree-cell gen-4 has-further-down female" style="grid-row:5;grid-column:27/28">
+          <span class="pedigree-name">Living I0189</span>
+          
+          <span class="pedigree-children">
+            1 child
+          </span>
+        </a>
+        <a href="/I0038/people/I0044/descendants/" class="pedigree-cell gen-2 male" style="grid-row:3;grid-column:28/29">
+          <span class="pedigree-name">Living I0044</span>
+          
+          
+        </a>
+        <a href="/I0038/people/I0234/descendants/" class="pedigree-cell gen-1 male" style="grid-row:2;grid-column:29/30">
+          <span class="pedigree-name">Jan Puchalski</span>
+          <span class="pedigree-years">
+            1889–1890
+          </span>
+          
+        </a>
+        <a href="/I0038/people/I0644/descendants/" class="pedigree-cell gen-1 female" style="grid-row:2;grid-column:30/31">
+          <span class="pedigree-name">Katarzyna Puchalska</span>
+          <span class="pedigree-years">
+            1877–1877
+          </span>
+          
+        </a>
+      </div>
+    </div>
+    <div id="map"></div>
+  
+  </main>
+  <footer>
+    <p><a href="https://www.gramps-project.org">Gramps</a> strona drzewa genealogicznego wygenerowana przez <a href="https://github.com/bennuttall/greatgramps">greatgramps</a></p>
+  </footer>
+  
+    <script
+            src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+    var points = [{"lat": 51.86351213, "lon": 21.83712959, "name": "Ryczyska", "url": "/I0038/places/P0010/", "people": [{"name": "J\u00f3zefa Puchalska", "url": "/I0038/people/I0643/", "types": ["Death"]}, {"name": "Katarzyna Puchalska", "url": "/I0038/people/I0292/", "types": ["Birth"]}, {"name": "Piotr Puchalski", "url": "/I0038/people/I0293/", "types": ["Birth"]}, {"name": "Katarzyna Puchalska", "url": "/I0038/people/I0644/", "types": ["Birth", "Death"]}]}, {"lat": 51.6383917, "lon": 22.4478158, "name": "Kock", "url": "/I0038/places/P0035/", "people": [{"name": "Katarzyna Puchalska", "url": "/I0038/people/I0292/", "types": ["Narodziny dziecka"]}, {"name": "Piotr Rosa", "url": "/I0038/people/I0526/", "types": ["Birth"]}]}, {"lat": 52.18984996, "lon": 20.64855634, "name": "Rokitno", "url": "/I0038/places/P0003/", "people": [{"name": "Katarzyna Puchalska", "url": "/I0038/people/I0292/", "types": ["Narodziny dziecka"]}, {"name": "Antonii Rosa", "url": "/I0038/people/I0527/", "types": ["Birth"]}, {"name": "Tadeusz Rosa", "url": "/I0038/people/I0528/", "types": ["Birth"]}, {"name": "Stefania Rosa", "url": "/I0038/people/I0529/", "types": ["Birth"]}]}, {"lat": 51.6666667, "lon": 22.4666667, "name": "Ann\u00f3wka", "url": "/I0038/places/P0080/", "people": [{"name": "Piotr Puchalski", "url": "/I0038/people/I0293/", "types": ["Marriage"]}]}, {"lat": 51.7641151, "lon": 22.7957593, "name": "Bezwola", "url": "/I0038/places/P0042/", "people": [{"name": "Piotr Puchalski", "url": "/I0038/people/I0293/", "types": ["Narodziny dziecka"]}, {"name": "Marianna Puchalska", "url": "/I0038/people/I0638/", "types": ["Birth"]}]}, {"lat": 51.250559, "lon": 22.5701022, "name": "Lublin", "url": "/I0038/places/P0041/", "people": [{"name": "Piotr Puchalski", "url": "/I0038/people/I0293/", "types": ["Death"]}]}, {"lat": 51.61322258, "lon": 21.94980413, "name": "Bogusze", "url": "/I0038/places/P0066/", "people": [{"name": "J\u00f3zef Puchalski", "url": "/I0038/people/I0042/", "types": ["Birth"]}]}, {"lat": 52.17159422, "lon": 20.71787596, "name": "Krosna", "url": "/I0038/places/P0049/", "people": [{"name": "J\u00f3zef Puchalski", "url": "/I0038/people/I0042/", "types": ["Marriage", "Narodziny dziecka"]}, {"name": "W\u0142adys\u0142aw Puchalski", "url": "/I0038/people/I0190/", "types": ["Birth", "Death"]}]}, {"lat": 52.2079766, "lon": 20.7493392, "name": "Go\u0142aszew", "url": "/I0038/places/P0051/", "people": [{"name": "J\u00f3zef Puchalski", "url": "/I0038/people/I0042/", "types": ["Narodziny dziecka"]}, {"name": "Jan Puchalski", "url": "/I0038/people/I0043/", "types": ["Birth"]}]}, {"lat": 52.1583333, "lon": 20.9241667, "name": "Raszyn", "url": "/I0038/places/P0034/", "people": [{"name": "J\u00f3zef Puchalski", "url": "/I0038/people/I0042/", "types": ["Narodziny dziecka"]}, {"name": "W\u0142adys\u0142aw Puchalski", "url": "/I0038/people/I0523/", "types": ["Birth"]}]}, {"lat": 52.252222, "lon": 20.8406349, "name": "Babice", "url": "/I0038/places/P0037/", "people": [{"name": "J\u00f3zef Puchalski", "url": "/I0038/people/I0042/", "types": ["Narodziny dziecka"]}, {"name": "Sylwester Roman Puchalski", "url": "/I0038/people/I0014/", "types": ["Birth"]}]}, {"lat": 52.19558658, "lon": 20.91476083, "name": "Solipsa", "url": "/I0038/places/P0050/", "people": [{"name": "J\u00f3zef Puchalski", "url": "/I0038/people/I0042/", "types": ["Death"]}]}, {"lat": 51.62735216, "lon": 21.93411827, "name": "Ryki", "url": "/I0038/places/P0011/", "people": [{"name": "Jan Puchalski", "url": "/I0038/people/I0234/", "types": ["Death"]}]}, {"lat": 50.2969166, "lon": 16.65183891, "name": "Bystrzyca K\u0142odzka", "url": "/I0038/places/P0078/", "people": [{"name": "Jan Puchalski", "url": "/I0038/people/I0043/", "types": ["Death"]}]}, {"lat": 52.11874411, "lon": 20.75317383, "name": "Karolin", "url": "/I0038/places/P0009/", "people": [{"name": "Marianna Puchalska", "url": "/I0038/people/I0291/", "types": ["Death"]}]}, {"lat": 50.847045, "lon": 15.6414145, "name": "Sobiesz\u00f3w", "url": "/I0038/places/P0065/", "people": [{"name": "Sylwester Roman Puchalski", "url": "/I0038/people/I0014/", "types": ["Marriage"]}]}, {"lat": 50.9014631, "lon": 15.73280811, "name": "Jelenia G\u00f3ra", "url": "/I0038/places/P0016/", "people": [{"name": "Sylwester Roman Puchalski", "url": "/I0038/people/I0014/", "types": ["Narodziny dziecka", "Death"]}, {"name": "Roman Puchalski", "url": "/I0038/people/I0016/", "types": ["Birth", "Death"]}, {"name": "Living I0010", "url": "/I0038/people/I0010/", "types": ["Birth", "Marriage", "Narodziny dziecka"]}, {"name": "Living I0018", "url": "/I0038/people/I0018/", "types": ["Birth", "Narodziny dziecka"]}, {"name": "Living I0006", "url": "/I0038/people/I0006/", "types": ["Birth"]}, {"name": "Living I0005", "url": "/I0038/people/I0005/", "types": ["Birth"]}, {"name": "Living I0000", "url": "/I0038/people/I0000/", "types": ["Birth", "Marriage"]}, {"name": "Living I0019", "url": "/I0038/people/I0019/", "types": ["Birth"]}, {"name": "Living I0020", "url": "/I0038/people/I0020/", "types": ["Birth"]}, {"name": "Damian Domino", "url": "/I0038/people/I0478/", "types": ["Birth", "Death"]}]}, {"lat": 51.1089776, "lon": 17.0326689, "name": "Wroc\u0142aw", "url": "/I0038/places/P0024/", "people": [{"name": "Living I0006", "url": "/I0038/people/I0006/", "types": ["Marriage"]}, {"name": "Living I0000", "url": "/I0038/people/I0000/", "types": ["Narodziny dziecka"]}, {"name": "Living I0019", "url": "/I0038/people/I0019/", "types": ["Narodziny dziecka"]}, {"name": "Living I0002", "url": "/I0038/people/I0002/", "types": ["Birth"]}, {"name": "Living I0003", "url": "/I0038/people/I0003/", "types": ["Birth"]}, {"name": "Living I0004", "url": "/I0038/people/I0004/", "types": ["Birth"]}, {"name": "Living I0033", "url": "/I0038/people/I0033/", "types": ["Birth"]}]}, {"lat": 51.2254018, "lon": 6.7763137, "name": "D\u00fcsseldorf", "url": "/I0038/places/P0025/", "people": [{"name": "Living I0005", "url": "/I0038/people/I0005/", "types": ["Narodziny dziecka"]}, {"name": "Living I0012", "url": "/I0038/people/I0012/", "types": ["Birth"]}]}, {"lat": 52.5464521, "lon": 19.7008606, "name": "P\u0142ock", "url": "/I0038/places/P0046/", "people": [{"name": "Living I0189", "url": "/I0038/people/I0189/", "types": ["Narodziny dziecka"]}, {"name": "Living I0393", "url": "/I0038/people/I0393/", "types": ["Birth"]}]}];
+    var map = L.map('map');
+    var bounds = points.map(p => [parseFloat(p.lat), parseFloat(p.lon)]);
+    map.fitBounds(bounds, {padding: [20, 20], maxZoom: 10});
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+    }).addTo(map);
+    points.forEach(function(p) {
+      var peopleHtml = p.people.map(function(person) {
+        return '<a href="' + person.url + '">' + person.name + '</a>: ' + person.types.map(tt).join(', ');
+      }).join('<br>');
+      L.circleMarker([parseFloat(p.lat), parseFloat(p.lon)], {
+        radius: Math.max(4, Math.min(14, 3 + p.people.length * 2)),
+        color: '#5a3e28',
+        fillColor: '#5a3e28',
+        fillOpacity: 0.6,
+        weight: 1,
+      }).addTo(map)
+        .bindPopup('<strong><a href="' + p.url + '">' + p.name + '</a></strong><br>' + peopleHtml);
+    });
+    </script>
+  
+  <script>
+  var viewAs = document.querySelector('.view-as');
+  if (viewAs) {
+    var currentId = viewAs.dataset.current;
+    var path = window.location.pathname;
+    var prefix = '/' + currentId + '/';
+    var pagePath = path.startsWith(prefix) ? path.slice(prefix.length) : '';
+    viewAs.querySelectorAll('a[href]').forEach(function(a) {
+      a.href = a.getAttribute('href') + pagePath;
+    });
+  }
+
+  var tabs = document.querySelector('.person-tabs');
+  if (tabs) {
+    var activeTab = tabs.querySelector('span.active');
+    if (activeTab) {
+      var btn = document.createElement('button');
+      btn.className = 'tabs-toggle';
+      btn.textContent = '▾';
+      btn.setAttribute('aria-label', tt('Toggle tabs'));
+      activeTab.after(btn);
+      btn.addEventListener('click', function() {
+        var open = tabs.classList.toggle('open');
+        btn.textContent = open ? '▴' : '▾';
+      });
+    }
+  }
+
+  var eventsTable = document.querySelector('.events table');
+  if (eventsTable) {
+    var headRow = eventsTable.querySelector('thead tr');
+    var emptyTh = document.createElement('th');
+    emptyTh.className = 'expand-td';
+    headRow.appendChild(emptyTh);
+
+    Array.from(eventsTable.querySelectorAll('tbody tr')).forEach(function(row) {
+      var cell4 = row.cells[3];
+      var cell5 = row.cells[4];
+
+      var expandTd = document.createElement('td');
+      expandTd.className = 'expand-td';
+      row.appendChild(expandTd);
+
+      var parts = [];
+      if (cell4 && cell4.textContent.trim()) parts.push(cell4.innerHTML.trim());
+      if (cell5 && cell5.textContent.trim()) parts.push(cell5.innerHTML.trim());
+      if (!parts.length) return;
+
+      var xbtn = document.createElement('button');
+      xbtn.className = 'row-expand-btn';
+      xbtn.textContent = '▾';
+      expandTd.appendChild(xbtn);
+
+      var detailRow = document.createElement('tr');
+      detailRow.className = 'row-detail';
+      var detailTd = document.createElement('td');
+      detailTd.colSpan = row.cells.length;
+      detailTd.innerHTML = parts.join(' &middot; ');
+      detailRow.appendChild(detailTd);
+      row.after(detailRow);
+
+      xbtn.addEventListener('click', function() {
+        var open = detailRow.classList.toggle('open');
+        xbtn.textContent = open ? '▴' : '▾';
+        detailRow.style.display = open ? '' : 'none';
+      });
+    });
+  }
+  </script>
+</body>
+</html>
+

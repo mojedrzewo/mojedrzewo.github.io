@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <script>
+  var GG_I18N = {"Hide parents": "Ukryj rodzic\u00f3w", "Show parents": "Poka\u017c rodzic\u00f3w", "Hide children": "Ukryj dzieci", "Show": "Poka\u017c", "child": "dziecko", "children": "dzieci", "Centre the tree on": "Wy\u015brodkuj drzewo na", "Toggle tabs": "Prze\u0142\u0105cz karty", "Married name": "Nazwisko po \u015blubie", "Birth name": "Nazwisko rodowe", "Married": "Ma\u0142\u017ce\u0144stwo", "Partners": "Partnerzy", "Ancestors": "Przodkowie", "Descendants": "Potomkowie", "Living": "\u017byj\u0105cy", "Has image": "Ma zdj\u0119cie", "No image": "Brak zdj\u0119cia", "of": "z"};
+  var GG_PLURAL = {forms: {"cemetery": ["cmentarz", "cmentarze", "cmentarzy"]}, index: function (n) { return n === 1 ? 0 : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) ? 1 : 2; }};
+  function tt(s) { return GG_I18N[s] || s; }
+  function ttn(singular, plural, n) { var f = GG_PLURAL.forms[singular] || [singular, plural, plural]; return f[GG_PLURAL.index(n)]; }
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Drzewo rodziny Władysława Frątczak</title>
+  <link rel="stylesheet" href="/style.css">
+  
+  <link rel="stylesheet" media="print" href="/print.css">
+  
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  
+</head>
+<body>
+  <header>
+    <nav>
+      <button class="nav-toggle" aria-label="Przełącz menu" aria-expanded="false" onclick="var l=document.getElementById('nav-links');var o=l.classList.toggle('open');this.setAttribute('aria-expanded',o)">&#9776;</button>
+      <div id="nav-links" class="nav-links">
+        <a class="secondary" href="/index.html">Start</a>
+        <a class="secondary" href="/I0061/index.html">Statystyka drzewa</a>
+        <a class="secondary" href="/I0061/people/I0061/">Ja</a>
+        <a class="secondary" href="/I0061/explore/">Drzewo</a>
+        <a class="secondary" href="/I0061/people/">Osoby</a>
+        <a class="secondary" href="/I0061/places/">Miejsca</a>
+        <a class="secondary" href="/I0061/events/">Zdarzenia</a>
+        <a class="secondary" href="/I0061/census/">Spis</a>
+        <a class="secondary" href="/I0061/cemeteries/">Cmentarze</a>
+        <a class="secondary" href="/I0061/birthdays/">Urodziny</a>
+        <a class="secondary" href="/I0061/surnames/">Nazwiska</a>
+        <details class="secondary view-as" data-current="I0061">
+          <summary>Przeglądasz jako Władysława &mdash; zmień</summary>
+          <ul>
+            <li>
+              <a href="/I0004/">Living I0004</a>
+            </li>
+            <li>
+              <a href="/I0265/">Józef Wojciechowski</a>
+            </li>
+            <li>
+              <a href="/I0062/">Zdzisław Frątczak</a>
+            </li>
+            <li>
+              <a href="/I0038/">Jadwiga Wieśko</a>
+            </li>
+          </ul>
+        </details>
+        
+      </div>
+    </nav>
+  </header>
+  <main>
+    
+    <h1>Drzewo rodziny Władysława Frątczak</h1>
+
+    <div class="summary-stats">
+      <div class="stat">
+        <span class="stat-value">761</span>
+        <span class="stat-label">osoby</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">38</span>
+        <span class="stat-label">przodkowie</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">34</span>
+        <span class="stat-label">potomkowie</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">637</span>
+        <span class="stat-label">zdarzenia</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">87</span>
+        <span class="stat-label">miejsca</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">1718–2025</span>
+        <span class="stat-label">rekordy</span>
+      </div>
+    </div>
+
+    <div class="summary-grid">
+      <section>
+        <h2>Najpopularniejsze nazwiska</h2>
+        <table class="summary-table">
+          <tr>
+            <td>
+              <a href="surnames/Jakubcewicz/">Jakubcewicz</a>
+              
+            </td>
+            <td class="year">17</td>
+          </tr>
+          <tr>
+            <td>
+              <a href="surnames/Wieśko/">Wieśko</a>
+              
+            </td>
+            <td class="year">17</td>
+          </tr>
+          <tr>
+            <td>
+              <a href="surnames/Błoch/">Błoch</a>
+              
+            </td>
+            <td class="year">16</td>
+          </tr>
+          <tr>
+            <td>
+              <a href="surnames/Pikuła/">Pikuła</a>
+              
+            </td>
+            <td class="year">16</td>
+          </tr>
+          <tr>
+            <td>
+              <a href="surnames/Krysztofik/">Krysztofik</a>
+              
+            </td>
+            <td class="year">12</td>
+          </tr>
+          <tr>
+            <td>
+              <a href="surnames/Malinowski/">Malinowski</a>
+              
+            </td>
+            <td class="year">11</td>
+          </tr>
+          <tr>
+            <td>
+              <a href="surnames/Frątczak/">Frątczak</a>
+              
+            </td>
+            <td class="year">11</td>
+          </tr>
+          <tr>
+            <td>
+              <a href="surnames/Puchalski/">Puchalski</a>
+              
+            </td>
+            <td class="year">11</td>
+          </tr>
+          <tr>
+            <td>
+              <a href="surnames/Jurek/">Jurek</a>
+              
+            </td>
+            <td class="year">10</td>
+          </tr>
+          <tr>
+            <td>
+              <a href="surnames/Malinowska/">Malinowska</a>
+              
+            </td>
+            <td class="year">9</td>
+          </tr>
+        </table>
+      </section>
+
+      <section>
+        <h2>Najpopularniejsze imiona męskie</h2>
+        <table class="summary-table">
+          <tr>
+            <td class="male">Living</td>
+            <td class="year">274</td>
+          </tr>
+          <tr>
+            <td class="male">Jan</td>
+            <td class="year">34</td>
+          </tr>
+          <tr>
+            <td class="male">Józef</td>
+            <td class="year">21</td>
+          </tr>
+          <tr>
+            <td class="male">Franciszek</td>
+            <td class="year">14</td>
+          </tr>
+          <tr>
+            <td class="male">Tomasz</td>
+            <td class="year">12</td>
+          </tr>
+          <tr>
+            <td class="male">Wojciech</td>
+            <td class="year">11</td>
+          </tr>
+          <tr>
+            <td class="male">Antonii</td>
+            <td class="year">10</td>
+          </tr>
+          <tr>
+            <td class="male">Stanisław</td>
+            <td class="year">10</td>
+          </tr>
+          <tr>
+            <td class="male">Ignacy</td>
+            <td class="year">9</td>
+          </tr>
+          <tr>
+            <td class="male">Kazimierz</td>
+            <td class="year">7</td>
+          </tr>
+        </table>
+      </section>
+
+      <section>
+        <h2>Najpopularniejsze imiona żeńskie</h2>
+        <table class="summary-table">
+          <tr>
+            <td class="female">Marianna</td>
+            <td class="year">54</td>
+          </tr>
+          <tr>
+            <td class="female">Katarzyna</td>
+            <td class="year">22</td>
+          </tr>
+          <tr>
+            <td class="female">Anna</td>
+            <td class="year">11</td>
+          </tr>
+          <tr>
+            <td class="female">Rozalia</td>
+            <td class="year">9</td>
+          </tr>
+          <tr>
+            <td class="female">Józefa</td>
+            <td class="year">8</td>
+          </tr>
+          <tr>
+            <td class="female">Franciszka</td>
+            <td class="year">8</td>
+          </tr>
+          <tr>
+            <td class="female">Agnieszka</td>
+            <td class="year">8</td>
+          </tr>
+          <tr>
+            <td class="female">Jadwiga</td>
+            <td class="year">7</td>
+          </tr>
+          <tr>
+            <td class="female">Maria</td>
+            <td class="year">6</td>
+          </tr>
+          <tr>
+            <td class="female">Stefania</td>
+            <td class="year">6</td>
+          </tr>
+        </table>
+      </section>
+
+      <section class="full-width">
+        <h2>Przodkowie</h2>
+        <table class="summary-table">
+          
+          
+          
+          <tr>
+            <td>
+              <span>Rodzice</span>
+            </td>
+            <td class="year">
+              2 / 2
+            </td>
+            <td class="pct-col">
+              <span class="pct-text">100%</span>
+              <div class="pct-bar">
+                <div class="pct-bar-fill pct-high" style="width:100.0%"></div>
+              </div>
+            </td>
+          </tr>
+          
+          <tr>
+            <td>
+              <span>Dziadkowie</span>
+            </td>
+            <td class="year">
+              4 / 4
+            </td>
+            <td class="pct-col">
+              <span class="pct-text">100%</span>
+              <div class="pct-bar">
+                <div class="pct-bar-fill pct-high" style="width:100.0%"></div>
+              </div>
+            </td>
+          </tr>
+          
+          <tr>
+            <td>
+              <span>Pradziadkowie</span>
+            </td>
+            <td class="year">
+              6 / 8
+            </td>
+            <td class="pct-col">
+              <span class="pct-text">75%</span>
+              <div class="pct-bar">
+                <div class="pct-bar-fill pct-high" style="width:75.0%"></div>
+              </div>
+            </td>
+          </tr>
+          
+          <tr>
+            <td>
+              <span>Prapradziadkowie</span>
+            </td>
+            <td class="year">
+              12 / 16
+            </td>
+            <td class="pct-col">
+              <span class="pct-text">75%</span>
+              <div class="pct-bar">
+                <div class="pct-bar-fill pct-high" style="width:75.0%"></div>
+              </div>
+            </td>
+          </tr>
+          
+          <tr>
+            <td>
+              <span>Praprapradziadkowie</span>
+            </td>
+            <td class="year">
+              12 / 32
+            </td>
+            <td class="pct-col">
+              <span class="pct-text">37%</span>
+              <div class="pct-bar">
+                <div class="pct-bar-fill pct-low" style="width:37.5%"></div>
+              </div>
+            </td>
+          </tr>
+          
+          <tr>
+            <td>
+              <span>Prapraprapradziadkowie</span>
+            </td>
+            <td class="year">
+              2 / 64
+            </td>
+            <td class="pct-col">
+              <span class="pct-text">3%</span>
+              <div class="pct-bar">
+                <div class="pct-bar-fill pct-low" style="width:3.1%"></div>
+              </div>
+            </td>
+          </tr>
+          
+        </table>
+      </section>
+
+      <section class="full-width">
+        <h2>Potomkowie</h2>
+        <table class="summary-table">
+          <tr>
+            <td>
+              <span>Dzieci</span>
+            </td>
+            <td class="year">5</td>
+          </tr>
+          <tr>
+            <td>
+              <span>Wnuki</span>
+            </td>
+            <td class="year">11</td>
+          </tr>
+          <tr>
+            <td>
+              <span>Prawnuki</span>
+            </td>
+            <td class="year">18</td>
+          </tr>
+        </table>
+      </section>
+
+      <section class="full-width">
+        <h2>Wykresy PDF</h2>
+        <ul class="pdf-links">
+          <li>
+            <a href="ancestors.pdf">Drzewo przodków</a>
+          </li>
+          <li>
+            <a href="descendants.pdf">Drzewo potomków</a>
+          </li>
+          <li>
+            <a href="hourglass.pdf">Drzewo klepsydrowe</a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="full-width">
+        <h2>Mapa</h2>
+        <div class="event-filters">
+          <button class="filter-btn active" id="map-ancestors">Przodkowie</button>
+          <button class="filter-btn active" id="map-descendants">Potomkowie</button>
+          <button class="filter-btn" id="map-births">Urodzenia</button>
+        </div>
+        <div id="index-map"></div>
+      </section>
+    </div>
+  
+  </main>
+  <footer>
+    <p><a href="https://www.gramps-project.org">Gramps</a> strona drzewa genealogicznego wygenerowana przez <a href="https://github.com/bennuttall/greatgramps">greatgramps</a></p>
+  </footer>
+  
+    <script
+            src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+    var points = [{"lat": 51.5870133, "lon": 19.7903958, "name": "Wykno", "url": "/I0061/places/P0082/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Ignacy B\u0142och", "url": "/I0061/people/I0204/", "types": ["Birth", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Marianna Rechet", "url": "/I0061/people/I0205/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Szczepan Stefan B\u0142achowicz", "url": "/I0061/people/I0771/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Katarzyna Dulas", "url": "/I0061/people/I0772/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zef B\u0142och", "url": "/I0061/people/I0769/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Marcin B\u0142och", "url": "/I0061/people/I0120/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}, {"name": "Maryanna Kope\u0107", "url": "/I0061/people/I0770/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.628, "lon": 19.78394, "name": "\u0141azn\u00f3w", "url": "/I0061/places/P0021/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "J\u00f3zef Malinowski", "url": "/I0061/people/I0206/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}, {"name": "Szymon Malinowski", "url": "/I0061/people/I0218/", "types": ["Birth", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zefa Brudek", "url": "/I0061/people/I0219/", "types": ["Birth", "Narodziny dziecka", "Death"], "is_ancestor": true, "is_descendant": false}, {"name": "Kacper Brudek", "url": "/I0061/people/I0232/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Jadwiga Cuper", "url": "/I0061/people/I0233/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Leon Malinowski", "url": "/I0061/people/I0749/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Rozalia Mielczarek", "url": "/I0061/people/I0750/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.6975464, "lon": 19.7907985, "name": "Nowe Chrusty", "url": "/I0061/places/P0020/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "J\u00f3zef Malinowski", "url": "/I0061/people/I0206/", "types": ["Narodziny dziecka", "Death"], "is_ancestor": true, "is_descendant": false}, {"name": "Antonina Marianna Jakubowska", "url": "/I0061/people/I0207/", "types": ["Narodziny dziecka", "Death"], "is_ancestor": true, "is_descendant": false}, {"name": "Franciszka B\u0142och", "url": "/I0061/people/I0121/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.7141211, "lon": 19.8137907, "name": "B\u0119dzelin", "url": "/I0061/places/P0056/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "J\u00f3zef Malinowski", "url": "/I0061/people/I0206/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Antonina Marianna Jakubowska", "url": "/I0061/people/I0207/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 52.2319581, "lon": 21.0067249, "name": "Warszawa", "url": "/I0061/places/P0053/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Antonina Marianna Jakubowska", "url": "/I0061/people/I0207/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}, {"name": "Jan Jakub Jakubowski", "url": "/I0061/people/I0714/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Weronika J\u00f3zefa Wlaz\u0142o", "url": "/I0061/people/I0715/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.6495023, "lon": 17.8167085, "name": "Ostr\u00f3w Wielkopolski", "url": "/I0061/places/P0072/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Weronika J\u00f3zefa Wlaz\u0142o", "url": "/I0061/people/I0715/", "types": ["Birth"], "is_ancestor": true, "is_descendant": false}, {"name": "\u0141ukasz Wylaz\u0142o", "url": "/I0061/people/I0716/", "types": ["Marriage", "Narodziny dziecka", "Death"], "is_ancestor": true, "is_descendant": false}, {"name": "El\u017cbieta Pieczy\u0144ska", "url": "/I0061/people/I0717/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 51.582885, "lon": 19.7358832, "name": "Ka\u0142", "url": "/I0061/places/P0083/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Urban Kope\u0107", "url": "/I0061/people/I0773/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Agnieszka Rzanka", "url": "/I0061/people/I0774/", "types": ["Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "J\u00f3zef B\u0142och", "url": "/I0061/people/I0769/", "types": ["Marriage"], "is_ancestor": true, "is_descendant": false}, {"name": "Maryanna Kope\u0107", "url": "/I0061/people/I0770/", "types": ["Birth", "Marriage"], "is_ancestor": true, "is_descendant": false}]}, {"lat": 50.9014631, "lon": 15.73280811, "name": "Jelenia G\u00f3ra", "url": "/I0061/places/P0016/", "has_ancestor": true, "has_descendant": true, "people": [{"name": "Living I0001", "url": "/I0061/people/I0001/", "types": ["Birth", "Marriage"], "is_ancestor": false, "is_descendant": true}, {"name": "Living I0166", "url": "/I0061/people/I0166/", "types": ["Narodziny dziecka"], "is_ancestor": false, "is_descendant": true}, {"name": "Agata Pietraszek", "url": "/I0061/people/I0167/", "types": ["Narodziny dziecka"], "is_ancestor": false, "is_descendant": true}, {"name": "Living I0024", "url": "/I0061/people/I0024/", "types": ["Birth"], "is_ancestor": false, "is_descendant": true}, {"name": "Living I0025", "url": "/I0061/people/I0025/", "types": ["Birth", "Narodziny dziecka"], "is_ancestor": false, "is_descendant": true}, {"name": "Living I0028", "url": "/I0061/people/I0028/", "types": ["Birth", "Marriage", "Narodziny dziecka"], "is_ancestor": false, "is_descendant": true}, {"name": "Living I0030", "url": "/I0061/people/I0030/", "types": ["Birth"], "is_ancestor": false, "is_descendant": true}, {"name": "Living I0031", "url": "/I0061/people/I0031/", "types": ["Birth"], "is_ancestor": false, "is_descendant": true}, {"name": "W\u0142adys\u0142awa Fr\u0105tczak", "url": "/I0061/people/I0061/", "types": ["Narodziny dziecka", "Death"], "is_ancestor": true, "is_descendant": false}, {"name": "Living I0172", "url": "/I0061/people/I0172/", "types": ["Birth"], "is_ancestor": false, "is_descendant": true}, {"name": "Living I0174", "url": "/I0061/people/I0174/", "types": ["Birth"], "is_ancestor": false, "is_descendant": true}]}, {"lat": 51.1089776, "lon": 17.0326689, "name": "Wroc\u0142aw", "url": "/I0061/places/P0024/", "has_ancestor": false, "has_descendant": true, "people": [{"name": "Living I0001", "url": "/I0061/people/I0001/", "types": ["Narodziny dziecka"], "is_ancestor": false, "is_descendant": true}, {"name": "Living I0004", "url": "/I0061/people/I0004/", "types": ["Birth"], "is_ancestor": false, "is_descendant": true}, {"name": "Living I0002", "url": "/I0061/people/I0002/", "types": ["Birth"], "is_ancestor": false, "is_descendant": true}, {"name": "Living I0003", "url": "/I0061/people/I0003/", "types": ["Birth"], "is_ancestor": false, "is_descendant": true}]}, {"lat": 51.7687323, "lon": 19.4569911, "name": "\u0141\u00f3d\u017a", "url": "/I0061/places/P0043/", "has_ancestor": true, "has_descendant": false, "people": [{"name": "Marcin B\u0142och", "url": "/I0061/people/I0120/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "Franciszka B\u0142och", "url": "/I0061/people/I0121/", "types": ["Marriage", "Narodziny dziecka"], "is_ancestor": true, "is_descendant": false}, {"name": "W\u0142adys\u0142awa Fr\u0105tczak", "url": "/I0061/people/I0061/", "types": ["Birth", "Marriage"], "is_ancestor": true, "is_descendant": false}]}];
+    var map = L.map('index-map');
+    var bounds = points.map(function(p) { return [parseFloat(p.lat), parseFloat(p.lon)]; });
+    map.fitBounds(bounds, {padding: [20, 20], maxZoom: 8});
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+    }).addTo(map);
+    var markers = points.map(function(p) {
+      var marker = L.circleMarker([parseFloat(p.lat), parseFloat(p.lon)], {
+        radius: Math.max(4, Math.min(14, 3 + p.people.length * 2)),
+        color: '#5a3e28',
+        fillColor: '#5a3e28',
+        fillOpacity: 0.6,
+        weight: 1,
+      }).bindPopup(function() {
+        var showAnc = ancBtn.classList.contains('active');
+        var showDesc = descBtn && descBtn.classList.contains('active');
+        var birthsOnly = birthBtn.classList.contains('active');
+        var people = p.people.filter(function(person) {
+          var personMatch = (showAnc && person.is_ancestor) || (showDesc && person.is_descendant);
+          var typeMatch = !birthsOnly || person.types.indexOf('Birth') !== -1;
+          return personMatch && typeMatch;
+        });
+        var peopleHtml = people.map(function(person) {
+          var types = birthsOnly ? ['Birth'] : person.types;
+          return '<a href="' + person.url + '">' + person.name + '</a>: ' + types.map(tt).join(', ');
+        }).join('<br>');
+        return '<strong><a href="' + p.url + '">' + p.name + '</a></strong><br>' + peopleHtml;
+      });
+      marker._data = p;
+      return marker;
+    });
+    var markerLayer = L.layerGroup(markers).addTo(map);
+    var ancBtn = document.getElementById('map-ancestors');
+    var descBtn = document.getElementById('map-descendants');
+    var birthBtn = document.getElementById('map-births');
+    function applyFilter() {
+      var showAnc = ancBtn.classList.contains('active');
+      var showDesc = descBtn && descBtn.classList.contains('active');
+      var birthsOnly = birthBtn.classList.contains('active');
+      markers.forEach(function(marker) {
+        var d = marker._data;
+        var hasMatch = d.people.some(function(person) {
+          var personMatch = (showAnc && person.is_ancestor) || (showDesc && person.is_descendant);
+          var typeMatch = !birthsOnly || person.types.indexOf('Birth') !== -1;
+          return personMatch && typeMatch;
+        });
+        if (hasMatch) {
+          markerLayer.addLayer(marker);
+        } else {
+          markerLayer.removeLayer(marker);
+        }
+      });
+    }
+    ancBtn.addEventListener('click', function() { ancBtn.classList.toggle('active'); applyFilter(); });
+    if (descBtn) descBtn.addEventListener('click', function() { descBtn.classList.toggle('active'); applyFilter(); });
+    birthBtn.addEventListener('click', function() { birthBtn.classList.toggle('active'); applyFilter(); });
+    </script>
+  
+  <script>
+  var viewAs = document.querySelector('.view-as');
+  if (viewAs) {
+    var currentId = viewAs.dataset.current;
+    var path = window.location.pathname;
+    var prefix = '/' + currentId + '/';
+    var pagePath = path.startsWith(prefix) ? path.slice(prefix.length) : '';
+    viewAs.querySelectorAll('a[href]').forEach(function(a) {
+      a.href = a.getAttribute('href') + pagePath;
+    });
+  }
+
+  var tabs = document.querySelector('.person-tabs');
+  if (tabs) {
+    var activeTab = tabs.querySelector('span.active');
+    if (activeTab) {
+      var btn = document.createElement('button');
+      btn.className = 'tabs-toggle';
+      btn.textContent = '▾';
+      btn.setAttribute('aria-label', tt('Toggle tabs'));
+      activeTab.after(btn);
+      btn.addEventListener('click', function() {
+        var open = tabs.classList.toggle('open');
+        btn.textContent = open ? '▴' : '▾';
+      });
+    }
+  }
+
+  var eventsTable = document.querySelector('.events table');
+  if (eventsTable) {
+    var headRow = eventsTable.querySelector('thead tr');
+    var emptyTh = document.createElement('th');
+    emptyTh.className = 'expand-td';
+    headRow.appendChild(emptyTh);
+
+    Array.from(eventsTable.querySelectorAll('tbody tr')).forEach(function(row) {
+      var cell4 = row.cells[3];
+      var cell5 = row.cells[4];
+
+      var expandTd = document.createElement('td');
+      expandTd.className = 'expand-td';
+      row.appendChild(expandTd);
+
+      var parts = [];
+      if (cell4 && cell4.textContent.trim()) parts.push(cell4.innerHTML.trim());
+      if (cell5 && cell5.textContent.trim()) parts.push(cell5.innerHTML.trim());
+      if (!parts.length) return;
+
+      var xbtn = document.createElement('button');
+      xbtn.className = 'row-expand-btn';
+      xbtn.textContent = '▾';
+      expandTd.appendChild(xbtn);
+
+      var detailRow = document.createElement('tr');
+      detailRow.className = 'row-detail';
+      var detailTd = document.createElement('td');
+      detailTd.colSpan = row.cells.length;
+      detailTd.innerHTML = parts.join(' &middot; ');
+      detailRow.appendChild(detailTd);
+      row.after(detailRow);
+
+      xbtn.addEventListener('click', function() {
+        var open = detailRow.classList.toggle('open');
+        xbtn.textContent = open ? '▴' : '▾';
+        detailRow.style.display = open ? '' : 'none';
+      });
+    });
+  }
+  </script>
+</body>
+</html>
+

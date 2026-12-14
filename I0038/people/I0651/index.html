@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <script>
+  var GG_I18N = {"Hide parents": "Ukryj rodzic\u00f3w", "Show parents": "Poka\u017c rodzic\u00f3w", "Hide children": "Ukryj dzieci", "Show": "Poka\u017c", "child": "dziecko", "children": "dzieci", "Centre the tree on": "Wy\u015brodkuj drzewo na", "Toggle tabs": "Prze\u0142\u0105cz karty", "Married name": "Nazwisko po \u015blubie", "Birth name": "Nazwisko rodowe", "Married": "Ma\u0142\u017ce\u0144stwo", "Partners": "Partnerzy", "Ancestors": "Przodkowie", "Descendants": "Potomkowie", "Living": "\u017byj\u0105cy", "Has image": "Ma zdj\u0119cie", "No image": "Brak zdj\u0119cia", "of": "z"};
+  var GG_PLURAL = {forms: {"cemetery": ["cmentarz", "cmentarze", "cmentarzy"]}, index: function (n) { return n === 1 ? 0 : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) ? 1 : 2; }};
+  function tt(s) { return GG_I18N[s] || s; }
+  function ttn(singular, plural, n) { var f = GG_PLURAL.forms[singular] || [singular, plural, plural]; return f[GG_PLURAL.index(n)]; }
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Michał Curyło — Wybierz przodka</title>
+  <link rel="stylesheet" href="/style.css">
+  
+  <link rel="stylesheet" media="print" href="/print.css">
+  
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  
+</head>
+<body>
+  <header>
+    <nav>
+      <button class="nav-toggle" aria-label="Przełącz menu" aria-expanded="false" onclick="var l=document.getElementById('nav-links');var o=l.classList.toggle('open');this.setAttribute('aria-expanded',o)">&#9776;</button>
+      <div id="nav-links" class="nav-links">
+        <a class="secondary" href="/index.html">Start</a>
+        <a class="secondary" href="/I0038/index.html">Statystyka drzewa</a>
+        <a class="secondary" href="/I0038/people/I0038/">Ja</a>
+        <a class="secondary" href="/I0038/explore/">Drzewo</a>
+        <a class="secondary" href="/I0038/people/">Osoby</a>
+        <a class="secondary" href="/I0038/places/">Miejsca</a>
+        <a class="secondary" href="/I0038/events/">Zdarzenia</a>
+        <a class="secondary" href="/I0038/census/">Spis</a>
+        <a class="secondary" href="/I0038/cemeteries/">Cmentarze</a>
+        <a class="secondary" href="/I0038/birthdays/">Urodziny</a>
+        <a class="secondary" href="/I0038/surnames/">Nazwiska</a>
+        <details class="secondary view-as" data-current="I0038">
+          <summary>Przeglądasz jako Jadwiga &mdash; zmień</summary>
+          <ul>
+            <li>
+              <a href="/I0004/">Living I0004</a>
+            </li>
+            <li>
+              <a href="/I0265/">Józef Wojciechowski</a>
+            </li>
+            <li>
+              <a href="/I0062/">Zdzisław Frątczak</a>
+            </li>
+            <li>
+              <a href="/I0061/">Władysława Frątczak</a>
+            </li>
+          </ul>
+        </details>
+        
+      </div>
+    </nav>
+  </header>
+  <main>
+    
+    <article class="person-detail">
+      <div class="person-header">
+  <div class="person-header-info">
+    <h1>
+      
+      
+        <span>Michał </span><a href="/I0038/surnames/Curyło/">Curyło</a>
+      
+      
+      
+      
+    </h1>
+    
+    <table class="person-meta-table">
+      <tr>
+        <td>
+          
+          
+          
+          
+          <span class="ancestor-badge unrelated">niespokrewniony</span>
+        </td>
+        
+        
+        <td></td>
+      </tr>
+      
+      
+      
+    </table>
+  </div>
+  <div class="person-header-photo">
+    
+  </div>
+</div>
+      <nav class="person-tabs">
+        <span class="active">Profil</span>
+        <a href="/I0038/people/I0651/ancestors/">Przodkowie <span class="tab-count">(0)</span></a>
+        <a href="/I0038/people/I0651/descendants/">Potomkowie <span class="tab-count">(65)</span></a>
+        
+        
+        <a href="/I0038/explore/#focus=I0651" class="tab-explore">Drzewo</a>
+      </nav>
+
+      <div class="profile-overview">
+        <div>
+          
+
+          
+
+          <section class="spouses">
+            <h3>Pokrewieństwa</h3>
+            <ul>
+              
+                <li>
+                  <a href="/I0038/people/I0652/" class="female">Marianna Ryba</a>
+                  
+                  
+                  
+                  
+                  
+                </li>
+              
+            </ul>
+          </section>
+
+          <section class="children">
+            <h3>Dzieci (1)</h3>
+            <ul>
+              <li>
+                <a href="/I0038/people/I0648/" class="female">Marianna Curyło</a>
+                <span class="years">(1841–)</span>
+                
+                
+                
+              </li>
+            </ul>
+          </section>
+        </div>
+
+        <div>
+          
+
+          
+        </div>
+      </div>
+
+      
+
+      <section class="events">
+        <h2>Zdarzenia życiowe</h2>
+        
+          
+        
+        <table>
+          <thead>
+            <tr><th>Data</th><th>Wiek</th><th>Zdarzenie</th><th>Szczegóły</th><th>Lokalizacja</th></tr>
+          </thead>
+          <tbody>
+            <tr data-type="Narodziny dziecka">
+              
+                <td>1841</td>
+                <td class="event-age">
+                  
+                </td>
+                <td>
+                  <a href="/I0038/events/E0622/">Narodziny dziecka</a>
+                  
+                  
+                  
+                </td>
+                <td>
+                  
+                  
+                    <a
+                       href="/I0038/people/I0648/" class="female">Marianna Curyło</a>
+                    
+                  
+                </td>
+                <td>
+                  
+                  <span></span>
+                </td>
+              
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      
+
+      
+
+      <section class="descendants">
+        <h2>Potomkowie (65)</h2>
+        <div class="tree">
+          <div class="generation">
+            <h3>
+              <span>Dzieci</span>
+              <span class="years">(1)</span>
+            </h3>
+            <ul>
+              <li>
+                <a href="/I0038/people/I0648/" class="female">Marianna Curyło</a>
+                <span class="years">
+                  (1841–)
+                </span>
+                
+                
+                
+              </li>
+            </ul>
+          </div>
+          <div class="generation">
+            <h3>
+              <span>Wnuki</span>
+              <span class="years">(1)</span>
+            </h3>
+            <ul>
+              <li>
+                <a href="/I0038/people/I0502/" class="female">Zofia Kasprzyk</a>
+                <span class="years">
+                  (1880–)
+                </span>
+                
+                
+                
+              </li>
+            </ul>
+          </div>
+          <div class="generation">
+            <h3>
+              <span>Prawnuki</span>
+              <span class="years">(4)</span>
+            </h3>
+            <ul>
+              <li>
+                <a href="/I0038/people/I0503/" class="female">Józefa Jurek</a>
+                <span class="years">
+                  (1898–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0504/" class="male">Jan Jurek</a>
+                <span class="years">
+                  (1901–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0051/" class="female">Stefania Jurek</a>
+                <span class="years">
+                  (1904–1983)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0505/" class="male">Franciszek Jurek</a>
+                <span class="years">
+                  (1906–)
+                </span>
+                
+                
+                
+              </li>
+            </ul>
+          </div>
+          <div class="generation">
+            <h3>
+              <span>Praprawnuki</span>
+              <span class="years">(7)</span>
+            </h3>
+            <ul>
+              <li>
+                <a href="/I0038/people/I0045/" class="female">Stanisława Podolska</a>
+                <span class="years">
+                  (1929–2017)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0015/" class="female">Maria Puchalska</a>
+                <span class="years">
+                  (1931–2009)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0047/" class="female">Living I0047</a>
+                <span class="years">
+                  (1935–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0048/" class="male">Marian Wojciechowski</a>
+                <span class="years">
+                  (1937–2016)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0050/" class="male">Living I0050</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0049/" class="female">Living I0049</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0046/" class="female">Living I0046</a>
+                
+                
+                
+                
+              </li>
+            </ul>
+          </div>
+          <div class="generation">
+            <h3>
+              <span>Prapraprawnuki</span>
+              <span class="years">(21)</span>
+            </h3>
+            <ul>
+              <li>
+                <a href="/I0038/people/I0278/" class="female">Living I0278</a>
+                <span class="years">
+                  (1954–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0016/" class="male">Roman Puchalski</a>
+                <span class="years">
+                  (1956–1956)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0010/" class="male">Living I0010</a>
+                <span class="years">
+                  (1957–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0018/" class="female">Living I0018</a>
+                <span class="years">
+                  (1959–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0280/" class="male">Living I0280</a>
+                <span class="years">
+                  (1960–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0560/" class="female">Living I0560</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0547/" class="female">Living I0547</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0548/" class="female">Living I0548</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0549/" class="male">Living I0549</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0562/" class="female">Living I0562</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0563/" class="male">Living I0563</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0564/" class="female">Living I0564</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0565/" class="female">Living I0565</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0566/" class="male">Living I0566</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0583/" class="male">Living I0583</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0585/" class="female">Living I0585</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0554/" class="male">Living I0554</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0555/" class="female">Living I0555</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0556/" class="female">Living I0556</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0558/" class="male">Living I0558</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0022/" class="male">Living I0022</a>
+                
+                
+                
+                
+              </li>
+            </ul>
+          </div>
+          <div class="generation">
+            <h3>
+              <span>Praprapraprawnuki</span>
+              <span class="years">(19)</span>
+            </h3>
+            <ul>
+              <li>
+                <a href="/I0038/people/I0006/" class="male">Living I0006</a>
+                <span class="years">
+                  (1981–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0284/" class="female">Maria Wiktoria Podolska</a>
+                <span class="years">
+                  (1982–2023)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0478/" class="male">Damian Domino</a>
+                <span class="years">
+                  (1983–1983)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0285/" class="male">Living I0285</a>
+                <span class="years">
+                  (1985–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0020/" class="female">Living I0020</a>
+                <span class="years">
+                  (1985–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0000/" class="male">Living I0000</a>
+                <span class="years">
+                  (1986–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0286/" class="male">Łukasz Podolski</a>
+                <span class="years">
+                  (1988–2019)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0005/" class="male">Living I0005</a>
+                <span class="years">
+                  (1988–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0019/" class="female">Living I0019</a>
+                <span class="years">
+                  (1993–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0551/" class="female">Living I0551</a>
+                <span class="years">
+                  (2000–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0553/" class="male">Living I0553</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0581/">Living I0581</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0580/">Living I0580</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0609/" class="male">Living I0609</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0283/" class="female">Living I0283</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0282/" class="female">Living I0282</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0545/" class="male">Living I0545</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0544/" class="male">Living I0544</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0189/" class="female">Living I0189</a>
+                
+                
+                
+                
+              </li>
+            </ul>
+          </div>
+          <div class="generation">
+            <h3>
+              <span>Prapraprapraprawnuki</span>
+              <span class="years">(12)</span>
+            </h3>
+            <ul>
+              <li>
+                <a href="/I0038/people/I0002/" class="male">Living I0002</a>
+                <span class="years">
+                  (2013–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0003/" class="male">Living I0003</a>
+                <span class="years">
+                  (2016–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0004/" class="male">Living I0004</a>
+                <span class="years">
+                  (2020–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0395/" class="female">Living I0395</a>
+                <span class="years">
+                  (2020–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0033/" class="male">Living I0033</a>
+                <span class="years">
+                  (2021–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0012/" class="male">Living I0012</a>
+                <span class="years">
+                  (2023–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0393/" class="male">Living I0393</a>
+                <span class="years">
+                  (2024–)
+                </span>
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0288/" class="female">Living I0288</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0571/" class="male">Living I0571</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0570/" class="male">Living I0570</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0008/" class="male">Living I0008</a>
+                
+                
+                
+                
+              </li>
+              <li>
+                <a href="/I0038/people/I0009/" class="male">Living I0009</a>
+                
+                
+                
+                
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </article>
+  
+  </main>
+  <footer>
+    <p><a href="https://www.gramps-project.org">Gramps</a> strona drzewa genealogicznego wygenerowana przez <a href="https://github.com/bennuttall/greatgramps">greatgramps</a></p>
+  </footer>
+  
+    <script>
+    function filterEvents(btn) {
+      document.querySelectorAll('.event-filters .filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      var filter = btn.dataset.filter;
+      document.querySelectorAll('.events tbody tr').forEach(function(row) {
+        if (row.classList.contains('row-detail')) return;
+        var show = filter === 'all' || row.dataset.type === filter;
+        row.style.display = show ? '' : 'none';
+        var next = row.nextElementSibling;
+        if (next && next.classList.contains('row-detail')) {
+          next.style.display = (show && next.classList.contains('open')) ? '' : 'none';
+        }
+      });
+      if (typeof updateMap === 'function') updateMap(filter);
+    }
+    var eventsSection = document.querySelector('section.events');
+    if (eventsSection) eventsSection.style.minHeight = eventsSection.offsetHeight + 'px';
+    </script>
+    
+    
+  
+  <script>
+  var viewAs = document.querySelector('.view-as');
+  if (viewAs) {
+    var currentId = viewAs.dataset.current;
+    var path = window.location.pathname;
+    var prefix = '/' + currentId + '/';
+    var pagePath = path.startsWith(prefix) ? path.slice(prefix.length) : '';
+    viewAs.querySelectorAll('a[href]').forEach(function(a) {
+      a.href = a.getAttribute('href') + pagePath;
+    });
+  }
+
+  var tabs = document.querySelector('.person-tabs');
+  if (tabs) {
+    var activeTab = tabs.querySelector('span.active');
+    if (activeTab) {
+      var btn = document.createElement('button');
+      btn.className = 'tabs-toggle';
+      btn.textContent = '▾';
+      btn.setAttribute('aria-label', tt('Toggle tabs'));
+      activeTab.after(btn);
+      btn.addEventListener('click', function() {
+        var open = tabs.classList.toggle('open');
+        btn.textContent = open ? '▴' : '▾';
+      });
+    }
+  }
+
+  var eventsTable = document.querySelector('.events table');
+  if (eventsTable) {
+    var headRow = eventsTable.querySelector('thead tr');
+    var emptyTh = document.createElement('th');
+    emptyTh.className = 'expand-td';
+    headRow.appendChild(emptyTh);
+
+    Array.from(eventsTable.querySelectorAll('tbody tr')).forEach(function(row) {
+      var cell4 = row.cells[3];
+      var cell5 = row.cells[4];
+
+      var expandTd = document.createElement('td');
+      expandTd.className = 'expand-td';
+      row.appendChild(expandTd);
+
+      var parts = [];
+      if (cell4 && cell4.textContent.trim()) parts.push(cell4.innerHTML.trim());
+      if (cell5 && cell5.textContent.trim()) parts.push(cell5.innerHTML.trim());
+      if (!parts.length) return;
+
+      var xbtn = document.createElement('button');
+      xbtn.className = 'row-expand-btn';
+      xbtn.textContent = '▾';
+      expandTd.appendChild(xbtn);
+
+      var detailRow = document.createElement('tr');
+      detailRow.className = 'row-detail';
+      var detailTd = document.createElement('td');
+      detailTd.colSpan = row.cells.length;
+      detailTd.innerHTML = parts.join(' &middot; ');
+      detailRow.appendChild(detailTd);
+      row.after(detailRow);
+
+      xbtn.addEventListener('click', function() {
+        var open = detailRow.classList.toggle('open');
+        xbtn.textContent = open ? '▴' : '▾';
+        detailRow.style.display = open ? '' : 'none';
+      });
+    });
+  }
+  </script>
+</body>
+</html>
+

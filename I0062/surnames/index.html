@@ -1,0 +1,2007 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <script>
+  var GG_I18N = {"Hide parents": "Ukryj rodzic\u00f3w", "Show parents": "Poka\u017c rodzic\u00f3w", "Hide children": "Ukryj dzieci", "Show": "Poka\u017c", "child": "dziecko", "children": "dzieci", "Centre the tree on": "Wy\u015brodkuj drzewo na", "Toggle tabs": "Prze\u0142\u0105cz karty", "Married name": "Nazwisko po \u015blubie", "Birth name": "Nazwisko rodowe", "Married": "Ma\u0142\u017ce\u0144stwo", "Partners": "Partnerzy", "Ancestors": "Przodkowie", "Descendants": "Potomkowie", "Living": "\u017byj\u0105cy", "Has image": "Ma zdj\u0119cie", "No image": "Brak zdj\u0119cia", "of": "z"};
+  var GG_PLURAL = {forms: {"cemetery": ["cmentarz", "cmentarze", "cmentarzy"]}, index: function (n) { return n === 1 ? 0 : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) ? 1 : 2; }};
+  function tt(s) { return GG_I18N[s] || s; }
+  function ttn(singular, plural, n) { var f = GG_PLURAL.forms[singular] || [singular, plural, plural]; return f[GG_PLURAL.index(n)]; }
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Nazwiska — Wybierz przodka</title>
+  <link rel="stylesheet" href="/style.css">
+  
+  <link rel="stylesheet" media="print" href="/print.css">
+  
+</head>
+<body>
+  <header>
+    <nav>
+      <button class="nav-toggle" aria-label="Przełącz menu" aria-expanded="false" onclick="var l=document.getElementById('nav-links');var o=l.classList.toggle('open');this.setAttribute('aria-expanded',o)">&#9776;</button>
+      <div id="nav-links" class="nav-links">
+        <a class="secondary" href="/index.html">Start</a>
+        <a class="secondary" href="/I0062/index.html">Statystyka drzewa</a>
+        <a class="secondary" href="/I0062/people/I0062/">Ja</a>
+        <a class="secondary" href="/I0062/explore/">Drzewo</a>
+        <a class="secondary" href="/I0062/people/">Osoby</a>
+        <a class="secondary" href="/I0062/places/">Miejsca</a>
+        <a class="secondary" href="/I0062/events/">Zdarzenia</a>
+        <a class="secondary" href="/I0062/census/">Spis</a>
+        <a class="secondary" href="/I0062/cemeteries/">Cmentarze</a>
+        <a class="secondary" href="/I0062/birthdays/">Urodziny</a>
+        <a class="secondary" href="/I0062/surnames/">Nazwiska</a>
+        <details class="secondary view-as" data-current="I0062">
+          <summary>Przeglądasz jako Zdzisław &mdash; zmień</summary>
+          <ul>
+            <li>
+              <a href="/I0004/">Living I0004</a>
+            </li>
+            <li>
+              <a href="/I0265/">Józef Wojciechowski</a>
+            </li>
+            <li>
+              <a href="/I0061/">Władysława Frątczak</a>
+            </li>
+            <li>
+              <a href="/I0038/">Jadwiga Wieśko</a>
+            </li>
+          </ul>
+        </details>
+        
+      </div>
+    </nav>
+  </header>
+  <main>
+    
+    <h1>Nazwiska</h1>
+    <input type="search" id="search" placeholder="Szukaj nazwisk…" autofocus>
+    <p id="count"></p>
+    <table id="surnames-table">
+      <thead>
+        <tr>
+          <th data-col="0" class="sortable">Nazwisko</th>
+          <th data-col="1" class="sortable sort-desc">Osoby</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="Wieśko/">Wieśko</a></td>
+          <td class="year" data-val="18">18</td>
+        </tr>
+        <tr>
+          <td><a href="Jakubcewicz/">Jakubcewicz</a></td>
+          <td class="year" data-val="17">17</td>
+        </tr>
+        <tr>
+          <td><a href="Błoch/">Błoch</a></td>
+          <td class="year" data-val="16">16</td>
+        </tr>
+        <tr>
+          <td><a href="Pikuła/">Pikuła</a></td>
+          <td class="year" data-val="16">16</td>
+        </tr>
+        <tr>
+          <td><a href="Krysztofik/">Krysztofik</a></td>
+          <td class="year" data-val="13">13</td>
+        </tr>
+        <tr>
+          <td><a href="Puchalski/">Puchalski</a></td>
+          <td class="year" data-val="12">12</td>
+        </tr>
+        <tr>
+          <td><a href="Frątczak/">Frątczak</a></td>
+          <td class="year" data-val="11">11</td>
+        </tr>
+        <tr>
+          <td><a href="Malinowski/">Malinowski</a></td>
+          <td class="year" data-val="11">11</td>
+        </tr>
+        <tr>
+          <td><a href="Jurek/">Jurek</a></td>
+          <td class="year" data-val="10">10</td>
+        </tr>
+        <tr>
+          <td><a href="Malinowska/">Malinowska</a></td>
+          <td class="year" data-val="10">10</td>
+        </tr>
+        <tr>
+          <td><a href="Boniecki/">Boniecki</a></td>
+          <td class="year" data-val="9">9</td>
+        </tr>
+        <tr>
+          <td><a href="Puchalska/">Puchalska</a></td>
+          <td class="year" data-val="9">9</td>
+        </tr>
+        <tr>
+          <td><a href="Stąpór/">Stąpór</a></td>
+          <td class="year" data-val="9">9</td>
+        </tr>
+        <tr>
+          <td><a href="Wojciechowski/">Wojciechowski</a></td>
+          <td class="year" data-val="9">9</td>
+        </tr>
+        <tr>
+          <td><a href="Komasara/">Komasara</a></td>
+          <td class="year" data-val="8">8</td>
+        </tr>
+        <tr>
+          <td><a href="Stwoł/">Stwoł</a></td>
+          <td class="year" data-val="8">8</td>
+        </tr>
+        <tr>
+          <td><a href="Brudek/">Brudek</a></td>
+          <td class="year" data-val="7">7</td>
+        </tr>
+        <tr>
+          <td><a href="Jędrzejewski/">Jędrzejewski</a></td>
+          <td class="year" data-val="7">7</td>
+        </tr>
+        <tr>
+          <td><a href="Kopeć/">Kopeć</a></td>
+          <td class="year" data-val="7">7</td>
+        </tr>
+        <tr>
+          <td><a href="Ozimek/">Ozimek</a></td>
+          <td class="year" data-val="7">7</td>
+        </tr>
+        <tr>
+          <td><a href="Cajdler/">Cajdler</a></td>
+          <td class="year" data-val="6">6</td>
+        </tr>
+        <tr>
+          <td><a href="Jędrzejewska/">Jędrzejewska</a></td>
+          <td class="year" data-val="6">6</td>
+        </tr>
+        <tr>
+          <td><a href="Krzysztofik/">Krzysztofik</a></td>
+          <td class="year" data-val="6">6</td>
+        </tr>
+        <tr>
+          <td><a href="Boniecka/">Boniecka</a></td>
+          <td class="year" data-val="5">5</td>
+        </tr>
+        <tr>
+          <td><a href="Grotkowski/">Grotkowski</a></td>
+          <td class="year" data-val="5">5</td>
+        </tr>
+        <tr>
+          <td><a href="Jędrzejowska/">Jędrzejowska</a></td>
+          <td class="year" data-val="5">5</td>
+        </tr>
+        <tr>
+          <td><a href="Pecyna/">Pecyna</a></td>
+          <td class="year" data-val="5">5</td>
+        </tr>
+        <tr>
+          <td><a href="Rosa/">Rosa</a></td>
+          <td class="year" data-val="5">5</td>
+        </tr>
+        <tr>
+          <td><a href="Warno/">Warno</a></td>
+          <td class="year" data-val="5">5</td>
+        </tr>
+        <tr>
+          <td><a href="Wlazło/">Wlazło</a></td>
+          <td class="year" data-val="5">5</td>
+        </tr>
+        <tr>
+          <td><a href="Wojciechowska/">Wojciechowska</a></td>
+          <td class="year" data-val="5">5</td>
+        </tr>
+        <tr>
+          <td><a href="Woś/">Woś</a></td>
+          <td class="year" data-val="5">5</td>
+        </tr>
+        <tr>
+          <td><a href="Błach/">Błach</a></td>
+          <td class="year" data-val="4">4</td>
+        </tr>
+        <tr>
+          <td><a href="Błachowicz/">Błachowicz</a></td>
+          <td class="year" data-val="4">4</td>
+        </tr>
+        <tr>
+          <td><a href="Czerniawski/">Czerniawski</a></td>
+          <td class="year" data-val="4">4</td>
+        </tr>
+        <tr>
+          <td><a href="Dolata/">Dolata</a></td>
+          <td class="year" data-val="4">4</td>
+        </tr>
+        <tr>
+          <td><a href="Podolska/">Podolska</a></td>
+          <td class="year" data-val="4">4</td>
+        </tr>
+        <tr>
+          <td><a href="Podolski/">Podolski</a></td>
+          <td class="year" data-val="4">4</td>
+        </tr>
+        <tr>
+          <td><a href="Zalewska/">Zalewska</a></td>
+          <td class="year" data-val="4">4</td>
+        </tr>
+        <tr>
+          <td><a href="Łuczyński/">Łuczyński</a></td>
+          <td class="year" data-val="4">4</td>
+        </tr>
+        <tr>
+          <td><a href="Dulas/">Dulas</a></td>
+          <td class="year" data-val="3">3</td>
+        </tr>
+        <tr>
+          <td><a href="Grotkowska/">Grotkowska</a></td>
+          <td class="year" data-val="3">3</td>
+        </tr>
+        <tr>
+          <td><a href="Jaremczak/">Jaremczak</a></td>
+          <td class="year" data-val="3">3</td>
+        </tr>
+        <tr>
+          <td><a href="Jarzemczyk/">Jarzemczyk</a></td>
+          <td class="year" data-val="3">3</td>
+        </tr>
+        <tr>
+          <td><a href="Jędrzejowski/">Jędrzejowski</a></td>
+          <td class="year" data-val="3">3</td>
+        </tr>
+        <tr>
+          <td><a href="Kasprzyk/">Kasprzyk</a></td>
+          <td class="year" data-val="3">3</td>
+        </tr>
+        <tr>
+          <td><a href="Kaszczyk/">Kaszczyk</a></td>
+          <td class="year" data-val="3">3</td>
+        </tr>
+        <tr>
+          <td><a href="Krysiak/">Krysiak</a></td>
+          <td class="year" data-val="3">3</td>
+        </tr>
+        <tr>
+          <td><a href="Podraza/">Podraza</a></td>
+          <td class="year" data-val="3">3</td>
+        </tr>
+        <tr>
+          <td><a href="Siekacz/">Siekacz</a></td>
+          <td class="year" data-val="3">3</td>
+        </tr>
+        <tr>
+          <td><a href="Łukasik/">Łukasik</a></td>
+          <td class="year" data-val="3">3</td>
+        </tr>
+        <tr>
+          <td><a href="Żmija/">Żmija</a></td>
+          <td class="year" data-val="3">3</td>
+        </tr>
+        <tr>
+          <td><a href="Bodlak/">Bodlak</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Błachowiec/">Błachowiec</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Ciejko/">Ciejko</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Curyło/">Curyło</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Felisiak/">Felisiak</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="I0000/">I0000</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="I0005/">I0005</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="I0006/">I0006</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="I0010/">I0010</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="I0022/">I0022</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="I0024/">I0024</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="I0025/">I0025</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="I0029/">I0029</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Jakubowski/">Jakubowski</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Kieżun/">Kieżun</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Kopija/">Kopija</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Leśnicka/">Leśnicka</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Leśnicki/">Leśnicki</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Lis/">Lis</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Makiewicz/">Makiewicz</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Mucha/">Mucha</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Młodzieniec/">Młodzieniec</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Pałka/">Pałka</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Pieczonka/">Pieczonka</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Przygońska/">Przygońska</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Przygoński/">Przygoński</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Smoła/">Smoła</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Tarczoń/">Tarczoń</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Wołodźko/">Wołodźko</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Wrońska/">Wrońska</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Wroński/">Wroński</a></td>
+          <td class="year" data-val="2">2</td>
+        </tr>
+        <tr>
+          <td><a href="Białas/">Białas</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Biedrzycka/">Biedrzycka</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Biedrzycki/">Biedrzycki</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Bielaska/">Bielaska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Bielecka/">Bielecka</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Bielicka/">Bielicka</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Bielicki/">Bielicki</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Bieliński/">Bieliński</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Bilicki/">Bilicki</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Burek/">Burek</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Charbuciński/">Charbuciński</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Cuper/">Cuper</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Cyran/">Cyran</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Czarnik/">Czarnik</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Czerniawska/">Czerniawska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Domino/">Domino</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Drżak/">Drżak</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Dudek/">Dudek</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Frontczak/">Frontczak</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Galus/">Galus</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Genziak/">Genziak</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Gniechowska/">Gniechowska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Goralczyk/">Goralczyk</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Grodkowska/">Grodkowska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Grudzińska/">Grudzińska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Grutkowska/">Grutkowska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Grutkowski/">Grutkowski</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Grzelonka/">Grzelonka</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0001/">I0001</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0002/">I0002</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0003/">I0003</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0004/">I0004</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0007/">I0007</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0008/">I0008</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0009/">I0009</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0011/">I0011</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0012/">I0012</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0013/">I0013</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0018/">I0018</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0019/">I0019</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0020/">I0020</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0021/">I0021</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0023/">I0023</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0026/">I0026</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0027/">I0027</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0028/">I0028</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0030/">I0030</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0031/">I0031</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0032/">I0032</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0033/">I0033</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0044/">I0044</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0046/">I0046</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0047/">I0047</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0049/">I0049</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0050/">I0050</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0052/">I0052</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0053/">I0053</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0054/">I0054</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0055/">I0055</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0056/">I0056</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0057/">I0057</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0058/">I0058</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0059/">I0059</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0060/">I0060</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0065/">I0065</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0068/">I0068</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0069/">I0069</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0070/">I0070</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0071/">I0071</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0072/">I0072</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0073/">I0073</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0074/">I0074</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0075/">I0075</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0076/">I0076</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0077/">I0077</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0078/">I0078</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0079/">I0079</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0080/">I0080</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0081/">I0081</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0082/">I0082</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0083/">I0083</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0084/">I0084</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0085/">I0085</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0086/">I0086</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0087/">I0087</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0088/">I0088</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0089/">I0089</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0090/">I0090</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0091/">I0091</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0092/">I0092</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0093/">I0093</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0094/">I0094</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0095/">I0095</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0096/">I0096</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0097/">I0097</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0098/">I0098</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0099/">I0099</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0100/">I0100</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0101/">I0101</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0102/">I0102</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0103/">I0103</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0104/">I0104</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0105/">I0105</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0106/">I0106</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0107/">I0107</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0108/">I0108</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0110/">I0110</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0111/">I0111</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0112/">I0112</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0113/">I0113</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0114/">I0114</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0115/">I0115</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0122/">I0122</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0129/">I0129</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0130/">I0130</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0131/">I0131</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0132/">I0132</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0133/">I0133</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0134/">I0134</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0135/">I0135</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0136/">I0136</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0137/">I0137</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0139/">I0139</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0140/">I0140</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0141/">I0141</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0142/">I0142</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0143/">I0143</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0144/">I0144</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0145/">I0145</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0146/">I0146</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0147/">I0147</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0148/">I0148</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0149/">I0149</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0150/">I0150</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0151/">I0151</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0152/">I0152</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0153/">I0153</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0154/">I0154</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0155/">I0155</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0156/">I0156</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0157/">I0157</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0158/">I0158</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0159/">I0159</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0160/">I0160</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0161/">I0161</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0162/">I0162</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0163/">I0163</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0164/">I0164</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0165/">I0165</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0166/">I0166</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0168/">I0168</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0169/">I0169</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0170/">I0170</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0171/">I0171</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0172/">I0172</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0173/">I0173</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0174/">I0174</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0175/">I0175</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0176/">I0176</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0177/">I0177</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0178/">I0178</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0179/">I0179</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0180/">I0180</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0181/">I0181</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0182/">I0182</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0183/">I0183</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0184/">I0184</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0185/">I0185</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0186/">I0186</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0187/">I0187</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0189/">I0189</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0275/">I0275</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0276/">I0276</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0277/">I0277</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0278/">I0278</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0279/">I0279</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0280/">I0280</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0281/">I0281</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0282/">I0282</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0283/">I0283</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0285/">I0285</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0287/">I0287</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0288/">I0288</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0289/">I0289</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0392/">I0392</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0393/">I0393</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0394/">I0394</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0395/">I0395</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0396/">I0396</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0397/">I0397</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0398/">I0398</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0399/">I0399</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0402/">I0402</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0403/">I0403</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0404/">I0404</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0405/">I0405</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0406/">I0406</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0407/">I0407</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0408/">I0408</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0409/">I0409</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0410/">I0410</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0411/">I0411</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0412/">I0412</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0413/">I0413</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0414/">I0414</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0415/">I0415</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0416/">I0416</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0417/">I0417</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0418/">I0418</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0419/">I0419</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0420/">I0420</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0421/">I0421</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0422/">I0422</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0423/">I0423</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0424/">I0424</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0425/">I0425</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0426/">I0426</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0427/">I0427</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0428/">I0428</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0429/">I0429</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0430/">I0430</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0431/">I0431</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0432/">I0432</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0433/">I0433</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0434/">I0434</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0435/">I0435</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0436/">I0436</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0437/">I0437</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0468/">I0468</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0475/">I0475</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0476/">I0476</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0477/">I0477</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0479/">I0479</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0480/">I0480</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0486/">I0486</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0487/">I0487</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0488/">I0488</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0489/">I0489</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0490/">I0490</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0491/">I0491</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0492/">I0492</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0493/">I0493</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0494/">I0494</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0495/">I0495</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0496/">I0496</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0497/">I0497</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0498/">I0498</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0499/">I0499</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0500/">I0500</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0525/">I0525</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0534/">I0534</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0542/">I0542</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0544/">I0544</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0545/">I0545</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0546/">I0546</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0547/">I0547</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0548/">I0548</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0549/">I0549</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0550/">I0550</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0551/">I0551</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0552/">I0552</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0553/">I0553</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0554/">I0554</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0555/">I0555</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0556/">I0556</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0557/">I0557</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0558/">I0558</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0559/">I0559</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0560/">I0560</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0561/">I0561</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0562/">I0562</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0563/">I0563</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0564/">I0564</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0565/">I0565</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0566/">I0566</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0569/">I0569</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0570/">I0570</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0571/">I0571</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0580/">I0580</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0581/">I0581</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0582/">I0582</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0583/">I0583</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0584/">I0584</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0585/">I0585</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0600/">I0600</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0601/">I0601</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0602/">I0602</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0603/">I0603</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0604/">I0604</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0608/">I0608</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0609/">I0609</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0613/">I0613</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0673/">I0673</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="I0799/">I0799</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Jakubowiczówna/">Jakubowiczówna</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Jakubowska/">Jakubowska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Janik/">Janik</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Jankowska/">Jankowska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Jałowiec/">Jałowiec</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Jonowna/">Jonowna</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Kalecińska/">Kalecińska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Kamińska/">Kamińska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Karczewska/">Karczewska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Klaus/">Klaus</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Kossoska/">Kossoska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Kostrzewa/">Kostrzewa</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Kowalczyk/">Kowalczyk</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Krupa/">Krupa</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Krzystofik/">Krzystofik</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Kucha/">Kucha</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Kudroń/">Kudroń</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Kuszek/">Kuszek</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Lesnicki/">Lesnicki</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Leśniczak/">Leśniczak</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Lindner/">Lindner</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Lydel/">Lydel</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="MMMSM/">MMMSM</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Makowski/">Makowski</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Markowska/">Markowska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Maruszewska/">Maruszewska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Małecki/">Małecki</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Mielcarek/">Mielcarek</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Mielczarek/">Mielczarek</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Mielczarz/">Mielczarz</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Młodziewicz/">Młodziewicz</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Młotkiewicz/">Młotkiewicz?</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Narkiewicz/">Narkiewicz</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Nowak/">Nowak</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Nowicka/">Nowicka</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Olejniczak/">Olejniczak</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Patrzałek/">Patrzałek</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Peca/">Peca</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Pieczyńska/">Pieczyńska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Pieczyński/">Pieczyński</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Pietraszek/">Pietraszek</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Plawga/">Plawga</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Pruszkowska/">Pruszkowska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Rechet/">Rechet</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Ryba/">Ryba</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Rzanka/">Rzanka</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Rębacz/">Rębacz</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Skiba/">Skiba</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Stężewicz/">Stężewicz</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Sudyga/">Sudyga</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Szamszura/">Szamszura</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Taykowna/">Taykowna</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Terlecka/">Terlecka</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Tomczak/">Tomczak</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Traczyk/">Traczyk</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Trzaska/">Trzaska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Turek/">Turek</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Turkowski/">Turkowski</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Ustwald/">Ustwald</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Warmińska/">Warmińska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Warmiński/">Warmiński</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Witkowska/">Witkowska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Wojtowicz/">Wojtowicz</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Wołodko/">Wołodko</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Wołowska/">Wołowska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Woźniak/">Woźniak</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Wylazło/">Wylazło</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Zacharewicz/">Zacharewicz</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Zaczek/">Zaczek</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Zalewski/">Zalewski</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Zawlik/">Zawlik</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Zdziebko/">Zdziebko</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Zułkowska/">Zułkowska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Łuczyńska/">Łuczyńska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Łukaszewicz/">Łukaszewicz</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Żalińska/">Żalińska</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+        <tr>
+          <td><a href="Żygajko/">Żygajko</a></td>
+          <td class="year" data-val="1">1</td>
+        </tr>
+      </tbody>
+    </table>
+  
+  </main>
+  <footer>
+    <p><a href="https://www.gramps-project.org">Gramps</a> strona drzewa genealogicznego wygenerowana przez <a href="https://github.com/bennuttall/greatgramps">greatgramps</a></p>
+  </footer>
+  
+    <script>
+    const tbody = document.querySelector('#surnames-table tbody');
+    const rows = Array.from(tbody.querySelectorAll('tr'));
+    const countEl = document.getElementById('count');
+    const total = rows.length;
+
+    function updateCount(visible) {
+      countEl.textContent = visible === total ? `${total} surnames` : `${visible} of ${total} surnames`;
+    }
+    updateCount(total);
+
+    document.getElementById('search').addEventListener('input', function() {
+      const q = this.value.toLowerCase();
+      let visible = 0;
+      rows.forEach(row => {
+        const show = row.cells[0].textContent.toLowerCase().includes(q);
+        row.hidden = !show;
+        if (show) visible++;
+      });
+      updateCount(visible);
+    });
+
+    let sortCol = 1, sortAsc = false;
+    document.querySelectorAll('#surnames-table th').forEach(th => {
+      th.addEventListener('click', () => {
+        const col = parseInt(th.dataset.col);
+        sortAsc = sortCol === col ? !sortAsc : true;
+        sortCol = col;
+        document.querySelectorAll('#surnames-table th').forEach(h => h.classList.remove('sort-asc', 'sort-desc'));
+        th.classList.add(sortAsc ? 'sort-asc' : 'sort-desc');
+        rows.sort((a, b) => {
+          const aCell = a.cells[col], bCell = b.cells[col];
+          const aVal = aCell.dataset.val ?? aCell.textContent;
+          const bVal = bCell.dataset.val ?? bCell.textContent;
+          const aNum = parseFloat(aVal), bNum = parseFloat(bVal);
+          const cmp = (!isNaN(aNum) && !isNaN(bNum)) ? aNum - bNum : aVal.localeCompare(bVal);
+          return sortAsc ? cmp : -cmp;
+        });
+        rows.forEach(r => tbody.appendChild(r));
+      });
+    });
+    </script>
+  
+  <script>
+  var viewAs = document.querySelector('.view-as');
+  if (viewAs) {
+    var currentId = viewAs.dataset.current;
+    var path = window.location.pathname;
+    var prefix = '/' + currentId + '/';
+    var pagePath = path.startsWith(prefix) ? path.slice(prefix.length) : '';
+    viewAs.querySelectorAll('a[href]').forEach(function(a) {
+      a.href = a.getAttribute('href') + pagePath;
+    });
+  }
+
+  var tabs = document.querySelector('.person-tabs');
+  if (tabs) {
+    var activeTab = tabs.querySelector('span.active');
+    if (activeTab) {
+      var btn = document.createElement('button');
+      btn.className = 'tabs-toggle';
+      btn.textContent = '▾';
+      btn.setAttribute('aria-label', tt('Toggle tabs'));
+      activeTab.after(btn);
+      btn.addEventListener('click', function() {
+        var open = tabs.classList.toggle('open');
+        btn.textContent = open ? '▴' : '▾';
+      });
+    }
+  }
+
+  var eventsTable = document.querySelector('.events table');
+  if (eventsTable) {
+    var headRow = eventsTable.querySelector('thead tr');
+    var emptyTh = document.createElement('th');
+    emptyTh.className = 'expand-td';
+    headRow.appendChild(emptyTh);
+
+    Array.from(eventsTable.querySelectorAll('tbody tr')).forEach(function(row) {
+      var cell4 = row.cells[3];
+      var cell5 = row.cells[4];
+
+      var expandTd = document.createElement('td');
+      expandTd.className = 'expand-td';
+      row.appendChild(expandTd);
+
+      var parts = [];
+      if (cell4 && cell4.textContent.trim()) parts.push(cell4.innerHTML.trim());
+      if (cell5 && cell5.textContent.trim()) parts.push(cell5.innerHTML.trim());
+      if (!parts.length) return;
+
+      var xbtn = document.createElement('button');
+      xbtn.className = 'row-expand-btn';
+      xbtn.textContent = '▾';
+      expandTd.appendChild(xbtn);
+
+      var detailRow = document.createElement('tr');
+      detailRow.className = 'row-detail';
+      var detailTd = document.createElement('td');
+      detailTd.colSpan = row.cells.length;
+      detailTd.innerHTML = parts.join(' &middot; ');
+      detailRow.appendChild(detailTd);
+      row.after(detailRow);
+
+      xbtn.addEventListener('click', function() {
+        var open = detailRow.classList.toggle('open');
+        xbtn.textContent = open ? '▴' : '▾';
+        detailRow.style.display = open ? '' : 'none';
+      });
+    });
+  }
+  </script>
+</body>
+</html>
+
